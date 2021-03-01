@@ -1,4 +1,4 @@
-Welcome to the Project-19-2000 wiki!
+# Welcome to the Project-19-2000 wiki!
 ## Description
 
 RPG game created for the "Project II" subject in the Bachelor's degree in Video Game Design and Development at the CITM-UPC center, Barcelona, under the supervision of Ramon Santamaría ([@raysan5](https://github.com/raysan5))
