@@ -5,8 +5,8 @@
 
 
 ## Index
-* [Introduction](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#introduction)
-* [Technical Goals](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#technical-goals)
+* [Introduction](https://github.com/WillyTrek19/Project-19-2000/wiki/TDD-(Tech-Design-Document)#introduction)
+* [Technical Goals](https://github.com/WillyTrek19/Project-19-2000/wiki/#technical-goals)
 * [Technical Risks and Alternatives](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#technical-risks-and-alternatives)
 * [External Tools to Develop](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#external-tools-to-develop)
 * [Code Style Guidelines](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#code-style-guidelines)
