@@ -5,19 +5,19 @@
 
 
 ## Index
-* [Introduction](https://github.com/WillyTrek19/Project-19-2000/wiki/TDD-(Tech-Design-Document)#introduction)
-* [Technical Goals](https://github.com/WillyTrek19/Project-19-2000/wiki/#technical-goals)
-* [Technical Risks and Alternatives](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#technical-risks-and-alternatives)
-* [External Tools to Develop](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#external-tools-to-develop)
-* [Code Style Guidelines](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#code-style-guidelines)
-* [Code Organization overview (UML)](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#code-organization-overview-uml)
-* [Branch Workflow](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#branch-workflow)
-* [Code Reviews](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#code-reviews)
-* [Performance Budgets](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#performance-budgets)
-* [Assets list](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#assets-list)
-* [Hardware and Software Requirements](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#hardware-and-software-requirements)
-* [Data Sharing](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#data-sharing)
-* [Version list](https://github.com/WillyTrek19/Project-19-2000/wiki/_new#version-list)
+* [Introduction](#introduction)
+* [Technical Goals](#technical-goals)
+* [Technical Risks and Alternatives](#technical-risks-and-alternatives)
+* [External Tools to Develop](#external-tools-to-develop)
+* [Code Style Guidelines](#code-style-guidelines)
+* [Code Organization overview (UML)](#code-organization-overview-uml)
+* [Branch Workflow](#branch-workflow)
+* [Code Reviews](#code-reviews)
+* [Performance Budgets](#performance-budgets)
+* [Assets list](#assets-list)
+* [Hardware and Software Requirements](#hardware-and-software-requirements)
+* [Data Sharing](#data-sharing)
+* [Version list](#version-list)
 
 ## Introduction
 ### Game Summary
