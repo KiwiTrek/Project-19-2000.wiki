@@ -2,7 +2,7 @@
 * Latest update: *Date*
 * Version: *Number*
 
-## Index
+# Index
 * [Introduction](#introduction)
 * [Technical Goals](#technical-goals)
 * [Technical Risks and Alternatives](#technical-risks-and-alternatives)
@@ -17,43 +17,41 @@
 * [Data Sharing](#data-sharing)
 * [Version list](#version-list)
 
-## Introduction
-### Game Summary
+# Introduction
+## Game Summary
 *Description of the game and its contents in 1-2 lines.*
-### Platforms Supported
+## Platforms Supported
 * PC
 
-## Technical Goals
+# Technical Goals
 *List the experimental features your team wants to include in the game.*
 
 
-## Technical Risks and Alternatives
+# Technical Risks and Alternatives
 |Risk								|Alternative			|
 |---------------------------------------------------------------|-------------------------------|
 |*Ex. The game goes extremely slow due to the scene manager*	|*N/A*				|
 |								|				|
 
-## External Tools to Develop
-### Used Programs
+# External Tools to Develop
+## Used Programs
 |Program		|Functionality			|
 |-----------------------|-------------------------------|
 |*Ex. Photoshop*	|*Touch up 2D assets*		|
 |			|				|
 
-### External Libraries
+## External Libraries
 |Library		|Functionality			|
 |-----------------------|-------------------------------|
 |*Ex. <cmath>*	|*Extra mathematic operations*		|
 |			|				|
 
-## Code Style Guidelines 
-
-### Files and Directories Naming Conventions
+# Code Style Guidelines 
+## Files and Directories Naming Conventions
   - Directories will be named using `TitleCase` : `Assets/Audio/Music`
   - Files will be named using `snake_case`: `main_title.png`
   
-### Directories Organization:
-  
+## Directories Organization:
 * Files will be organized by context and usage in the game, all the assets that need to be loaded at the same time together.
 * Use descriptive names for the files.
 * Here an example, note that some assets require to be loaded all at once while other assets require to be loaded only at initialization (gui, font).
@@ -70,7 +68,7 @@ Assets/Common/font_arial.ttf
 Assets/GUI/gui.png
 ```
 
-### Naming Conventions
+## Naming Conventions
 Code element | Convention | Example
 --- | :---: | ---
 Defines | ALL_CAPS | `#define PLATFORM_DESKTOP`
@@ -105,38 +103,37 @@ void SomeFunction()
  - Project uses **TABS** instead of 4 spaces.
  - Trailing spaces MUST be avoided!
 
-### Code Preferences
+## Code Preferences
 *Describe all the preferences and conventions applied to the code. (struct vs class, while vs for, if vs case, public variable vs. private variable, etc.)*
 
-## Code Organization overview (UML)
+# Code Organization overview (UML)
 *Insert an image of an UML where the inheritance relation between all classes is clear.*
 
-## Branch Workflow
+# Branch Workflow
 *Describe the branching policy (when to create a new branch, what type, how to create it, when should to merge, etc.) and insert a diagram of the branch workflow used in your team (optional).*
 
-## Code Reviews
+# Code Reviews
 *What conventions and rules does your team follow to make a good review of the code?*
 
-
-## Performance Budgets
+# Performance Budgets
 *List the limitations related to performance that the project has.*
 
-## Assets list
+# Assets list
 Name
 |Name			|Type			|Picture		|
 |-----------------------|-----------------------|-----------------------|
 |*Ex. Chair*		|*2D object*		|*N/A*			|
 |			|			|			|
 	
-## Hardware and Software Requirements
+# Hardware and Software Requirements
 *Does the game require any specific software? If so, list the requirements.
 Does the game require any specific hardware? If so, list the requirements.*
 
-## Data Sharing
+# Data Sharing
 *What program does your team use to share data?
 What program does your team use to deliver the game?*
 
-## Version list
+# Version list
 |Version		|Requirements/Goal									|
 |-----------------------|---------------------------------------------------------------------------------------|
 |*Ex. Beta Version*	|*All features of the game should be fully developed, with all the levels finished.	|
