@@ -1,8 +1,6 @@
-# *Game’s Title ‘s* TDD
 * Date of Creation: 01/03/2021
 * Latest update: *Date*
 * Version: *Number*
-
 
 ## Index
 * [Introduction](#introduction)
