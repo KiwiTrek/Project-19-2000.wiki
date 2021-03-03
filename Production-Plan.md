@@ -3,7 +3,7 @@
 - [Meetings & Sprints](#meetings-&-sprints)
 - [Contingency Plan](#contingency-plan)
 # General Plan of Work
-![calendar](https://raw.githubusercontent.com/WillyTrek19/Project-19-2000/master/docs/Wiki%20Resources/General%20Calendar%20of%20Work.jpg) copia esto donde pone ![calendar]()
+![calendar](https://raw.githubusercontent.com/WillyTrek19/Project-19-2000/master/docs/Wiki%20Resources/General%20Calendar%20of%20Work.jpg)
 # Meetings & Sprints
 ## Week 1:
 
