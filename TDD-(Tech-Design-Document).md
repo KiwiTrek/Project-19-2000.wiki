@@ -1,11 +1,11 @@
 * Date of Creation: 01/03/2021
-* Latest update: *Date*
-* Version: *Number*
+* Latest update: 03/03/2021
+* Version: 0.5
 
 # Index
 * [Introduction](#introduction)
 * [Technical Goals](#technical-goals)
-* [Technical Risks and Alternatives](#technical-risks-and-alternatives)
+* [Technical Risks and Solutions](#technical-risks-and-solutions)
 * [External Tools to Develop](#external-tools-to-develop)
 * [Code Style Guidelines](#code-style-guidelines)
 * [Code Organization overview (UML)](#code-organization-overview-uml)
@@ -13,38 +13,54 @@
 * [Code Reviews](#code-reviews)
 * [Performance Budgets](#performance-budgets)
 * [Assets list](#assets-list)
-* [Hardware and Software Requirements](#hardware-and-software-requirements)
 * [Data Sharing](#data-sharing)
 * [Version list](#version-list)
 
 # Introduction
 ## Game Summary
-*Description of the game and its contents in 1-2 lines.*
+This is a classical turn-based RPG game that tries to tackle the internal struggles of a young adult questioning whether he should take the decision of taking his own life or start anew by remembering his past life.
 ## Platforms Supported
-* PC
+This game will only be released on **PC**
 
 # Technical Goals
-*List the experimental features your team wants to include in the game.*
+From a technical standpoint, our game doesn't aim to be really innovative. Rather than showing off a new technology that's not been seen ever before, we want to tell a story and give a small yet impactful sensation to our audience. However, our team is not familiar with making games from this genre, so instead of innovating, we aim to learn how to make:
+- A turn-based combat system
+- A proper dialogue branching
+- An inventory system
 
-
-# Technical Risks and Alternatives
-|Risk								|Alternative			|
+# Technical Risks and Solutions
+|Risk								|Solutions			|
 |---------------------------------------------------------------|-------------------------------|
-|*Ex. The game goes extremely slow due to the scene manager*	|*N/A*				|
-|								|				|
+|A bug appears							|Depending on necessity to fix, leave it to the end of the week|
+|Saving & Loading gets corrupted/slow/too difficult to manage	|Use another library such as the default text managing tools included in VS|
+|Time control & performance can't get regulated			|Use VSync			|
+|RAM exceeds the maximum needed					|Reduce the amount of assets used at the same time|
+|Some of our programs don't work properly (such as VS)		|Make use of the virtual machines provided|
 
 # External Tools to Develop
 ## Used Programs
 |Program		|Functionality			|
 |-----------------------|-------------------------------|
-|*Ex. Photoshop*	|*Touch up 2D assets*		|
-|			|				|
+|Photoshop		|Create & edit 2D assets	|
+|Illustrator		|Create	& edit text-based assets|
+|Visual Studio		|Coding & Debugging		|
+|FL Studio		|Create audio assets		|
+|Adobe Audition/Audacity|Edit audio assets		|
+|Tiled			|Create 2D tile-based maps	|
+|Aseprite		|Creation of pixel art-based assets|
+
 
 ## External Libraries
 |Library		|Functionality			|
 |-----------------------|-------------------------------|
 |*Ex. <cmath>*	|*Extra mathematic operations*		|
-|			|				|
+|SDL2		|Provide low level access to audio, keyboard, mouse, joystick, and graphics hardware|
+|SDL2 Image	|Image file loading as SDL surfaces and textures|
+|SDL2 Mixer	|Sample multi-channel 16 bit stereo audio mixer |
+|zlib		|Data compression				|
+|(Various file-specific libraries)|Data interpretation and loading|
+|PugiXml|XML-File managing|
+
 
 # Code Style Guidelines 
 ## Files and Directories Naming Conventions
@@ -104,37 +120,63 @@ void SomeFunction()
  - Trailing spaces MUST be avoided!
 
 ## Code Preferences
-*Describe all the preferences and conventions applied to the code. (struct vs class, while vs for, if vs case, public variable vs. private variable, etc.)*
+### Conditionals: IF-ELSE > SWITCH
+Use switch in these cases:
+- Conditions are singular and numerical
+- Conditions are NOT boolean and binary
+- Cases are multiple and simple to define (at most, 10 lines of code)
+### Variables: PUBLIC > PRIVATE
+### Loops: FOR > WHILE
+Use each of them according to the situation; however, when needed to iterate a certain amount of times, use `for` cases.
+### Objects: CLASSES > STRUCTS
+Use structs in these cases:
+- Variables included are simple
+- Object doesn't have functions attached
+- Object will be used inside another object (preferably a class)
+### XML Files
+If not preset by external programs (such as Tiled), XML Files should have the following guidelines:
+- If it refers to a new item/entity, set it as an element.
+- If it refers to a characteristic attached to such item/entity, set it as an attribute.
+- If such item/entity has some text-based characteristic attached to it (such as information or a name), set it as characters.
 
 # Code Organization overview (UML)
 *Insert an image of an UML where the inheritance relation between all classes is clear.*
 
 # Branch Workflow
-*Describe the branching policy (when to create a new branch, what type, how to create it, when should to merge, etc.) and insert a diagram of the branch workflow used in your team (optional).*
+Since by the time of this presentation we don't know exactly how github branching works, the workflow stack to throughout the project is the following:
+- All commits will be done on the master branch
+- If one person is working on the project, commit using a descriptive title of the code modified
+- If more than one person will be working on the project, they must make a copy of the project and work on that copy and, whenever needed, the coder working on the main project should commit an executable build for the others to merge their code with theirs manually.
 
 # Code Reviews
-*What conventions and rules does your team follow to make a good review of the code?*
+A good code should stick to the following guidelines:
+- Follow the naming conventions
+- Functions are commented on headers
+- Avoid confusing code. If something requires a very convoluted & specific procedure to work, it's a good place to check for optimizations.
+- As modular as possible. Avoid the use of specific scalar values for a line of code.
 
 # Performance Budgets
-*List the limitations related to performance that the project has.*
+- Resolution: 1280 x 720p (Full HD)
+- Framerate: 60 FPS
+- Hardware Baseline (Tested):
+  - CPU: Intel(R) Core(TM) i5-4460 CPU@ 3.20GHz
+  - GPU: NVIDIA GeForce GTX 680
+  - Memory: 2 Gb (Minimum: 256 Mb)
+- Any of the software and hardware used for this project should be free/cracked (though we never encourage piracy and illegal use of software)
 
 # Assets list
-Name
 |Name			|Type			|Picture		|
 |-----------------------|-----------------------|-----------------------|
-|*Ex. Chair*		|*2D object*		|*N/A*			|
 |			|			|			|
-	
-# Hardware and Software Requirements
-*Does the game require any specific software? If so, list the requirements.
-Does the game require any specific hardware? If so, list the requirements.*
 
 # Data Sharing
-*What program does your team use to share data?
-What program does your team use to deliver the game?*
+All data will be shared in the following platforms:
+- GitHub
+- Discord
 
 # Version list
 |Version		|Requirements/Goal									|
 |-----------------------|---------------------------------------------------------------------------------------|
-|*Ex. Beta Version*	|*All features of the game should be fully developed, with all the levels finished.	|
-|			|											|
+|Vertical Slice		|											|
+|Alpha			|											|
+|Gold			|											|
