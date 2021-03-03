@@ -29,3 +29,25 @@ you go through numerous memories of your experience of going along multiple mise
 Protagonist, Everyone that joined your party so far
 
 you fight depression as a final boss
+
+# Controls and Gameplay features
+## Keyboard control
+arrow keys: normal movement
+z: accept
+x: refuse
+c: inventory
+
+## Gamepad
+Left Joystick: Movement
+A: accept
+B: refuse
+X: inventory
+
+## Features
+* Sanity system
+* Combat
+* Puzzles
+* items 
+* Skill tree
+* Party System
+* 3 optional character and 4 story characters 
