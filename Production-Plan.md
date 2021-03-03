@@ -1,3 +1,7 @@
+# Index
+- [General Plan of Work](#general-plan-of-work)
+- [Meetings & Sprints](#meetings-&-sprints)
+- [Contingency Plan](#contingency-plan)
 # General Plan of Work
 ![calendar]()
 # Meetings & Sprints
