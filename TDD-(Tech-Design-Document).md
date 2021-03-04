@@ -8,7 +8,6 @@
 * [Technical Risks and Solutions](#technical-risks-and-solutions)
 * [External Tools to Develop](#external-tools-to-develop)
 * [Code Style Guidelines](#code-style-guidelines)
-* [Code Organization overview (UML)](#code-organization-overview-uml)
 * [Branch Workflow](#branch-workflow)
 * [Code Reviews](#code-reviews)
 * [Performance Budgets](#performance-budgets)
@@ -138,9 +137,6 @@ If not preset by external programs (such as Tiled), XML Files should have the fo
 - If it refers to a new item/entity, set it as an element.
 - If it refers to a characteristic attached to such item/entity, set it as an attribute.
 - If such item/entity has some text-based characteristic attached to it (such as information or a name), set it as characters.
-
-# Code Organization overview (UML)
-*Insert an image of an UML where the inheritance relation between all classes is clear.*
 
 # Branch Workflow
 Since by the time of this presentation we don't know exactly how github branching works, the workflow stack to throughout the project is the following:
