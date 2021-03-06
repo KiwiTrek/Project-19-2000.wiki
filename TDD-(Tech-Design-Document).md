@@ -173,6 +173,6 @@ All data will be shared in the following platforms:
 # Version list
 |Version		|Requirements/Goal									|
 |-----------------------|---------------------------------------------------------------------------------------|
-|Vertical Slice		|											|
-|Alpha			|											|
-|Gold			|											|
+|Vertical Slice		|Core gameplay of the project. Test whether the core gameplay mechanics are good enough to create a larger game. |
+|Alpha			|Fully playable game with all gameplay bits of the game, for it to be accepted as valid version ready to enter the next phase|
+|Gold			|Tested, balanced & fun gameplay, with cleaner visuals and |
