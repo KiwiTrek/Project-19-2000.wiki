@@ -39,7 +39,7 @@ z: Select
 
 x: Cancel
 
-c: Inventory
+c: Menu
 
 ## Gamepad
 
@@ -49,7 +49,7 @@ A: Select
 
 B: Cancel
 
-X: Inventory
+X: Menu
 
 ## Features
 * Sanity system
