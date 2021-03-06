@@ -9,15 +9,14 @@ We've divided the project into different weeks. At the end of each, a meeting wi
 ## Week 1: INIT (Setup)
 **15/03/2021 - 21/03/2021**
 
-As it is the first week, our first intention is to set up the project basis. From setting the game resolution, to implementing the team logo and the game title. Our idea is to have correctly and well-defined the basis to keep going on the process of developing the game. Some other features to be developed are keyboard and gamepad inclusion, basic God-Mode, adding some sound effects and music, and including basic and crucial modules for our programmers to develop the game.
+As it is the first week, our idea is to have correctly and well-defined the basis to keep going on the process of developing the game, including basic and crucial modules for our programmers to develop the game. Some other features to be developed are implementing the team logo and the game title, keyboard and gamepad inclusion, basic God-Mode, adding some sound effects and music.
 
 **Project specific:**
 
 ## Week 2: Art, Audio & UI
 **22/03/2021 - 28/03/2021**
 
-During the second week, our plan is to keep developing the game further and further with the addition of several artistic and coding features. We would like to have at this time at least the main menu, with its respectives buttons and options. Afterwards, we also want to implement a simple pause menu, with some buttons to save and exit, go to main menu and open settings. Some other coding features include some basic enemies implementation.
-That is all we expect about coding for this week, but we would like to work further on the art & audio of the game. New concept discoveries for map making, several assets needed by the programmers, and more and more sound effects and music for each scene (Main Menu, Gameplay, etc.)
+During the second week, our plan is to keep developing the game further and further with the addition of several artistic and coding features. We would like to have at this time at least the main menu and a simple pause menu. Some other coding features include some basic enemies implementation. We would like to work further on the art & audio of the game. New concept discoveries for map making, several assets needed by the programmers, and more and more sound effects and music for each scene (Main Menu, Gameplay, etc.)
 
 **Project specific:**
 ## Week 3: Basic Gameplay
