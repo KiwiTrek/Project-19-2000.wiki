@@ -32,16 +32,23 @@ you fight depression as a final boss
 
 # Controls and Gameplay features
 ## Keyboard control
+
 arrow keys: normal movement
-z: accept
-x: refuse
-c: inventory
+z: Select
+
+x: Cancel
+
+c: Inventory
 
 ## Gamepad
+
 Left Joystick: Movement
-A: accept
-B: refuse
-X: inventory
+
+A: Select
+
+B: Cancel
+
+X: Inventory
 
 ## Features
 * Sanity system
