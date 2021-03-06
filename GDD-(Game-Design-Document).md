@@ -34,6 +34,7 @@ you fight depression as a final boss
 ## Keyboard control
 
 arrow keys: normal movement
+
 z: Select
 
 x: Cancel
