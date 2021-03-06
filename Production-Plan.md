@@ -48,7 +48,7 @@ During this week, there will be a focus on gameplay elements by creating functio
 **Project specific:**
 ## Week 8: Dungeons & Quests
 
-This week is where we're going to develop the main gameplay loop. We'll create all the locations' maps and quests, as well as the win & lose conditions with the according music.
+This week is where we're going to develop the main gameplay loop. We'll create all the locations' maps and quests with its according puzzles, cutscenes and interactable items, as well as the win & lose conditions with the according music.
 
 **Project specific:**
 ## Week 9: QA + Extra
