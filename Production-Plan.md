@@ -29,48 +29,51 @@ By this week we would like to have implemented some basic combat gameplay concep
 ## Week 4: The Town
 **05/04/2021 - 11/04/2021**
 
-During the forth week, our idea is to start implementing the main town, with its respective NPCs and dialogs. A concept map for the game is recommended also to fasten future workloads. As this weeks works mainly in design and art, programmers will have some more time to catch-up with beforehand ToDos.
+During the fourth week, our idea is to start implementing the main town, with its respective NPCs and dialogs. A concept map for the game is recommended also to fasten future workloads. As this weeks works mainly in design and art, programmers will have some more time to catch-up with beforehand ToDos.
 
 **Project specific:**
 ## Week 5: QA + Extra
 
-(text)
+Finally, before the VSLice release, we're planning on doing some QA testing of our code and finishing off some of the missing work passed down from the previous sprints.
 
-**Project specific:**
-## Week 6: UI, Audio & Github Actions
+## Week 6: UI, Audio & GitHub Actions
 
-(text)
+Week 6 will mostly be focused on tweaking up UI-related elements by adding animations, music and sound effects to the first screens of the game (that is, the Logo, the Title Screen and the Options menu). We're also planning on making the battle music and, finally, automating our GitHub repository with the usage of GitHub Actions.
 
 **Project specific:**
 ## Week 7: Animations & Gameplay
 
-(text)
+During this week, there will be a focus on gameplay elements by creating functionalities on our menus, with the addition of adding sounds to them, the overall gameplay and characters appearing in the game. We're also planning on adding a way to manage our assets with the usage of ZIP files and creating the transitions between screen and battles. 
 
 **Project specific:**
 ## Week 8: Dungeons & Quests
 
-(text)
+This week is where we're going to develop the main gameplay loop. We'll create all the locations' maps and quests, as well as the win & lose conditions with the according music.
 
 **Project specific:**
 ## Week 9: QA + Extra
 
-(text)
+Like in week 5, before the Alpha release, we're planning on doing some QA testing of our code and finishing off some of the missing work passed down from the previous sprints.
 
-**Project specific:**
 ## Week 10: Stats, Battle & Ending
 
-(text)
+This week will focus on the gameplay's main menus, which are the stats showcase (and its SFX), the item selection screen and the battle and ending screens. We're also planning on adding particle systems for our in-game effects, like battle attacks or cutscene actions.
 
 **Project specific:**
 ## Week 11: Installer & UI
 
-(text)
+By this time we'll be focusing on the creation of special audiovisual effects for the remaining menus, as well as support for custom gamepad & keyboard configuration and finally we'll finish up with our own game installer.
 
 **Project specific:**
 ## Week 12: QA + END
 
-(text)
+For the last week, before the Gold release, we're planning on doing some QA testing of our code and finishing off some of the missing work passed down from the previous sprints.
 
-**Project specific:**
 # Contingency Plan
-(include table)
+|Contingency		|Solution		|
+|-----------------------|-----------------------|
+|We don't have enough time to finish all the assignments|In the best case, move it to the following sprint. Worst case scenario we cut it from the main plan|
+|We have some spare time from one of the previous week|Start working on the next week's sprint|
+|A member is not available to finish their assignments|Move the task to another user to finish|
+|A member finishes their assignments in time|Either help on other people's tasks or maybe advance in future items as long as they're willing. We don't encourage to keep our members working all the time.|
+|A bug appears|Depending on its severity, it should be moved to either the following week or the QA week. If it makes commiting an executable version of our game impossible, it should solved inmediately.|
