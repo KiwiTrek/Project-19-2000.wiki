@@ -10,7 +10,7 @@ this doesn't work :c
 
 Makes the player feel calm, like in a dream
 
-![https://www.youtube.com/watch?v=5VXBjs2hrSg](https://www.youtube.com/watch?v=5VXBjs2hrSg)
+https://www.youtube.com/watch?v=5VXBjs2hrSg
 
 ### Hub
 
