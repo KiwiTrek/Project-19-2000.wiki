@@ -6,13 +6,13 @@ this doesn't work :c
 
 # Zones music
 
-### Tutorial
+## Tutorial
 
 Makes the player feel calm, like in a dream
 
 https://www.youtube.com/watch?v=5VXBjs2hrSg
 
-### Hub
+## Hub
 
 Makes you feel numb but also at peace
 
@@ -20,7 +20,7 @@ https://www.youtube.com/watch?v=j4OuCMnY43E
 
 https://www.youtube.com/watch?v=o9Phw-cJqBQ
 
-### School
+## School
 
 Sad (guitar maybe?)
 
@@ -28,8 +28,8 @@ https://www.youtube.com/watch?v=s7FTAxw37hk
 
 https://www.youtube.com/watch?v=pUZeSYsU0Uk
 
-### Party
+## Party
 
 Punk / rock concert
 
-### Jobs
+## Jobs
