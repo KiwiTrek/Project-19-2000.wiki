@@ -1,3 +1,15 @@
 This is an explanation of the audio bible
 
+this doesn't work :c
 ![debuff](/blob/master/docs/Wiki%20Resources/Debuff_tmp.wav)
+
+Tutorial -> makes the player feel calm, like in a dream
+![https://www.youtube.com/watch?v=5VXBjs2hrSg](https://www.youtube.com/watch?v=5VXBjs2hrSg)
+Hub -> makes you feel numb but also at peace
+![https://www.youtube.com/watch?v=j4OuCMnY43E](https://www.youtube.com/watch?v=j4OuCMnY43E)
+![https://www.youtube.com/watch?v=o9Phw-cJqBQ](https://www.youtube.com/watch?v=o9Phw-cJqBQ)
+School -> sad (guitar maybe?)
+![https://www.youtube.com/watch?v=s7FTAxw37hk](https://www.youtube.com/watch?v=s7FTAxw37hk)
+![https://www.youtube.com/watch?v=pUZeSYsU0Uk](https://www.youtube.com/watch?v=pUZeSYsU0Uk)
+Party -> punk / rock concert
+Jobs -> 
