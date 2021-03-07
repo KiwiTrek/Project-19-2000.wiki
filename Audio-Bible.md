@@ -1,8 +1,8 @@
 This is an explanation of the audio bible
 
-this doesn't work :c
-
 ![debuff](/blob/master/docs/Wiki%20Resources/Debuff_tmp.wav)
+
+this doesn't work :c
 
 # Zones music
 
