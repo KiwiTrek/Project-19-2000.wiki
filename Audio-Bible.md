@@ -6,22 +6,30 @@ this doesn't work :c
 
 # Zones music
 
-Tutorial -> makes the player feel calm, like in a dream
+### Tutorial
+
+Makes the player feel calm, like in a dream
 
 ![https://www.youtube.com/watch?v=5VXBjs2hrSg](https://www.youtube.com/watch?v=5VXBjs2hrSg)
 
-Hub -> makes you feel numb but also at peace
+### Hub
+
+Makes you feel numb but also at peace
 
 ![https://www.youtube.com/watch?v=j4OuCMnY43E](https://www.youtube.com/watch?v=j4OuCMnY43E)
 
 ![https://www.youtube.com/watch?v=o9Phw-cJqBQ](https://www.youtube.com/watch?v=o9Phw-cJqBQ)
 
-School -> sad (guitar maybe?)
+### School
+
+Sad (guitar maybe?)
 
 ![https://www.youtube.com/watch?v=s7FTAxw37hk](https://www.youtube.com/watch?v=s7FTAxw37hk)
 
 ![https://www.youtube.com/watch?v=pUZeSYsU0Uk](https://www.youtube.com/watch?v=pUZeSYsU0Uk)
 
-Party -> punk / rock concert
+### Party
 
-Jobs -> 
+Punk / rock concert
+
+### Jobs
