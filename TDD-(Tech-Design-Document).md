@@ -1,7 +1,3 @@
-* Date of Creation: 01/03/2021
-* Latest update: 03/03/2021
-* Version: 0.5
-
 # Index
 * [Introduction](#introduction)
 * [Technical Goals](#technical-goals)
