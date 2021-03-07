@@ -4,6 +4,8 @@ Description of the music/audio style. Which music and effects are we going to us
 
 
 
+
+
 ![debuff](/blob/master/docs/Wiki%20Resources/Debuff_tmp.wav)
 
 this doesn't work :c
