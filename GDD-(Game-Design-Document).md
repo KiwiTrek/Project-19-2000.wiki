@@ -1,7 +1,3 @@
-* Date of Creation: 01/03/2021
-* Latest update: *Date*
-* Version: *Number*
-
 # Index
 * [Game Pillars](#game-pillars)
 * [Narrative Structure](#narrative-structure)
