@@ -33,23 +33,17 @@ you fight depression as a final boss
 # Controls and Gameplay features
 ## Keyboard control
 
-arrow keys: normal movement
-
-z: Select
-
-x: Cancel
-
-c: Menu
+- Arrow keys: normal movement
+- Z: Select
+- X: Cancel
+- C: Menu
 
 ## Gamepad
 
-Left Joystick: Movement
-
-A: Select
-
-B: Cancel
-
-X: Menu
+- Left Joystick/D-Pad: Movement
+- A: Select
+- B: Cancel
+- X/Start: Menu
 
 ## Features
 * Sanity system
