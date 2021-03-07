@@ -58,4 +58,4 @@ X: Menu
 * items 
 * Skill tree
 * Party System
-* 3 optional character and 4 story characters 
+* 3 story characters and 4 optional character
