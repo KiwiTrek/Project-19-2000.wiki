@@ -1,7 +1,10 @@
 This is an explanation of the audio bible
 
 this doesn't work :c
+
 ![debuff](/blob/master/docs/Wiki%20Resources/Debuff_tmp.wav)
+
+# Zones music
 
 Tutorial -> makes the player feel calm, like in a dream
 ![https://www.youtube.com/watch?v=5VXBjs2hrSg](https://www.youtube.com/watch?v=5VXBjs2hrSg)
