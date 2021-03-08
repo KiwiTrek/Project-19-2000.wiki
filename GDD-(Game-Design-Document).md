@@ -47,5 +47,4 @@ you fight depression as a final boss
 * Puzzles
 * items 
 * Skill tree
-* Party System
-* 3 story characters, 4 optional characters and the main character
+* 4 member Party System
