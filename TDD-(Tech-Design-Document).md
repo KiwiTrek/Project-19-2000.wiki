@@ -25,7 +25,6 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
 # Technical Risks and Solutions
 |Risk								|Solutions			|
 |---------------------------------------------------------------|-------------------------------|
-|A bug appears							|Depending on necessity to fix, leave it to the end of the week|
 |Saving & Loading gets corrupted/slow/too difficult to manage	|Use another library such as the default text managing tools included in VS|
 |Time control & performance can't get regulated			|Use VSync			|
 |RAM exceeds the maximum needed					|Reduce the amount of assets used at the same time|
@@ -47,7 +46,6 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
 ## External Libraries
 |Library		|Functionality			|
 |-----------------------|-------------------------------|
-|*Ex. <cmath>*	|*Extra mathematic operations*		|
 |SDL2		|Provide low level access to audio, keyboard, mouse, joystick, and graphics hardware|
 |SDL2 Image	|Image file loading as SDL surfaces and textures|
 |SDL2 Mixer	|Sample multi-channel 16 bit stereo audio mixer |
