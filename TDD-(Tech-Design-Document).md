@@ -14,8 +14,7 @@
 # Introduction
 ## Game Summary
 This is a classical turn-based RPG game that tries to tackle the internal struggles of a young adult questioning whether he should take the decision of taking his own life or start anew by remembering his past life.
-## Platforms Supported
-This game will only be released on **PC**
+## Platforms Supported: PC
 
 # Technical Goals
 From a technical standpoint, our game doesn't aim to be really innovative. Rather than showing off a new technology that's not been seen ever before, we want to tell a story and give a small yet impactful sensation to our audience. However, our team is not familiar with making games from this genre, so instead of innovating, we aim to learn how to make:
