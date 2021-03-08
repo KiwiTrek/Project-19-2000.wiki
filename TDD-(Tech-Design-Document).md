@@ -12,7 +12,7 @@
 * [Version list](#version-list)
 
 # Introduction
-### Game Summary
+## Game Summary
 This is a classical turn-based RPG game that tries to tackle the internal struggles of a young adult questioning whether he should take the decision of taking his own life or start anew by remembering his past life.
 ### Platforms Supported: PC
 
