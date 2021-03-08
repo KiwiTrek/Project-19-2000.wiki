@@ -135,7 +135,7 @@ If not preset by external programs (such as Tiled), XML Files should have the fo
 - If such item/entity has some text-based characteristic attached to it (such as information or a name), set it as characters.
 
 # Branch Workflow
-Since by the time of this presentation we don't know exactly how github branching works, the workflow stack to throughout the project is the following:
+The workflow stack to throughout the project is the following:
 - All commits will be done on the master branch
 - If one person is working on the project, commit using a descriptive title of the code modified
 - If more than one person will be working on the project, they must make a copy of the project and work on that copy and, whenever needed, the coder working on the main project should commit an executable build for the others to merge their code with theirs manually.
