@@ -65,12 +65,7 @@ Full Electronic Synthesizers
 ### Reference
 
 # SFX
-All sounds will come from the following soundfonts:
--
--
--
-
-#
-
-
-
+As of now, we're not completely sure what or how will everything sound like. However, we can confirm that all sounds will come from the following origins:
+- Kenney Game Assets (Vol. 1)
+- Royalty Free Assets
+- Own produced
