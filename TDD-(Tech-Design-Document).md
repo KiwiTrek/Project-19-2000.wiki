@@ -3,11 +3,10 @@
 * [Technical Goals](#technical-goals)
 * [Technical Risks and Solutions](#technical-risks-and-solutions)
 * [External Tools to Develop](#external-tools-to-develop)
-* [Code Style Guidelines](#code-style-guidelines)
+* [Code/File Style Guidelines](#codefile-style-guidelines)
 * [Branch Workflow](#branch-workflow)
 * [Code Reviews](#code-reviews)
 * [Performance Budgets](#performance-budgets)
-* [Assets list](#assets-list)
 * [Data Sharing](#data-sharing)
 * [Version list](#version-list)
 
@@ -54,10 +53,17 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
 |PugiXml|XML-File managing|
 
 
-# Code Style Guidelines 
+# Code/File Style Guidelines 
 ## Files and Directories Naming Conventions
   - Directories will be named using `TitleCase` : `Assets/Audio/Music`
   - Files will be named using `snake_case`: `main_title.png`
+
+### Assets format:
+  - Images (Tilesets, spritesheets, logos...): **.png**
+  - Audio files
+    - Music: **.ogg**
+    - SFX: **.wav**
+  - Font files: **.ttf/.png**
   
 ## Directories Organization:
 * Files will be organized by context and usage in the game, all the assets that need to be loaded at the same time together.
@@ -152,11 +158,6 @@ A good code should stick to the following guidelines:
   - GPU: NVIDIA GeForce GTX 680
   - Memory: 2 Gb (Minimum: 256 Mb)
 - Any of the software and hardware used for this project should be free/cracked (though we never encourage piracy and illegal use of software)
-
-# Assets list
-|Name			|Type			|Picture		|
-|-----------------------|-----------------------|-----------------------|
-|			|			|			|
 
 # Data Sharing
 All data will be shared in the following platforms:
