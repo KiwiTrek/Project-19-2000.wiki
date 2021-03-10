@@ -71,8 +71,12 @@ Full Electronic Synthesizers
 
 ## End
 ### Style
+An upgrade to the Hub theme. It'd be the equivalent of a battle theme for the hub. A culmination of the title screen and the hub to represent the struggle dealt throughout the game and the final decision between succumbing or start living again.
 ### Instrumentation
+Dark Pads + Piano or simply nothing/wind sounds.
 ### Reference
+- Final Fantasy VIII - The Extreme: https://www.youtube.com/watch?v=RVkcmx2l3WA
+- Dark Souls - Gwyn, Lord of Cinder: https://www.youtube.com/watch?v=AB6sOhQan9Y
 
 # SFX
 ## Ambience
@@ -87,4 +91,6 @@ Based on these points, the decision made by the team to fit most of the sound ef
 All sounds will come from the following origins:
 - Kenney Game Assets (Vol. 1)
 - Royalty Free Assets
+  - Music Loops: https://soundcloud.com/aaron-anderson-11/sets/rpg-maker-music-loops
+  - Voice Lines: https://bckr.itch.io/sdap
 - Own produced
