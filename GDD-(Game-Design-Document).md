@@ -102,7 +102,9 @@ The fight and your decisions will give you a new fate. Will it be better or wors
 
 
 2 Different endings:
+
 1 - If you have majority of good endings in the arcs: PERFECT FINALE
+
 2 - If you have majority of bad endings in the arcs: TERRIBLE FINALE
 
 
