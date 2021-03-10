@@ -81,7 +81,7 @@ Since the player will have to visit various locations, we cannot stick to one si
 - **It should not feel intrusive/annoying** to any location
 - **It should help with player feedback** by marking most of the decisions they're doing.
 
-Based on these points, the decision made by the team to fit most of the sound effects included in the game was to base them in 16-bit era sounds (such as the Mother series)
+Based on these points, the decision made by the team to fit most of the sound effects included in the game was to base them in 16-bit era sounds, such as the Mother series (SFX Reel Sample: https://www.youtube.com/watch?v=KSpCg5bdabk)
 
 ## Sources
 All sounds will come from the following origins:
