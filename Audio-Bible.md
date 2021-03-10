@@ -16,7 +16,7 @@ Music & SFX should follow one of these 2 philosophies:
 - Royalty Free Assets passed through an audio editing software (like Adobe Audition) to adapt to our game
 - Our own produced music with real instruments or synthesizers.
 
-# Music
+# Zone Music
 ## Title Screen & Options
 ### Style
 Ominous. Profound and dark tones with no melody. The main feeling we want to convey is overall eeriness, as it's going to be the first thing that players will experience when entering the game: this is not your usual game. This will not be pretty.
@@ -35,17 +35,7 @@ Piano solo.
 - Omori - Lost Library: https://www.youtube.com/watch?v=31jhk_A3mYk
 - Yume Nikki - Save Screen: https://www.youtube.com/watch?v=9UY4pJRkxmM
 
-## Battle
-### Style
-### Instrumentation
-### Reference
-
 ## School
-### Style
-### Instrumentation
-### Reference
-
-## Boss Battle
 ### Style
 ### Instrumentation
 ### Reference
@@ -77,6 +67,14 @@ Dark Pads + Piano or simply nothing/wind sounds.
 ### Reference
 - Final Fantasy VIII - The Extreme: https://www.youtube.com/watch?v=RVkcmx2l3WA
 - Dark Souls - Gwyn, Lord of Cinder: https://www.youtube.com/watch?v=AB6sOhQan9Y
+
+## Battles
+### Style
+- Field battles: 
+### Reference
+- Omori OST
+- Earthbound OST
+- Lisa OST
 
 # SFX
 ## Ambience
