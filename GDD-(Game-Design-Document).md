@@ -97,7 +97,9 @@ Epilogue:
 **Final Epilogue: Fighting Depression (NOW)**
 
 You finally cleared the three areas. You go back to your room. you have your friends reunited with you. You go back to sleep again. The loop ends like it began.
+
 The final boss awakens.
+
 The fight and your decisions will give you a new fate. Will it be better or worse? It all depends on you.
 
 
