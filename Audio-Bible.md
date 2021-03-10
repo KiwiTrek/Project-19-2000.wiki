@@ -37,8 +37,11 @@ Piano solo.
 
 ## School
 ### Style
+Childish. Something with nostalgic vibes; but with an eerie undertone to it. The school should not feel welcoming neither hostile. It's a place of uncomfortable tension, like something's going to jump to attack you at all time for the most frail of heart.
 ### Instrumentation
+A clock ticking, wind howling and a broken music box on the background.
 ### Reference
+- FNAF - Bonnie's Music Box: https://www.youtube.com/watch?v=T-E0fndFLiQ
 
 ## Festival
 ### Style
@@ -69,12 +72,14 @@ Dark Pads + Piano or simply nothing/wind sounds.
 - Dark Souls - Gwyn, Lord of Cinder: https://www.youtube.com/watch?v=AB6sOhQan9Y
 
 ## Battles
-### Style
-- Field battles: 
-### Reference
+### Style & Instrumentation
+- Field battles: 8-bit active music, reminiscent of the old days. Something tense but lighthearted, without sounding too eerie. The closest reference to it would be Undertale's Battle Theme (https://www.youtube.com/watch?v=JRU6GnETSN4).
+- Boss battles: Depending on the zone, each boss will have their own theme following with the zone's style & instrumentation.
+### References
 - Omori OST
 - Earthbound OST
 - Lisa OST
+- Undertale OST
 
 # SFX
 ## Ambience
