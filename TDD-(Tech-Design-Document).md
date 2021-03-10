@@ -60,6 +60,7 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
 
 ### Assets format:
   - Images (Tilesets, spritesheets, logos...): **.png**
+  - Video files (if used): **.mp4**
   - Audio files
     - Music: **.ogg**
     - SFX: **.wav**
