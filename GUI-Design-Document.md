@@ -20,6 +20,14 @@ Hitting the controls button in the options menu will show you this menu, which w
 
 # Overworld Menu
 ![Options](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu.png)
+Hitting the assigned menu key or button will show the options menu, with the following options:
+## Inventory
 ![Options Inventory](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu%20Inventory.png)
+## Skills
 ![Options Skills](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu%20Skills.png)
+## Skill Tree
 ![Options Skill Tree](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu%20SkillTree.png)
+## Equipment
+![Options Equipment](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu%20Equipment.png)
+## Stats
+![Options Stats](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu%20Stats.png)
