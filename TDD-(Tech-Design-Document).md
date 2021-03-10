@@ -66,7 +66,7 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
     - SFX: **.wav**
   - Font files: **.ttf/.png**
   
-## Directories Organization:
+### Directories Organization:
 * Files will be organized by context and usage in the game, all the assets that need to be loaded at the same time together.
 * Use descriptive names for the files.
 * Here an example, note that some assets require to be loaded all at once while other assets require to be loaded only at initialization (gui, font).
