@@ -8,10 +8,10 @@
 ## Playable Characters:
 
 **Main Character (Jack of all Trades + Buff/Debuff):**
-He is 23 years old guy. When he finished his studies he moved out from his parent’s house into a small apartment in the city. He doesn’t have many friends and doesn't really like getting out. His daily routine is going to work and then play some games or watch TV. Due to his problematic life, he has grown as a weak-willed introverted. Right now he is facing a strong depression, unsure of how to get out and enjoy life once again.
+He is 23 a years old guy. When he finished his studies he moved out from his parents' house into a small apartment in the city. He doesn’t have many friends and doesn't really like getting out. His daily routine is going to work and then play some games, watch TV or navigate the internet. Due to his problematic life, he has grown as a weak-willed and introverted person. Right now he is facing a strong depression, unsure of how to get out and enjoy life once again.
 
 **Grandfather (DPS, TUTORIAL):**
-He is Mc’s Grandad. He is a loving person, but he will do everything in order to protect his loved ones, even if that means getting into fights. And is the person whom the Mc had the best time with in his childhood, more than even his parents.
+He is Mc’s deceased Granfather. He is a loving person, but he will do everything in order to protect his loved ones, even if that means getting into fights. And is the person whom the Mc had the best time with in his childhood and is most fond of, more than even his parents.
 
 **Childhood friend (TANK, SCHOOL arc):**
 They met in the kindergarten, and then they went together to the school. The Mc used to have a very rough time with bullies, but it was thanks to his help that he could improve the situation. He is strong and prideful, he will always stand for the weak. Even though they do not share many interests, they consider themselves best friends.
@@ -35,8 +35,8 @@ A guy that he met while in his looking for work nightmare, one day they met on a
 ## Story Arcs
 
 **Prologue : Tutorial**
-Inside a lucid dream. Your grandfather appears, and he tells you that you are inside a dream, and that he will help you. Then the main character will have some freedom to look around, meanwhile the tutorial explains the basic controls. At the end, he will fight a tutorial boss with the grandfather help. After the fight, he will wake up and appear in his bed.
-He will explore the house a bit. First, in the living room, he will find his grandfather there, and will talk with him. He will tell him that in order to regain his happy life, he will have to go through different stages of his life. He will also be able to enter some of the buildings of the house. When he enters the first arc, the tutorial will be over.
+Inside a lucid dream. Your grandfather appears, and he tells you that you are inside a dream, and that he will help you. Then the main character will have some freedom to look around, meanwhile the tutorial explains the basic controls. At the end, he will fight a tutorial boss with the grandfather's help. After the fight, he will "wake up" and appear in his bed.
+He will explore the house a bit. First, in the living room, he will find his grandfather there, and will be told that he is still in a dream and that he wants to help him change his negative worldview in order to gain a happy life. To do that he will have to go through different stages of his life. He will also be told to check his room to access some of the functional locations to learn their purpose. When he enters the first arc, the tutorial will be over.
 
 
 **ARC 1 : School (10-12)**
@@ -59,7 +59,7 @@ epilogue: If you treat both the mini boss and the boss well you get the good end
 
 **ARC 2: The Festival (16-18)**
 
-Intro: He now starts remembering his highschool days. More specifically one day that he decided to go out on a festival, or more like, he was dragged out by one of his friends. The night started slowly, he was just bored drinking a beer, when one of the residents offered him some strange drug. He bought it.
+Intro: He now starts remembering his highschool days. More specifically one day that he decided to go out on a festival, or more like, he was dragged out by one of his friends. The night started slowly, he was just bored drinking a beer, when one of the people from the group you are in offered him some strange drug and he accepted.
 
 Knot: A bad trip. It was definitely a bad combination, drugs and someone who is not used to them. Not only that, he felt like he was in an unknown territory. First he started hallucinating, seeing things where there weren’t. Everyone was mocking and judging him. Someone even offered him more alcohol. The night was getting worse and worse, reaching the worst possible point.
 
@@ -92,7 +92,7 @@ Epilogue:
 
   - Good Ending: He remembers one of those Friday nights, when he finished his shift and headed home. And then, with a cold beer at hand, he played all night with one of his best friends.
 
- - Bad Ending: Exhaustion. Waking up a monday, feeling like you didn’t even sleep. Eye bags, a bad done sandwich. Your wallet is empty. Your boss yelling at you, a pile of dirty wishes. Every day was a nightmare.
+ - Bad Ending: Exhaustion. Waking up a monday, feeling like you didn’t even sleep. Eye bags, a poorly prepared sandwich. Your wallet is empty. Your boss yelling at you, a pile of dirty dishes. Every day was a nightmare.
 
 **Final Epilogue: Fighting Depression (NOW)**
 
