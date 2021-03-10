@@ -103,7 +103,7 @@ The final boss awakens.
 The fight and your decisions will give you a new fate. Will it be better or worse? It all depends on you.
 
 
-2 Different endings:
+**2 Different endings:**
 
 1 - If you have majority of good endings in the arcs: PERFECT FINALE
 
