@@ -4,19 +4,12 @@ Since we want to communicate an important message with our game, music will be v
 - **Evocative**: Music should be related with the feelings the main protagonist is feeling at the moment. If the overall sensation is happiness, music should be euphoric, the representation of happy.
 - **Instrumentally thematic**: Every moment should have a main instrument or timber associated to it (other than voice). One part could sound with a soloist piano, another could be childish items, or maybe use office/industrial sounds, rather than producing leitmotif-based music.
 
-# References
-- Yume Nikki OST: https://www.youtube.com/watch?v=v8CALgrhDvU&list=PLU4ktq2pWONsZjNJfmbfMY4jAU3KyZ871
-- Yume Nikki -Dream Diary- OST: https://www.youtube.com/watch?v=9UY4pJRkxmM&list=PLcfh66fuz-QouJooOSYvBj9jYdwG-JmXX
-- Omori OST: https://www.youtube.com/watch?v=9d9e6XmNn9Q&list=PLbANFjAlbtqLkcthrPJ7lqYcVTSwXr2L0
-- To The Moon OST: https://www.youtube.com/watch?v=LsAsJUTsYxs&list=PLAC8819EE061C2310
-- Eternal Sunshine of the Spotless Mind OST: https://www.youtube.com/watch?v=OI6nanFXxOI&list=PL9A26C61C0D36C198
-
 # Recording/Engineering Philosophy:
 Music & SFX should follow one of these 2 philosophies:
 - Royalty Free Assets passed through an audio editing software (like Adobe Audition) to adapt to our game
 - Our own produced music with real instruments or synthesizers.
 
-# Zone Music
+# Music
 ## Title Screen & Options
 ### Style
 Ominous. Profound and dark tones with no melody. The main feeling we want to convey is overall eeriness, as it's going to be the first thing that players will experience when entering the game: this is not your usual game. This will not be pretty.
@@ -76,10 +69,9 @@ Dark Pads + Piano or simply nothing/wind sounds.
 - Field battles: 8-bit active music, reminiscent of the old days. Something tense but lighthearted, without sounding too eerie. The closest reference to it would be Undertale's Battle Theme (https://www.youtube.com/watch?v=JRU6GnETSN4).
 - Boss battles: Depending on the zone, each boss will have their own theme following with the zone's style & instrumentation.
 ### References
-- Omori OST
-- Earthbound OST
-- Lisa OST
-- Undertale OST
+- Omori OST: https://www.youtube.com/playlist?list=PLjVJKciKS1hix25PtAg-oTp4c22lP4xFi
+- Earthbound OST: https://www.youtube.com/watch?v=AOSMoEKox8g&list=PL89C8F7BE4752C3D4
+- Lisa OST: https://www.youtube.com/playlist?list=PLXYzszrhw_oEOOZZsT7ojc4ev4N3G15ps
 
 # SFX
 ## Ambience
