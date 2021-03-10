@@ -19,7 +19,7 @@ Music & SFX should follow one of these 2 philosophies:
 # Music
 ## Title Screen & Options
 ### Style
-Ominous. Profound and dark tones with no melody. The main feeling we want to convey is overall eeriness.
+Ominous. Profound and dark tones with no melody. The main feeling we want to convey is overall eeriness, as it's going to be the first thing that players will experience when entering the game: this is not your usual game. This will not be pretty.
 ### Instrumentation
 Dark Pad (+ Static in the case of the Title Screen)
 ### Reference
@@ -28,21 +28,31 @@ Dark Pad (+ Static in the case of the Title Screen)
 
 ## Hub (Home)
 ### Style
-Ethereal. Makes you feel numb but also at peace. Simple, yet charming.
+Ethereal. Makes you feel numb but also at peace. Simple, yet charming. This is the place of rest; but it doesn't have to feel warm. It's the only place where you feel stable, calm.
 ### Instrumentation
 Piano solo.
 ### Reference
 - Omori - Lost Library: https://www.youtube.com/watch?v=31jhk_A3mYk
 - Yume Nikki - Save Screen: https://www.youtube.com/watch?v=9UY4pJRkxmM
 
+## Battle
+### Style
+### Instrumentation
+### Reference
+
 ## School
+### Style
+### Instrumentation
+### Reference
+
+## Boss Battle
 ### Style
 ### Instrumentation
 ### Reference
 
 ## Festival
 ### Style
-Punk / rock concert. Noise, lots of guitars. Rebel & Euphoric.
+Punk / rock concert. Noise, lots of guitars. Rebel & Euphoric. The music here should feel diegetic, as it's the music the artists are playing at that event, which also represents what the protagonist was feeling back then.
 ### Instrumentation
 Basic Punk Rock instruments: Drums, Bass, Guitar & Overall Shouting
 ### References
@@ -52,7 +62,7 @@ Basic Punk Rock instruments: Drums, Bass, Guitar & Overall Shouting
 
 ## Jobs
 ### Style
-Industrial, Dark Techno. Reminiscent of a factory or 90's internet.
+Industrial, Dark Techno. Reminiscent of a factory or 90's internet. The last act before the end will feel more distant and mechanical to reflect turmoil and the difficulties of his closest lifestyle at the moment.
 ### Instrumentation
 Full Electronic Synthesizers
 ### References
@@ -65,7 +75,16 @@ Full Electronic Synthesizers
 ### Reference
 
 # SFX
-As of now, we're not completely sure what or how will everything sound like. However, we can confirm that all sounds will come from the following origins:
+## Ambience
+Since the player will have to visit various locations, we cannot stick to one single ambientation for the sound effects. As such, all sounds will have to follow these key points:
+- **It should feel generic** enough to fit all settings.
+- **It should not feel intrusive/annoying** to any location
+- **It should help with player feedback** by marking most of the decisions they're doing.
+
+Based on these points, the decision made by the team to fit most of the sound effects included in the game was to base them in 16-bit era sounds (such as the Mother series)
+
+## Sources
+All sounds will come from the following origins:
 - Kenney Game Assets (Vol. 1)
 - Royalty Free Assets
 - Own produced
