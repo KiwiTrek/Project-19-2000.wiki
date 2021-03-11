@@ -5,6 +5,7 @@ The GUI Design Document is intended to be used as a main reference for the struc
 # Main Menu
 ![Game Title](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20GameTitle.png)
 This main menu covers the basic options required in our project, and is inspired from Scott Cawthon's Five Nights at Freddy's Title Screen Menu.
+
 ![FNAF Menu](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/References/FNAF%20Menu.jpg)
 
 # Options
@@ -53,8 +54,6 @@ This combat menu is mainly inspired by LISA: The Painful and Earthbound.
 NOTE: To clarify, the box that shows the combat menu and character dialog will change. Just the way Pokemon Mistery Dungeon, Explorers of Sky does it.
 
 ![PMD EOS 1](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/References/PMD%20EOS%20Menu1.png)
-As it can be seen, the dialog box is more opaque than the combat box. Something like this will be done in our combat menu.
-![PMD EOS 2](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/References/PMD%20EOS%20Menu2.png)
 
 # Shop Menu
 ![Shop Menu](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20ShopMenu.png)
@@ -62,6 +61,6 @@ During the course of the game, the player will be able to access multiple shops 
 ![Shop Menu Buy&Sell](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20ShopMenu%20Buy%26Sell.png)
 Furthermore, thye player will be able to buy the aforementioned unique products by hitting the buy button, and will be able to sell unwanted stuff with the sell button.
 
-#Game Over Screen
+# Game Over Screen
 ![Game Over](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20GameOver.png)
 At last, if the player succumbs to their demise, this will be the game over screen they see, where they will be able to choose between going back to the last checkpoint, go to the title screen, or quit the game.
