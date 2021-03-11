@@ -32,11 +32,14 @@ First of all, the title should be written. Internally, we have determined some t
 ## Bug labels
 For each of the bugs, the QA lead will assign one label to determine the priority for the team to work in. The labels are the following ones:
 
-***
-WIP
-- **TODO**: Paste photos of the labels
-- **TODO**: Define each label here in a list;
-***
+![QA Bug Report Labels](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/QA%20Bug%20Report%20Labels.JPG?raw=true)
+ * **CRUCIAL:** If an issue is marked as **CRUCIAL** by the QA Lead, it takes more importance and priority respect any other work. The issue has to be solved immediately.
+ * **HIGH PRIORITY:** An issue marked as **HIGH PRIORITY** refers to a bug, with higher importance than the rest of them. It should be treated firstly on the QA weeks.
+ * **BUG:** As the testers find non-several issues, the QA Lead will mark them with the **BUG** label. That means that it will be treated, with its level of importance, in the QA weeks.
+ * **Fixed / Testing:** This label means that a solution to a bug has been tried, but it is still pending to be tested. When the process is finally over, the issue gets closed.
+ * **Not valid:** An issue tagged as **Not valid** means that the issue has no consideration to the team. It means that it does not follow the bug report format, or the explanations are not clear enough.
+ * **Duplicated:** As there is the possibility to have many testers in the team, we consider that few of us encounter the same exact issue. If done, the QA Lead indicates the less explanatory issue as **Duplicated**.
+ * **+ Info needed:** When an issue is marked as **+ Info needed** by the QA Lead, means that extra information has to be delivered in a more clearer and understanding way.
 
 For each Quality Assistance week assigned, the QA Lead will review and describe to the rest of the team the remaining issues. The team will decide whether _Fixed, Not valid and +info needed_ issues will be closed, or they will keep open for the future to be fixed. For those bugs marked as _CRUCIAL, HIGH PRIORITY and BUG_, the team will decide the priority of each bug and making a list with the order.
 
