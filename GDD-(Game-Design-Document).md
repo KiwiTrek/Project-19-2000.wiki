@@ -60,9 +60,9 @@ epilogue: If you treat both the mini boss and the boss (trough dialogues) well y
 
 **ARC 2: The Festival (16-18)**
 
-Intro: He now starts remembering his highschool days. More specifically one day that he decided to go out on a festival, or more like, he was dragged out by one of his friends. The night started slowly, he was just bored drinking a beer, when one of the people from the group you are in offered him some strange drug and he accepted.
+Intro: He now starts remembering his highschool days. More specifically one day that he decided to go out on a festival, or more like, he was dragged out by one of his friends. There is a lady in the bar, having a coctel, she is his former love interest, and always been very nice to him. The night started slowly, he was just bored drinking a beer, when one of the people from the group you are in offered him some strange drug and he accepted.
 
-Knot: A bad trip. It was definitely a bad combination, drugs and someone who is not used to them. Not only that, he felt like he was in an unknown territory. First he started hallucinating, seeing things where there weren’t. Everyone was mocking and judging him. Someone even offered him more alcohol. The night was getting worse and worse, reaching the worst possible point.
+Knot: A bad trip. It was definitely a bad combination, drugs and someone who is not used to them. Not only that, he felt like he was in an unknown territory. First he started hallucinating, seeing things where there weren’t. Everyone was mocking and judging him. Someone even offered him more alcohol. The night was getting worse and worse, reaching the worst possible point. 
 
 *mini boss:* Bad trip
 
@@ -81,13 +81,13 @@ If you treat both the mini boss and the boss (trough dialogues) well you get the
 
 **ARC 3: Work (23)**
 
-Intro: When he finished the university, the first thing he started doing was looking for a decent job, he wandered the streets, trying different places.
+Intro: When he finished the university, the first thing he started doing was looking for a decent job, he wandered the streets, trying different places. One night, while paying games, he met a guy in a late night lobby, they shared many interest and from this point on started playing games together.
 
 Knot: He finally found a job. As a kitchen porter in a fast food place. The job was bad but not terrible, the worst part was the other employees. Even worse, his boss was an awful person, he asked again and again to work extra unpaid hours, threatening to fire him.
 
 *mini boss:* a bad boss / Karen
 
-Outcome: He finally quit that job, and found another one. It was just a bit better, but had to work many many hours a week. He almost had no time to sleep and even less to do other things. He was exhausted, desiring to live no more. The enemies you face are stronger and rarer, or maybe it is that you are just too tired, you do not know the answer.
+Outcome: He finally quit that job, and found another one. It was just a bit better, but had to work many many hours a week. He almost had no time to sleep and even less to do other things. He was exhausted, desiring to live no more. The enemies you face are stronger and rarer, or maybe it is that you are just too tired, you do not know the answer. At some point he found an abandoned cat, and decided to take him home.
 
 *final boss:* Boring Routine
 
