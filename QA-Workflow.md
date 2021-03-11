@@ -41,7 +41,7 @@ For each of the bugs, the QA lead will assign one label to determine the priorit
  * **Duplicated:** As there is the possibility to have many testers in the team, we consider that few of us encounter the same exact issue. If done, the QA Lead indicates the less explanatory issue as **Duplicated**.
  * **+ Info needed:** When an issue is marked as **+ Info needed** by the QA Lead, means that extra information has to be delivered in a more clearer and understanding way.
 
-For each Quality Assistance week assigned, the QA Lead will review and describe to the rest of the team the remaining issues. The team will decide whether _Fixed, Not valid and +info needed_ issues will be closed, or they will keep open for the future to be fixed. For those bugs marked as _CRUCIAL, HIGH PRIORITY and BUG_, the team will decide the priority of each bug and making a list with the order.
+For each Quality Assistance week assigned, the QA Lead will review and describe to the rest of the team the remaining issues. The team will decide whether _Fixed, Not valid and +info needed_ issues will be closed, or they will keep open for the future to be fixed. For those bugs marked as _CRUCIAL, HIGH PRIORITY and BUG_, the team will decide the priority list.
 
 # Process for Quality Testing
 ***
