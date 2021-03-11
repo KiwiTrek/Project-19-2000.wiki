@@ -8,7 +8,7 @@
 ## Playable Characters:
 
 **Main Character (Jack of all Trades + Buff/Debuff):**
-He is 23 a years old guy. When he finished his studies he moved out from his parents' house into a small apartment in the city. He doesn’t have many friends and doesn't really like getting out. His daily routine is going to work and then play some games, watch TV or navigate the internet. Due to his problematic life, he has grown as a weak-willed and introverted person. Right now he is facing a strong depression, unsure of how to get out and enjoy life once again.
+He is a 23 years old guy. When he finished his studies he moved out from his parents' house into a small apartment in the city. He doesn’t have many friends and doesn't really like getting out. His daily routine is going to work and then play some games, watch TV or navigate the internet. Due to his problematic life, he has grown as a weak-willed and introverted person. Right now he is facing a strong depression, unsure of how to get out and enjoy life once again.
 
 **Grandfather (DPS, TUTORIAL):**
 He is Mc’s deceased Granfather. He is a loving person, but he will do everything in order to protect his loved ones, even if that means getting into fights. And is the person whom the Mc had the best time with in his childhood and is most fond of, more than even his parents.
