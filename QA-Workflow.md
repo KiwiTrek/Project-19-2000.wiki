@@ -1,7 +1,12 @@
 # Index
-***
-- **TODO**: Si hace falta hacer un index de esta pagina, hacerlo aqui
-***
+* [Introduction](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#introduction)
+* [Workflow](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#workflow)
+* [Milestones Delivery Protocol](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#milestones-delivery-protocol)
+* [Bug & Glitch detection](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#bug--glitch-detection)
+  + [Bug Report Template](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#bug-report-template)
+  + [Bug Labels](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#bug-labels)
+* [Process for Quality Testing](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#process-for-quality-testing)
+* [Software Used](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#software-used)
 
 # Introduction
 Throughout most of the week before each delivery, there's going to be a week dedicated to Quality Assurance. To deliver what we'd believed to be a good product, our workflow will be the following:
