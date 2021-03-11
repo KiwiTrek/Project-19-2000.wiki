@@ -17,7 +17,7 @@ He is Mc’s deceased Granfather. He is a loving person, but he will do everythi
 They met in the kindergarten, and then they went together to the school. The Mc used to have a very rough time with bullies, but it was thanks to his help that he could improve the situation. He is strong and prideful, he will always stand for the weak. Even though they do not share many interests, they consider themselves best friends.
 
 **Extroverted friend (HEALER, FESTIVAL arc):**
-They met in highschool. One day he saw the MC sitting alone, and he decided to approach him. The instant they met they fancied each other a lot, and had a lot of fun, he helped him with the studies and everything he could. The extroverted friend used to hang out a lot with others, but the MC always decided to pass. He doesn't like trouble but he is always the center of attention. Everyone likes him because of his kind and easy going personality. The true socializer.
+They met in highschool. One day he saw the MC sitting alone, and he decided to approach him. The instant they met they fancied each other a lot, and had a lot of fun, he helped him with the studies and everything he could. The extroverted friend used to hang out a lot with others, but the MC always decided to pass. He doesn't like trouble but he is alway the center of attention. Everyone likes him because of his kind and easy going personality. The true socializer.
 
 ## NPCs
 **Video Game Influence (SCHOOL arc):**  *video game character name* was a character from his favorite game series that he always looked up to, that game series taught him many life lessons that neither the school nor his parents would teach him, *character name* is always looking at the bright side and face adversities a cold and calculated way-
@@ -40,6 +40,7 @@ He will explore the house a bit. First, in the living room, he will find his gra
 
 
 **ARC 1 : School (10-12)**
+
 Intro: You remember the first few days of school, and when you met your childhood friend.
 
 Knot: You remember the worst memories, when the other students bullied you, The mini-boss is the head of the bullies. You can also find one of the friendly NPCs, the Video game Influence.
