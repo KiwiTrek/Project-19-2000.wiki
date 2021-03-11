@@ -88,5 +88,5 @@ When finally finished each Playtesting Session, the QA Lead will review all of t
 All tools and software used for Quality Assurance are under Github Issues. From reporting a bug with its internal properties to the QA Lead to decide whether it's crucial for the development of the game, or a simple Bug to work on it.
 
 ***
- - **TODO**:  No sé si usaremos el sistema de sprints (no me acuerdo del programa) para meter ahí los bugs identificados como CRUCIAL y HIGH PRIORITY. 
+ - **TODO**:  No sé si usaremos el sistema de sprints (no me acuerdo del programa) para meter ahí los bugs identificados como CRUCIAL y HIGH PRIORITY, en ese caso especificarlo en el documento y en software used.
 ***
