@@ -51,7 +51,7 @@ Outcome: You also remember how one of the teachers bullied you. The enemies also
 
 *final boss:* For some reason, one of the teachers hated you a lot and enjoyed making you fail exams. 
 
-epilogue: If you treat both the mini boss and the boss well you get the good ending of this arc, if not, the bad one.
+epilogue: If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
 
  - Good ending: You remember that it wasn’t that bad. Even remember when the bullied came and apologized to you. Yes, it wasn’t that bad.
 
@@ -70,7 +70,9 @@ Outcome: The bad trip was over, but now he was feeling ashamed. Everyone was loo
 
 *final boss:* The Police
 
-Epilogue: He wakes up in a commissary. The officer just scolds him a bit, asking him to not do that again. They instantly can tell that he is not a bad guy, he is just kinda wasted and hung out with the wrong people, they give him a small talk about how to not let himself get involved with any kind of drugs again. Then he can finally go back home. 
+Epilogue: He wakes up in a commissary. The officer just scolds him a bit, asking him to not do that again. They instantly can tell that he is not a bad guy, he is just kinda wasted and hung out with the wrong people, they give him a small talk about how to not let himself get involved with any kind of drugs again. Then he can finally go back home.
+
+If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
 
  - Good Ending: you remember, After finally getting home, laying in bed trying to get a hold of himself, when you hear the buzzing of your phone, is the friend that asked you to go to the party, he apologizes and tells you he feels guilty of how you ended, he tells you he is never going to hang out with that kind of people. 
 
@@ -89,7 +91,7 @@ Outcome: He finally quit that job, and found another one. It was just a bit bett
 
 *final boss:* Boring Routine
 
-Epilogue: 
+Epilogue: If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
 
   - Good Ending: He remembers one of those Friday nights, when he finished his shift and headed home. And then, with a cold beer at hand, he played all night with one of his best friends.
 
