@@ -4,6 +4,7 @@
 * [Controls](#controls)
 * [Features](#gameplay-features)
 # Game Pillars
+![This should be an image2!](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Pillars%20Diagram.png)
 ![This should be an image!](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Game%20Pillars%20Diagram.png)
 
 # Narrative Structure
