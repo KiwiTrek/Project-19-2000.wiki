@@ -1,24 +1,24 @@
 # Index
-* [Introduction](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#introduction)
-* [Workflow](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#workflow)
-* [Milestones Delivery Protocol](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#milestones-delivery-protocol)
-* [Bug & Glitch detection](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#bug--glitch-detection)
-  + [Bug Report Template](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#bug-report-template)
-  + [Bug Labels](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#bug-labels)
-* [Process for Quality Testing](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#process-for-quality-testing)
-* [Software Used](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow/_edit#software-used)
+* [Introduction](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#introduction)
+* [Workflow](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#workflow)
+* [Milestones Delivery Protocol](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#milestones-delivery-protocol)
+* [Bug & Glitch detection](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#bug--glitch-detection)
+  + [Bug Report Template](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#bug-report-template)
+  + [Bug Labels](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#bug-labels)
+* [Process for Quality Testing](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#process-for-quality-testing)
+* [Software Used](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#software-used)
 
 # Introduction
 Throughout most of the week before each delivery, there's going to be a week dedicated to Quality Assurance. To deliver what we'd believed to be a good product, our workflow will be the following:
 
 # Workflow
 ***
-- **TODO**: No sé que tengo que hacer aqui
+- **TODO**: No sé muy bien que tengo que hacer aqui
 ***
 
 # Milestones Delivery Protocol
 ***
-- **TODO**: No sé que tengo que hacer aqui
+- **TODO**: No sé muy bien que tengo que hacer aqui
 ***
 
 # Bug & Glitch detection
@@ -33,8 +33,9 @@ First of all, the title should be written. Internally, we have determined some t
 For each of the bugs, the QA lead will assign one label to determine the priority for the team to work in. The labels are the following ones:
 
 ***
+WIP
 - **TODO**: Determine bug labels (such as _CRUCIAL, HIGH PRIORITY, BUG, Duplicated, Not valid, +info needed, Fixed,..._);
-- **TODO**: Make bug labels in the GitHub and paste here a photo;
+- **TODO**: Make bug labels in the GitHub and paste here a photo of them;
 - **TODO**: Define each label here in a list;
 ***
 
@@ -42,7 +43,7 @@ For each Quality Assistance week assigned, the QA Lead will review and describe 
 
 # Process for Quality Testing
 ***
-- **TODO**: WIP
+- **TODO**: No sé muy bien que tengo que hacer aqui
 ***
 
 # Software Used
