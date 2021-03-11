@@ -1,4 +1,48 @@
-Throughout most of the week before each delivery, there's going to be a week dedicated for Quality Assurance. To deliver what we'd believe it'd be a good product, our workflow will be the following:
-# 1.
-# 2.
-# 3.
+# Index
+***
+- **TODO**: Si hace falta hacer un index de esta pagina, hacerlo aqui
+***
+
+# Introduction
+Throughout most of the week before each delivery, there's going to be a week dedicated to Quality Assurance. To deliver what we'd believed to be a good product, our workflow will be the following:
+
+# Workflow
+***
+- **TODO**: No sé que tengo que hacer aqui
+***
+
+# Milestones Delivery Protocol
+***
+- **TODO**: No sé que tengo que hacer aqui
+***
+
+# Bug & Glitch detection
+Any bug or issue that testers encounter at any time, should be reported in Github Issues. It's as simple as clicking on _New Issue_, and opening and filling the bug report template.
+## Bug Report Template
+First of all, the title should be written. Internally, we have determined some types of bugs, such as _Art, Audio, Player, Enemies, UI, Scene, Rendering, Other_. After all, the template must be filled in order to classify and define the bug properly. We have used the following process:
+ * **Bug severity:** A intensity meter to define the priority taken by the team to fix defined bugs.
+ * **Bug description/reproduction step by step:** An ordered list with the process to reproduce the defined bug.
+ * **What might be occurring? Any possible solution?** An open question in which the tester may think about a possible solution or just where will the problem be in.
+ * **Any extra useful content?** If the tester had any extra information about the bug, should be defined here.
+## Bug labels
+For each of the bugs, the QA lead will assign one label to determine the priority for the team to work in. The labels are the following ones:
+
+***
+- **TODO**: Determine bug labels (such as _CRUCIAL, HIGH PRIORITY, BUG, Duplicated, Not valid, +info needed, Fixed,..._);
+- **TODO**: Make bug labels in the GitHub and paste here a photo;
+- **TODO**: Define each label here in a list;
+***
+
+For each Quality Assistance week assigned, the QA Lead will review and describe to the rest of the team the remaining issues. The team will decide whether _Fixed, Not valid and +info needed_ issues will be closed, or they will keep open for the future to be fixed. For those bugs marked as _CRUCIAL, HIGH PRIORITY and BUG_, the team will decide the priority of each bug and making a list with the order.
+
+# Process for Quality Testing
+***
+- **TODO**: WIP
+***
+
+# Software Used
+All tools and software used for Quality Assurance are under Github Issues. From reporting a bug with its internal properties to the QA Lead to decide whether it's crucial for the development of the game, or a simple Bug to work on it.
+
+***
+ - **TODO**:  No sé si usaremos el sistema de sprints (no me acuerdo del programa) para meter ahí los bugs identificados como CRUCIAL y HIGH PRIORITY. 
+***
