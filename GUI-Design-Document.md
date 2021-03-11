@@ -2,6 +2,9 @@
 
 The GUI Design Document is intended to be used as a main reference for the structure of our GUI, and as a guide on how to navigate it without issues. Furthermore, references and other details will be shown here.
 
+# Flowchart
+![flowchart](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Flowchart.png)
+
 # Main Menu
 ![Game Title](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20GameTitle.png)
 This main menu covers the basic options required in our project, and is inspired from Scott Cawthon's Five Nights at Freddy's Title Screen Menu.
