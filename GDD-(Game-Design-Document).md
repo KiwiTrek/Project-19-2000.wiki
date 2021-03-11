@@ -1,10 +1,17 @@
 # Index
 * [Game Pillars](#game-pillars)
 * [Narrative Structure](#narrative-structure)
+* [Controls](#controls)
+* [Features](#gameplay-features)
 # Game Pillars
 ![This should be an image!](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Game%20Pillars%20Diagram.png)
 
 # Narrative Structure
+
+**Context**
+
+We are in the 21th century, following the steps of a 23 years old youngster. He has had a pitiful life. Got bullied in school, never learnt ow to hang out and is now trapped in a vicious routine. He is now under a strong depression, isolated from the world. This game is about him going over his memories, remembering all what happened to him and fighting his inner demons. He will be joined by some of the good influences he had in life, his grandfather, his friends... Maybe he will accomplish his victory, and will regain the reins of his life. Or he might fail. It all depends on you.
+
 ## Playable Characters:
 
 **Main Character (Jack of all Trades + Buff/Debuff):**
@@ -39,7 +46,7 @@ Inside a lucid dream. Your grandfather appears, and he tells you that you are in
 He will explore the house a bit. First, in the living room, he will find his grandfather there, and will be told that he is still in a dream and that he wants to help him change his negative worldview in order to gain a happy life. To do that he will have to go through different stages of his life. He will also be told to check his room to access some of the functional locations to learn their purpose. When he enters the first arc, the tutorial will be over.
 
 
-**ARC 1 : School (10-12)**
+**ARC 1 : School (10-12 years old)**
 
 Intro: You remember the first few days of school, and when you met your childhood friend.
 
@@ -58,7 +65,7 @@ epilogue: If you treat both the mini boss and the boss (trough dialogues) well y
  - Bad ending: Just like you remember, it was completely garbage and horrible. The only good thing was your childhood friend.
 
 
-**ARC 2: The Festival (16-18)**
+**ARC 2: The Festival (16-18 years old)**
 
 Intro: He now starts remembering his highschool days. More specifically one day that he decided to go out on a festival, or more like, he was dragged out by one of his friends. There is a lady in the bar, having a coctel, she is his former love interest, and always been very nice to him. The night started slowly, he was just bored drinking a beer, when one of the people from the group you are in offered him some strange drug and he accepted.
 
@@ -79,7 +86,7 @@ If you treat both the mini boss and the boss (trough dialogues) well you get the
  - Bad Ending: You remember reaching home, laying in bed and just trying to forget everything, the night was horrible, you think you shouldn't have gone out in the 1st place 
 
 
-**ARC 3: Work (23)**
+**ARC 3: Work (23 years old)**
 
 Intro: When he finished the university, the first thing he started doing was looking for a decent job, he wandered the streets, trying different places. One night, while paying games, he met a guy in a late night lobby, they shared many interest and from this point on started playing games together.
 
@@ -97,7 +104,7 @@ Epilogue: If you treat both the mini boss and the boss (trough dialogues) well y
 
  - Bad Ending: Exhaustion. Waking up a monday, feeling like you didn’t even sleep. Eye bags, a poorly prepared sandwich. Your wallet is empty. Your boss yelling at you, a pile of dirty dishes. Every day was a nightmare.
 
-**Final Epilogue: Fighting Depression (NOW)**
+**Final Epilogue: Fighting Depression (Present)**
 
 You finally cleared the three areas. You go back to your room. you have your friends reunited with you. You go back to sleep again. The loop ends like it began.
 
@@ -110,10 +117,14 @@ The fight and your decisions will give you a new fate. Will it be better or wors
 
 1 - If you have majority of good endings in the arcs: PERFECT FINALE
 
+The perfect finale is designed in a way that the Main Character will end sane. He will get over of his depression and start enjoying life again. He will start getting out with his friends, find a better job and even dating. Life is not as sad and miserable as he thought, and thanks to his struggles he will become once again a good citizen.
+
 2 - If you have majority of bad endings in the arcs: TERRIBLE FINALE
 
+Ah, depression an anxiety. Altought you went through old memories and found forgotten friends. He will not be able to get over his illness, and will stay in his small house. Alone, lost and despaired. He might even take another step, closer to the end...
 
-# Controls and Gameplay features
+
+# Controls
 ## Keyboard control
 
 - Arrow keys: normal movement
@@ -128,10 +139,28 @@ The fight and your decisions will give you a new fate. Will it be better or wors
 - B: Cancel
 - X/Start: Menu
 
-## Features
-* Sanity system
-* Combat
-* Puzzles
-* items 
-* Skill tree
-* 4 member Party System
+# Gameplay features
+
+* Sanity system:
+
+The sanity system works in two ways. In the combat it will affect the stats and attacks of the Main Character, similar to a unique mechanic for him. Outside of the combat it has another use. Every arc the MC will interact with mini bosses and bosses, and will be able to forgive them or not. If he goes the "good" path, he will s323242 a Good ending (will end sane) if he doesn't do that, he will have a bad ending (insane).
+
+* Combat:
+
+The combat works similar as a classic turn based rpg. We will have several stats (damage, defense, speed...). Different enemies and bosses. Expect a polished and fun to play combat.
+
+* Puzzles:
+
+Puzzles are present everwyhere, in the tutorial and the arcs. Altought they are not really hard, you will have to spend some time thinking about them. This game is not only about combat, but also about thinking. You will need to sucessfully figure them out in order to avance.
+
+* Items:
+
+Expect classic items of an RPG. We have potions, armours and weapons. All to help the player to become stronger and survive the hardest battles.
+
+* Skill tree:
+
+To have more diversity in the customization of the party, each member will have a different skill tree. Every time you level up you will gain a skill point, then you will be able to use them to unlock new skills. But be careful, you can not have all of them, every time you make a choice, you will unlock a new path, but locking its counterpart. Choose wisely.
+
+* 4 member Party System:
+
+As one of the core features, you will be able to command a 4 member party. You will start slowly, the members will join you one at a time. Expect a Damage dealer, a Tank, a Healer and the main character, a well balanced character and the only one with strong buffs and debuffs. 
