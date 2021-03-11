@@ -75,4 +75,4 @@ For the last week, before the Gold release, we're planning on doing some QA test
 |We have some spare time from one of the previous week|Start working on the next week's sprint|
 |A member is not available to finish their assignments|Move the task to another user to finish|
 |A member finishes their assignments in time|Either help on other people's tasks or maybe advance in future items as long as they're willing. We don't encourage to keep our members working all the time.|
-|A bug appears|Depending on its severity, it should be moved to either the following week or the QA week. If it makes commiting an executable version of our game impossible, it should solved inmediately.|
+|A bug appears|Depending on its severity, it should be moved to either the following week or the QA week. If it makes commiting an executable version of our game impossible, it should solved immediately.|
