@@ -34,8 +34,7 @@ For each of the bugs, the QA lead will assign one label to determine the priorit
 
 ***
 WIP
-- **TODO**: Determine bug labels (such as _CRUCIAL, HIGH PRIORITY, BUG, Duplicated, Not valid, +info needed, Fixed,..._);
-- **TODO**: Make bug labels in the GitHub and paste here a photo of them;
+- **TODO**: Paste photos of the labels
 - **TODO**: Define each label here in a list;
 ***
 
