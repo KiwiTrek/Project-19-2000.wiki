@@ -87,7 +87,7 @@ Knot: He finally found a job. As a kitchen porter in a fast food place. The job 
 
 *mini boss:* a bad boss / Karen
 
-Outcome: He finally quit that job, and found another one. It was just a bit better, but had to work many many hours a week. He almost had no time to sleep and even less to do other things. He was exhausted, desiring to live no more.
+Outcome: He finally quit that job, and found another one. It was just a bit better, but had to work many many hours a week. He almost had no time to sleep and even less to do other things. He was exhausted, desiring to live no more. The enemies you face are stronger and rarer, or maybe it is that you are just too tired, you do not know the answer.
 
 *final boss:* Boring Routine
 
