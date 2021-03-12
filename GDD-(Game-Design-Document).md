@@ -3,6 +3,7 @@
 * [Narrative Structure](#narrative-structure)
 * [Controls](#controls)
 * [Features](#gameplay-features)
+* [Quests](#quests)
 # Game Pillars
 ![This should be an image2!](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Pillars%20Diagram.png)
 ![This should be an image!](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Game%20Pillars%20Diagram.png)
@@ -172,13 +173,16 @@ As one of the core features, you will be able to command a 4 member party. You w
 ## Main Quests: 
 
  - Complete ARC 1
+
 Reward: + X gold, + X exp
 
  - Complete ARC 2
+
 Reward: + X gold, + X exp
 
  - Complete ARC 3
-Reward: + X gold, + X exp
+Reward: + X gold, + 
+X exp
 
  - Beat the Final Boss
 
