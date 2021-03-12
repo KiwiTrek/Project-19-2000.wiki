@@ -4,7 +4,7 @@
 * [Music](#music)
   * [Title Screen & Options](#title-screen-&-options)
   * [Tutorial zone](#tutorial-zone)
-  * [Hub (Home)](#hub-(home))
+  * [Hub (Home)](#hub-home)
   * [School](#school)
   * [Festival](#festival)
   * [Jobs](#jobs)
