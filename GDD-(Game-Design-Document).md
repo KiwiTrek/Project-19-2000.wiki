@@ -1,7 +1,9 @@
 # Index
 * [Game Pillars](#game-pillars)
 * [Narrative Structure](#narrative-structure)
+  * [Context](#context)
   * [Playable Characters](#playable-characters)
+    * [Main Character](#main-character)
   * [NPCs](#npcs)
   * [Story Arcs](#story-arcs)
 * [Controls](#controls)
@@ -18,104 +20,142 @@
 ![This should be an image!](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Game%20Pillars%20Diagram.png)
 
 # Narrative Structure
-
-**Context**
-
+## Context
 We are in the 21th century, following the steps of a 23 years old youngster. He has had a pitiful life. Got bullied in school, never learnt ow to hang out and is now trapped in a vicious routine. He is now under a strong depression, isolated from the world. This game is about him going over his memories, remembering all what happened to him and fighting his inner demons. He will be joined by some of the good influences he had in life, his grandfather, his friends... Maybe he will accomplish his victory, and will regain the reins of his life. Or he might fail. It all depends on you.
 
 ## Playable Characters
 
-**Main Character (Jack of all Trades + Buff/Debuff):**
+### Main Character
+- **Jack of all Trades + Buff/Debuff**
+
 He is a 23 years old guy. When he finished his studies he moved out from his parents' house into a small apartment in the city. He doesn’t have many friends and doesn't really like getting out. His daily routine is going to work and then play some games, watch TV or navigate the internet. Due to his problematic life, he has grown as a weak-willed and introverted person. Right now he is facing a strong depression, unsure of how to get out and enjoy life once again.
 
-**Grandfather (DPS, TUTORIAL):**
+### Grandfather
+- **DPS**
+- Found in the Prologue
+
 He is Mc’s deceased Grandfather. He is a loving person, but he will do everything in order to protect his loved ones, even if that means getting into fights. And is the person whom the Mc had the best time with in his childhood and is most fond of, more than even his parents.
 
-**Childhood friend (TANK, SCHOOL arc):**
+### Childhood Friend
+- **TANK**
+- Found in the School Arc
+
 They met in the kindergarten, and then they went together to the school. The Mc used to have a very rough time with bullies, but it was thanks to his help that he could improve the situation. He is strong and prideful, he will always stand for the weak. Even though they do not share many interests, they consider themselves best friends.
 
-**Extroverted friend (HEALER, FESTIVAL arc):**
+### Extroverted Friend
+- **HEALER**
+- Found in the Festival Arc
+
 They met in high school. One day he saw the MC sitting alone, and he decided to approach him. The instant they met they fancied each other a lot, and had a lot of fun, he helped him with the studies and everything he could. The extroverted friend used to hang out a lot with others, but the MC always decided to pass. He doesn't like trouble but he is always the center of attention. Everyone likes him because of his kind and easy going personality. The true socializer.
 
 ## NPCs
-**Video Game Influence (SCHOOL arc):**  *video game character name* was a character from his favourite game series that he always looked up to, that game series taught him many life lessons that neither the school nor his parents would teach him, *character name* is always looking at the bright side and face adversities a cold and calculated way-
+### Video Game Influence
+- Found in the School Arc
 
-**Former romantic interest (FESTIVAL arc):**
+*video game character name* was a character from his favourite game series that he always looked up to, that game series taught him many life lessons that neither the school nor his parents would teach him, *character name* is always looking at the bright side and face adversities a cold and calculated way-
+
+### Former Romantic Interest
+- Found in the Festival Arc
+
 He met her in high school. He fell in love with the first sight. They used to talk and sometimes even eat together in the breaks, but he never dared to tell her his true feelings. She is kind and likes helping others. 
 
-**Cat (WORK arc):**
+### Cat
+- Found in the Jobs Arc
+
 When he moved out of his parents house, he decided to adopt a little cat named *cat name*. 
 He was a great help when the Mc was feeling lonely, and was a great source of joy.
 
-**Ultra Nerd friend (WORK arc):**
+### Ultra Nerd Friend
+- Found in the Jobs Arc
+
 A guy that he met while in his looking for work nightmare, one day they met on an online lobby late a night, where they discovered they had a lot in common and became friends, he even suggested MC different jobs because he heard he was on the struggle of finding a good one. He is a pretty plain dude, he plays when he can, when not playing he is working.
 
 ## Story Arcs
 
-**Prologue : Tutorial**
+### Prologue (Tutorial)
 Inside a lucid dream. Your grandfather appears, and he tells you that you are inside a dream, and that he will help you. Then the main character will have some freedom to look around, meanwhile the tutorial explains the basic controls. At the end, he will fight a tutorial boss with the grandfather's help. After the fight, he will "wake up" and appear in his bed.
+
 He will explore the house a bit. First, in the living room, he will find his grandfather there, and will be told that he is still in a dream and that he wants to help him change his negative worldview in order to gain a happy life. To do that he will have to go through different stages of his life. He will also be told to check his room to access some of the functional locations to learn their purpose. When he enters the first arc, the tutorial will be over.
 
+### Arc 1: School
+**10-12 years old**
 
-**ARC 1 : School (10-12 years old)**
+- Intro
+You remember the first few days of school, and when you met your childhood friend.
 
-Intro: You remember the first few days of school, and when you met your childhood friend.
+- Knot
+You remember the worst memories, when the other students bullied you, The mini-boss is the head of the bullies. You can also find one of the friendly NPCs, the Video game Influence.
 
-Knot: You remember the worst memories, when the other students bullied you, The mini-boss is the head of the bullies. You can also find one of the friendly NPCs, the Video game Influence.
+- *miniboss*
+The head of the bullies
 
-*miniboss:* The head of the bullies
+- Outcome
+You also remember how one of the teachers bullied you. The enemies also get rarer and weirder, you feel hurt and bad.
 
-Outcome: You also remember how one of the teachers bullied you. The enemies also get rarer and weirder, you feel hurt and bad.
+- *final boss*
+For some reason, one of the teachers hated you a lot and enjoyed making you fail exams. 
 
-*final boss:* For some reason, one of the teachers hated you a lot and enjoyed making you fail exams. 
+- epilogue
+If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
 
-epilogue: If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
-
- - Good ending: You remember that it wasn’t that bad. Even remember when the bullied came and apologized to you. Yes, it wasn’t that bad.
-
- - Bad ending: Just like you remember, it was completely garbage and horrible. The only good thing was your childhood friend.
+  - Good ending: You remember that it wasn’t that bad. Even remember when the bullied came and apologized to you. Yes, it wasn’t that bad.
+  - Bad ending: Just like you remember, it was completely garbage and horrible. The only good thing was your childhood friend.
 
 
-**ARC 2: The Festival (16-18 years old)**
+### Arc 2: The Festival
+**16-18 years old**
 
-Intro: He now starts remembering his high school days. More specifically one day that he decided to go out on a festival, or more like, he was dragged out by one of his friends. There is a lady in the bar, having a coctel, she is his former love interest, and always been very nice to him. The night started slowly, he was just bored drinking a beer, when one of the people from the group you are in offered him some strange drug and he accepted.
+- Intro
+He now starts remembering his high school days. More specifically one day that he decided to go out on a festival, or more like, he was dragged out by one of his friends. There is a lady in the bar, having a coctel, she is his former love interest, and always been very nice to him. The night started slowly, he was just bored drinking a beer, when one of the people from the group you are in offered him some strange drug and he accepted.
 
-Knot: A bad trip. It was definitely a bad combination, drugs and someone who is not used to them. Not only that, he felt like he was in an unknown territory. First he started hallucinating, seeing things where there weren’t. Everyone was mocking and judging him. Someone even offered him more alcohol. The night was getting worse and worse, reaching the worst possible point. 
+- Knot
+A bad trip. It was definitely a bad combination, drugs and someone who is not used to them. Not only that, he felt like he was in an unknown territory. First he started hallucinating, seeing things where there weren’t. Everyone was mocking and judging him. Someone even offered him more alcohol. The night was getting worse and worse, reaching the worst possible point. 
 
-*mini boss:* Bad trip
+- *mini boss*
+Bad trip
 
-Outcome: The bad trip was over, but now he was feeling ashamed. Everyone was looking at him. He felt awful. Only thinking of going home. On his way, someone blocked his way.
+- Outcome
+The bad trip was over, but now he was feeling ashamed. Everyone was looking at him. He felt awful. Only thinking of going home. On his way, someone blocked his way.
 
-*final boss:* The Police
+- *final boss*
+The Police
 
-Epilogue: He wakes up in a commissary. The officer just scolds him a bit, asking him to not do that again. They instantly can tell that he is not a bad guy, he just got wasted and hung out with the wrong people, they give him a small talk about how to not let himself get involved with any kind of drugs again. Then he can finally go back home.
+- Epilogue
+He wakes up in a commissary. The officer just scolds him a bit, asking him to not do that again. They instantly can tell that he is not a bad guy, he just got wasted and hung out with the wrong people, they give him a small talk about how to not let himself get involved with any kind of drugs again. Then he can finally go back home.
 
 If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
 
- - Good Ending: you remember, After finally getting home, laying in bed trying to get a hold of himself, when you hear the buzzing of your phone, is the friend that asked you to go to the party, he apologizes and tells you he feels guilty of how you ended, he tells you he is never going to hang out with that kind of people. 
+  - Good Ending: you remember, After finally getting home, laying in bed trying to get a hold of himself, when you hear the buzzing of your phone, is the friend that asked you to go to the party, he apologizes and tells you he feels guilty of how you ended, he tells you he is never going to hang out with that kind of people. 
 
- - Bad Ending: You remember reaching home, laying in bed and just trying to forget everything, the night was horrible, you think you shouldn't have gone out in the 1st place 
+  - Bad Ending: You remember reaching home, laying in bed and just trying to forget everything, the night was horrible, you think you shouldn't have gone out in the 1st place 
 
+### Arc 3: Work
+**23 years old**
 
-**ARC 3: Work (23 years old)**
+- Intro
+When he finished the university, the first thing he started doing was looking for a decent job, he wandered the streets, trying different places. One night, while paying games, he met a guy in a late night lobby, they shared many interest and from this point on started playing games together.
 
-Intro: When he finished the university, the first thing he started doing was looking for a decent job, he wandered the streets, trying different places. One night, while paying games, he met a guy in a late night lobby, they shared many interest and from this point on started playing games together.
+- Knot
+He finally found a job. As a kitchen porter in a fast food place. The job was bad but not terrible, the worst part was the other employees. Even worse, his boss was an awful person, he asked again and again to work extra unpaid hours, threatening to fire him.
 
-Knot: He finally found a job. As a kitchen porter in a fast food place. The job was bad but not terrible, the worst part was the other employees. Even worse, his boss was an awful person, he asked again and again to work extra unpaid hours, threatening to fire him.
+- *mini boss*
+a Karen (Bad client)
 
-*mini boss:* a Karen (Bad client)
+- Outcome
+He finally quit that job, and found another one. It was just a bit better, but had to work many many hours a week. He almost had no time to sleep and even less to do other things. He was exhausted, desiring to live no more. The enemies you face are stronger and rarer, or maybe it is that you are just too tired, you do not know the answer. At some point he found an abandoned cat, and decided to take him home.
 
-Outcome: He finally quit that job, and found another one. It was just a bit better, but had to work many many hours a week. He almost had no time to sleep and even less to do other things. He was exhausted, desiring to live no more. The enemies you face are stronger and rarer, or maybe it is that you are just too tired, you do not know the answer. At some point he found an abandoned cat, and decided to take him home.
+- *final boss*
+A bad Boss
 
-*final boss:* A bad Boss
-
-Epilogue: If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
+- Epilogue
+If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
 
   - Good Ending: He remembers one of those Friday nights, when he finished his shift and headed home. And then, with a cold beer at hand, he played all night with one of his best friends.
 
- - Bad Ending: Exhaustion. Waking up a Monday, feeling like you didn’t even sleep. Eye bags, a poorly prepared sandwich. Your wallet is empty. Your boss yelling at you, a pile of dirty dishes. Every day was a nightmare.
+  - Bad Ending: Exhaustion. Waking up a Monday, feeling like you didn’t even sleep. Eye bags, a poorly prepared sandwich. Your wallet is empty. Your boss yelling at you, a pile of dirty dishes. Every day was a nightmare.
 
-**Final Epilogue: Fighting Depression (Present)**
+### Final Epilogue: Fighting Depression
+**Present day**
 
 You finally cleared the three areas. You go back to your room. you have your friends reunited with you. You go back to sleep again. The loop ends like it began.
 
@@ -126,11 +166,11 @@ The fight and your decisions will give you a new fate. Will it be better or wors
 
 **2 Different endings:**
 
-1 - If you have majority of good endings in the arcs: PERFECT FINALE
+1- If you have majority of good endings in the arcs: PERFECT FINALE
 
 The perfect finale is designed in a way that the Main Character will end sane. He will get over of his depression and start enjoying life again. He will start getting out with his friends, find a better job and even dating. Life is not as sad and miserable as he thought, and thanks to his struggles he will become once again a good citizen.
 
-2 - If you have majority of bad endings in the arcs: TERRIBLE FINALE
+2- If you have majority of bad endings in the arcs: TERRIBLE FINALE
 
 Ah, depression an anxiety. Although you went through old memories and found forgotten friends. He will not be able to get over his illness, and will stay in his small house. Alone, lost and despaired. He might even take another step, closer to the end...
 
