@@ -19,6 +19,15 @@ Dark Pad (+ Static in the case of the Title Screen)
 - Five Nights At Freddy's - Title Screen: https://www.youtube.com/watch?v=Q3V1_LNxqxQ
 - Earthbound - Giygas Battle: https://www.youtube.com/watch?v=YYb9kSCkjE8
 
+## Tutorial zone
+### Style
+8 Bit classical dungeon music. A simple loop to convey the idea that this may be your conventional RPG game, to then subvert your expectatives.
+### Instrumentation
+Simple wave synthesizers
+### Reference
+- Link's Awakening - Cave theme: https://www.youtube.com/watch?v=Q4eBFNsBj8A
+- Super Mario Bros - Underground theme: https://www.youtube.com/watch?v=c0SuIMUoShI
+
 ## Hub (Home)
 ### Style
 Ethereal. Makes you feel numb but also at peace. Simple, yet charming. This is the place of rest; but it doesn't have to feel warm. It's the only place where you feel stable, calm.
