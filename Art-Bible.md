@@ -1,6 +1,6 @@
 # Table of contents
 - [Art Style](#art-style)
-  - [References](#references--moodboard)
+  - [References & Moodboard](#references--moodboard)
 - [Characters](#characters)
   - [Main Character](#main-character)
   - [Grandpa](#grandpa)
