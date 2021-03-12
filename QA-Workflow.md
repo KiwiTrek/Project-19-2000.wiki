@@ -24,10 +24,16 @@ Throughout most of the week before each delivery, there's going to be a week ded
 
 
 # Workflow
-***
-- **TODO**: No sé muy bien que tengo que hacer aqui
-***
+For our project workflow to work properly, we have defined three weeks to QA sessions. In them, the QA Lead runs all the responsibilities of the development, being the one who decides whether to keep advancing on new code or staying cautious and fixing correctly the remaining issues. We use Github projects for organising and sorting out any incoming issue. The QA Lead has decided to divide the Github project into four different blocks:
+![Workflow Github Projects](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Workflow%20Github%20Projects.JPG?raw=true)
+* **Issue List:** For each incoming issue, the QA Lead will be responsible for classifying it and sorting them out on this block.
+* **Fixing:** An issue is moved here if some developer is working on it at the time.
+* **Testing:** When the coders finished their attempt on fixing an issue, QA checkers will test it at the maximum level and decide whether or not is finally fixed.
+* **Works correctly:** An issue moved here means that it's finally tested and gone fixed.
 
+It has to be remarked that the QA Lead / Manager is the only one who manages and has responsibility for the QA workflow. Simply due to a fact, this keeps track of everyone, instead of having multiple projects to work on.
+
+The QA Lead will have to classify and categorize the types of issues, sorting them out by the level of severity of the problem.
 
 
 
@@ -35,7 +41,7 @@ Throughout most of the week before each delivery, there's going to be a week ded
 
 # Milestones Delivery Protocol
 ***
-- **TODO**: No sé muy bien que tengo que hacer aqui
+- **TODO**: Poner las 3 versiones que tenemos que hacer y especificar qué hay que entregar para cada versión
 ***
 
 
@@ -55,7 +61,7 @@ First of all, the title should be written. Internally, we have determined some t
 For each of the issues, the QA lead will assign one label to determine the priority for the team to work in. The labels are the following ones:
 
 ![QA Bug Report Labels](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/QA%20Bug%20Report%20Labels.JPG?raw=true)
- * **CRUCIAL:** If an issue is marked as **CRUCIAL** by the QA Lead, it takes more importance and priority respect any other work. The issue has to be solved immediately.
+ * **CRUCIAL:** If an issue is marked as **CRUCIAL** by the QA Lead, it takes more importance and priority to respect any other work. The issue has to be solved immediately.
  * **HIGH PRIORITY:** An issue marked as **HIGH PRIORITY** refers to a bug, with higher importance than the rest of them. It should be treated firstly on the QA weeks.
  * **BUG:** As the testers find non-several issues, the QA Lead will mark them with the **BUG** label. That means that it will be treated, with its level of importance, in the QA weeks.
  * **Fixed / Testing:** This label means that a solution to a bug has been tried, but it is still pending to be tested. When the process is finally over, the issue gets closed.
@@ -88,6 +94,4 @@ When finally finished each Playtesting Session, the QA Lead will review all of t
 # Software Used
 All tools and software used for Quality Assurance are under Github Issues. From reporting a bug with its internal properties to the QA Lead to decide whether it's crucial for the development of the game, or a simple Bug to work on it.
 
-***
- - **TODO**:  No sé si usaremos el sistema de sprints (no me acuerdo del programa) para meter ahí los bugs identificados como CRUCIAL y HIGH PRIORITY, en ese caso especificarlo en el documento y en software used.
-***
+For Milestones Delivery and sprint weeks, we use an internal feature of Github Projects.
