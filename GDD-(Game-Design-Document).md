@@ -1,9 +1,18 @@
 # Index
 * [Game Pillars](#game-pillars)
 * [Narrative Structure](#narrative-structure)
+  * [Playable Characters](#playable-characters)
+  * [NPCs](#npcs)
+  * [Story Arcs](#story-arcs)
 * [Controls](#controls)
-* [Features](#gameplay-features)
+  * [Keyboard control](#keyboard-control)
+  * [Gamepad](#gamepad)
+* [Gameplay features](#gameplay-features)
 * [Quests](#quests)
+  * [Main Quests](#main-quests)
+  * [Secondary Quests](#secondary-quests)
+
+
 # Game Pillars
 ![This should be an image2!](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Pillars%20Diagram.png)
 ![This should be an image!](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Game%20Pillars%20Diagram.png)
@@ -14,25 +23,25 @@
 
 We are in the 21th century, following the steps of a 23 years old youngster. He has had a pitiful life. Got bullied in school, never learnt ow to hang out and is now trapped in a vicious routine. He is now under a strong depression, isolated from the world. This game is about him going over his memories, remembering all what happened to him and fighting his inner demons. He will be joined by some of the good influences he had in life, his grandfather, his friends... Maybe he will accomplish his victory, and will regain the reins of his life. Or he might fail. It all depends on you.
 
-## Playable Characters:
+## Playable Characters
 
 **Main Character (Jack of all Trades + Buff/Debuff):**
 He is a 23 years old guy. When he finished his studies he moved out from his parents' house into a small apartment in the city. He doesn’t have many friends and doesn't really like getting out. His daily routine is going to work and then play some games, watch TV or navigate the internet. Due to his problematic life, he has grown as a weak-willed and introverted person. Right now he is facing a strong depression, unsure of how to get out and enjoy life once again.
 
 **Grandfather (DPS, TUTORIAL):**
-He is Mc’s deceased Granfather. He is a loving person, but he will do everything in order to protect his loved ones, even if that means getting into fights. And is the person whom the Mc had the best time with in his childhood and is most fond of, more than even his parents.
+He is Mc’s deceased Grandfather. He is a loving person, but he will do everything in order to protect his loved ones, even if that means getting into fights. And is the person whom the Mc had the best time with in his childhood and is most fond of, more than even his parents.
 
 **Childhood friend (TANK, SCHOOL arc):**
 They met in the kindergarten, and then they went together to the school. The Mc used to have a very rough time with bullies, but it was thanks to his help that he could improve the situation. He is strong and prideful, he will always stand for the weak. Even though they do not share many interests, they consider themselves best friends.
 
 **Extroverted friend (HEALER, FESTIVAL arc):**
-They met in highschool. One day he saw the MC sitting alone, and he decided to approach him. The instant they met they fancied each other a lot, and had a lot of fun, he helped him with the studies and everything he could. The extroverted friend used to hang out a lot with others, but the MC always decided to pass. He doesn't like trouble but he is alway the center of attention. Everyone likes him because of his kind and easy going personality. The true socializer.
+They met in high school. One day he saw the MC sitting alone, and he decided to approach him. The instant they met they fancied each other a lot, and had a lot of fun, he helped him with the studies and everything he could. The extroverted friend used to hang out a lot with others, but the MC always decided to pass. He doesn't like trouble but he is always the center of attention. Everyone likes him because of his kind and easy going personality. The true socializer.
 
 ## NPCs
-**Video Game Influence (SCHOOL arc):**  *video game character name* was a character from his favorite game series that he always looked up to, that game series taught him many life lessons that neither the school nor his parents would teach him, *character name* is always looking at the bright side and face adversities a cold and calculated way-
+**Video Game Influence (SCHOOL arc):**  *video game character name* was a character from his favourite game series that he always looked up to, that game series taught him many life lessons that neither the school nor his parents would teach him, *character name* is always looking at the bright side and face adversities a cold and calculated way-
 
 **Former romantic interest (FESTIVAL arc):**
-He met her in highschool. He fell in love with the first sight. They used to talk and sometimes even eat together in the breaks, but he never dared to tell her his true feelings. She is kind and likes helping others. 
+He met her in high school. He fell in love with the first sight. They used to talk and sometimes even eat together in the breaks, but he never dared to tell her his true feelings. She is kind and likes helping others. 
 
 **Cat (WORK arc):**
 When he moved out of his parents house, he decided to adopt a little cat named *cat name*. 
@@ -69,7 +78,7 @@ epilogue: If you treat both the mini boss and the boss (trough dialogues) well y
 
 **ARC 2: The Festival (16-18 years old)**
 
-Intro: He now starts remembering his highschool days. More specifically one day that he decided to go out on a festival, or more like, he was dragged out by one of his friends. There is a lady in the bar, having a coctel, she is his former love interest, and always been very nice to him. The night started slowly, he was just bored drinking a beer, when one of the people from the group you are in offered him some strange drug and he accepted.
+Intro: He now starts remembering his high school days. More specifically one day that he decided to go out on a festival, or more like, he was dragged out by one of his friends. There is a lady in the bar, having a coctel, she is his former love interest, and always been very nice to him. The night started slowly, he was just bored drinking a beer, when one of the people from the group you are in offered him some strange drug and he accepted.
 
 Knot: A bad trip. It was definitely a bad combination, drugs and someone who is not used to them. Not only that, he felt like he was in an unknown territory. First he started hallucinating, seeing things where there weren’t. Everyone was mocking and judging him. Someone even offered him more alcohol. The night was getting worse and worse, reaching the worst possible point. 
 
@@ -79,7 +88,7 @@ Outcome: The bad trip was over, but now he was feeling ashamed. Everyone was loo
 
 *final boss:* The Police
 
-Epilogue: He wakes up in a commissary. The officer just scolds him a bit, asking him to not do that again. They instantly can tell that he is not a bad guy, he is just kinda wasted and hung out with the wrong people, they give him a small talk about how to not let himself get involved with any kind of drugs again. Then he can finally go back home.
+Epilogue: He wakes up in a commissary. The officer just scolds him a bit, asking him to not do that again. They instantly can tell that he is not a bad guy, he just got wasted and hung out with the wrong people, they give him a small talk about how to not let himself get involved with any kind of drugs again. Then he can finally go back home.
 
 If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
 
@@ -104,7 +113,7 @@ Epilogue: If you treat both the mini boss and the boss (trough dialogues) well y
 
   - Good Ending: He remembers one of those Friday nights, when he finished his shift and headed home. And then, with a cold beer at hand, he played all night with one of his best friends.
 
- - Bad Ending: Exhaustion. Waking up a monday, feeling like you didn’t even sleep. Eye bags, a poorly prepared sandwich. Your wallet is empty. Your boss yelling at you, a pile of dirty dishes. Every day was a nightmare.
+ - Bad Ending: Exhaustion. Waking up a Monday, feeling like you didn’t even sleep. Eye bags, a poorly prepared sandwich. Your wallet is empty. Your boss yelling at you, a pile of dirty dishes. Every day was a nightmare.
 
 **Final Epilogue: Fighting Depression (Present)**
 
@@ -123,7 +132,7 @@ The perfect finale is designed in a way that the Main Character will end sane. H
 
 2 - If you have majority of bad endings in the arcs: TERRIBLE FINALE
 
-Ah, depression an anxiety. Altought you went through old memories and found forgotten friends. He will not be able to get over his illness, and will stay in his small house. Alone, lost and despaired. He might even take another step, closer to the end...
+Ah, depression an anxiety. Although you went through old memories and found forgotten friends. He will not be able to get over his illness, and will stay in his small house. Alone, lost and despaired. He might even take another step, closer to the end...
 
 
 # Controls
@@ -149,11 +158,11 @@ The sanity system works in two ways. In the combat it will affect the stats and 
 
 * Combat:
 
-The combat works similar as a classic turn based rpg. We will have several stats (damage, defense, speed...). Different enemies and bosses. Expect a polished and fun to play combat.
+The combat works similar as a classic turn based RPG. We will have several stats (damage, defense, speed...). Different enemies and bosses. Expect a polished and fun to play combat.
 
 * Puzzles:
 
-Puzzles are present everwyhere, in the tutorial and the arcs. Altought they are not really hard, you will have to spend some time thinking about them. This game is not only about combat, but also about thinking. You will need to sucessfully figure them out in order to avance.
+Puzzles are present everywhere, in the tutorial and the arcs. Although they are not really hard, you will have to spend some time thinking about them. This game is not only about combat, but also about thinking. You will need to successfully figure them out in order to advance.
 
 * Items:
 
@@ -174,15 +183,15 @@ As one of the core features, you will be able to command a 4 member party. You w
 
  - Complete ARC 1
 
-Reward: + X gold, + X exp
+Reward: + X gold, + X xp
 
  - Complete ARC 2
 
-Reward: + X gold, + X exp
+Reward: + X gold, + X xp
 
  - Complete ARC 3
 
-Reward: + X gold, + X exp
+Reward: + X gold, + X xp
 
  - Beat the Final Boss
 
