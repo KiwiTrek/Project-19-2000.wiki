@@ -185,13 +185,17 @@ Reward: + X gold, + X exp
 ## Secondary Quests:
 
  - Find all NPCs (one in ARC 1, one in ARC 2, two in ARC 3)
+
 Reward: A special legendary item
 
  - ARC 1: Complete the secret puzzle room. 
+
 Reward: A special rare item
 
  - ARC 2: Find all Beers that are scattered around the level.
+
 Reward: A special rare item
 
  - ARC 3: Feed the cat (Find and buy him food)
+
 Reward: The cat and a special item
