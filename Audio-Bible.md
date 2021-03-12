@@ -47,7 +47,7 @@ A clock ticking, wind howling and a broken music box on the background.
 
 ## Festival
 ### Style
-Punk / rock concert. Noise, lots of guitars. Rebel & Euphoric. The music here should feel diegetic, as it's the music the artists are playing at that event, which also represents what the protagonist was feeling back then.
+Punk / rock concert. Noise, lots of guitars. Rebel & Euphoric. The music here should feel diegetic, as it's the music the artists are playing at that event, which also represents what the protagonist was feeling back then. At different moments in the story, there should be more or less intense versions, using for example a heavy drums and guitar solo.
 ### Instrumentation
 Basic Punk Rock instruments: Drums, Bass, Guitar & Overall Shouting
 ### References
