@@ -165,3 +165,33 @@ To have more diversity in the customization of the party, each member will have 
 * 4 member Party System:
 
 As one of the core features, you will be able to command a 4 member party. You will start slowly, the members will join you one at a time. Expect a Damage dealer, a Tank, a Healer and the main character, a well balanced character and the only one with strong buffs and debuffs. 
+
+
+# Quests:
+
+## Main Quests: 
+
+ - Complete ARC 1
+Reward: + X gold, + X exp
+
+ - Complete ARC 2
+Reward: + X gold, + X exp
+
+ - Complete ARC 3
+Reward: + X gold, + X exp
+
+ - Beat the Final Boss
+
+## Secondary Quests:
+
+ - Find all NPCs (one in ARC 1, one in ARC 2, two in ARC 3)
+Reward: A special legendary item
+
+ - ARC 1: Complete the secret puzzle room. 
+Reward: A special rare item
+
+ - ARC 2: Find all Beers that are scattered around the level.
+Reward: A special rare item
+
+ - ARC 3: Feed the cat (Find and buy him food)
+Reward: The cat and a special item
