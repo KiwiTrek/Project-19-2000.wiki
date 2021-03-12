@@ -8,6 +8,8 @@
   * [External Libraries](#external-libraries)
 * [Technical Guidelines](#technical-guidelines)
   * [Files and Directories Naming Conventions](#files-and-directories-naming-conventions)
+    * [Assets Format](#assets-format)
+    * [Directories Organization](#directories-organization)
   * [Code Naming Conventions](#code-naming-conventions)
   * [Code Preferences](#code-preferences)
 * [Branch Workflow](#branch-workflow)
