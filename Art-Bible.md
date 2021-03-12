@@ -14,7 +14,7 @@
     - [Boss: The Teacher](#boss-the-teacher)
   - [Festival](#festival)
     - [Boss: The Police](#boss-the-police)
-  - [Job](#job)
+  - [Work](#work)
     - [Boss: The Boss](#boss-the-boss)
   - [End](#end)
     - [Final Boss: Depression](#final-boss-depression)
@@ -53,8 +53,8 @@
 ![Festival](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Art%20Bible/Project%2019-2000%20Art%20Bible-15.png)
 ### Boss: The Police
 ![The Police](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Art%20Bible/Project%2019-2000%20Art%20Bible-16.png)
-## Job
-![Job](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Art%20Bible/Project%2019-2000%20Art%20Bible-17.png)
+## Work
+![Work](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Art%20Bible/Project%2019-2000%20Art%20Bible-170.png)
 ### Boss: The Boss
 ![TheBoss](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Art%20Bible/Project%2019-2000%20Art%20Bible-18.png)
 ## End
