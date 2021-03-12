@@ -4,8 +4,21 @@
   * [Context](#context)
   * [Playable Characters](#playable-characters)
     * [Main Character](#main-character)
+    * [Grandfather](#grandfather)
+    * [Childhood Friend](#childhood-friend)
+    * [Extroverted Friend](#extroverted-friend)
   * [NPCs](#npcs)
+    * [Video Game Influence](#video-game-influence)
+    * [Former Romantic Interest](#former-romantic-interest)
+    * [Cat](#cat)
+    * [Ultra Nerd Friend](#ultra-nerd-friend)
   * [Story Arcs](#story-arcs)
+    * [Tutorial (Prologue)](#tutorial-prologue)
+    * [Arc 1: School](#arc-1-school)
+    * [Arc 2: Festival](#arc-2-festival)
+    * [Arc 3: Work](#arc-3-work)
+    * [Final Epilogue: Fighting Depression](#final-epilogue-fighting-depression)
+    * [2 Different endings](#different-endings)
 * [Controls](#controls)
   * [Keyboard control](#keyboard-control)
   * [Gamepad](#gamepad)
@@ -13,11 +26,16 @@
 * [Quests](#quests)
   * [Main Quests](#main-quests)
   * [Secondary Quests](#secondary-quests)
+* [Puzzles](#puzzles)
+* [Area Maps](#area-maps)
+  * [The Tutorial](#the-tutorial)
+  * [The School](#the-school)
+  * [The Festival](#the-festival)
 
 
 # Game Pillars
-![This should be an image2!](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Pillars%20Diagram.png)
-![This should be an image!](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Game%20Pillars%20Diagram.png)
+![Pillar Diagram](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Pillars%20Diagram.png)
+![Pillar Diagram Explained](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Game%20Pillars%20Diagram.png)
 
 # Narrative Structure
 ## Context
@@ -72,7 +90,7 @@ A guy that he met while in his looking for work nightmare, one day they met on a
 
 ## Story Arcs
 
-### Prologue (Tutorial)
+### Tutorial (Prologue)
 Inside a lucid dream. Your grandfather appears, and he tells you that you are inside a dream, and that he will help you. Then the main character will have some freedom to look around, meanwhile the tutorial explains the basic controls. At the end, he will fight a tutorial boss with the grandfather's help. After the fight, he will "wake up" and appear in his bed.
 
 He will explore the house a bit. First, in the living room, he will find his grandfather there, and will be told that he is still in a dream and that he wants to help him change his negative worldview in order to gain a happy life. To do that he will have to go through different stages of his life. He will also be told to check his room to access some of the functional locations to learn their purpose. When he enters the first arc, the tutorial will be over.
@@ -89,14 +107,14 @@ You remember the worst memories, when the other students bullied you, The mini-b
 - *miniboss*
 The head of the bullies
 
-- Outcome
+  - Outcome
 You also remember how one of the teachers bullied you. The enemies also get rarer and weirder, you feel hurt and bad.
 
 - *final boss*
 For some reason, one of the teachers hated you a lot and enjoyed making you fail exams. 
 
 - epilogue
-If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
+If you treat both the miniboss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
 
   - Good ending: You remember that it wasn’t that bad. Even remember when the bullied came and apologized to you. Yes, it wasn’t that bad.
   - Bad ending: Just like you remember, it was completely garbage and horrible. The only good thing was your childhood friend.
@@ -114,7 +132,7 @@ A bad trip. It was definitely a bad combination, drugs and someone who is not us
 - *mini boss*
 Bad trip
 
-- Outcome
+  - Outcome
 The bad trip was over, but now he was feeling ashamed. Everyone was looking at him. He felt awful. Only thinking of going home. On his way, someone blocked his way.
 
 - *final boss*
@@ -141,7 +159,7 @@ He finally found a job. As a kitchen porter in a fast food place. The job was ba
 - *mini boss*
 a Karen (Bad client)
 
-- Outcome
+  - Outcome
 He finally quit that job, and found another one. It was just a bit better, but had to work many many hours a week. He almost had no time to sleep and even less to do other things. He was exhausted, desiring to live no more. The enemies you face are stronger and rarer, or maybe it is that you are just too tired, you do not know the answer. At some point he found an abandoned cat, and decided to take him home.
 
 - *final boss*
@@ -164,13 +182,13 @@ The final boss awakens.
 The fight and your decisions will give you a new fate. Will it be better or worse? It all depends on you.
 
 
-**2 Different endings:**
+### 2 Different endings
 
-1- If you have majority of good endings in the arcs: PERFECT FINALE
+- If you have majority of good endings in the arcs: PERFECT FINALE
 
 The perfect finale is designed in a way that the Main Character will end sane. He will get over of his depression and start enjoying life again. He will start getting out with his friends, find a better job and even dating. Life is not as sad and miserable as he thought, and thanks to his struggles he will become once again a good citizen.
 
-2- If you have majority of bad endings in the arcs: TERRIBLE FINALE
+- If you have majority of bad endings in the arcs: TERRIBLE FINALE
 
 Ah, depression an anxiety. Although you went through old memories and found forgotten friends. He will not be able to get over his illness, and will stay in his small house. Alone, lost and despaired. He might even take another step, closer to the end...
 
@@ -192,65 +210,50 @@ Ah, depression an anxiety. Although you went through old memories and found forg
 
 # Gameplay features
 
-* Sanity system:
-
+## Sanity system
 The sanity system works in two ways. In the combat it will affect the stats and attacks of the Main Character, similar to a unique mechanic for him. Outside of the combat it has another use. Every arc the MC will interact with mini bosses and bosses, and will be able to forgive them or not. If he goes the "good" path, he will s323242 a Good ending (will end sane) if he doesn't do that, he will have a bad ending (insane).
 
-* Combat:
-
+## Combat
 The combat works similar as a classic turn based RPG. We will have several stats (damage, defense, speed...). Different enemies and bosses. Expect a polished and fun to play combat.
 
-* Puzzles:
-
+## Puzzles
 Puzzles are present everywhere, in the tutorial and the arcs. Although they are not really hard, you will have to spend some time thinking about them. This game is not only about combat, but also about thinking. You will need to successfully figure them out in order to advance.
 
-* Items:
-
+## Items
 Expect classic items of an RPG. We have potions, armours and weapons. All to help the player to become stronger and survive the hardest battles.
 
-* Skill tree:
-
+## Skill tree
 To have more diversity in the customization of the party, each member will have a different skill tree. Every time you level up you will gain a skill point, then you will be able to use them to unlock new skills. But be careful, you can not have all of them, every time you make a choice, you will unlock a new path, but locking its counterpart. Choose wisely.
 
-* 4 member Party System:
-
+## 4 member Party System
 As one of the core features, you will be able to command a 4 member party. You will start slowly, the members will join you one at a time. Expect a Damage dealer, a Tank, a Healer and the main character, a well balanced character and the only one with strong buffs and debuffs. 
 
+# Quests
+## Main Quests
 
-# Quests:
-
-## Main Quests: 
-
- - Complete ARC 1
-
+- Complete ARC 1
 Reward: + X gold, + X xp
 
- - Complete ARC 2
-
+- Complete ARC 2
 Reward: + X gold, + X xp
 
- - Complete ARC 3
-
+- Complete ARC 3
 Reward: + X gold, + X xp
 
- - Beat the Final Boss
+- Beat the Final Boss
 
 ## Secondary Quests:
 
- - Find all NPCs (one in ARC 1, one in ARC 2, two in ARC 3)
-
+- Find all NPCs (one in ARC 1, one in ARC 2, two in ARC 3)
 Reward: A special legendary item
 
- - ARC 1: Complete the secret puzzle room. 
-
+- ARC 1: Complete the secret puzzle room. 
 Reward: A special rare item
 
- - ARC 2: Find all Beers that are scattered around the level.
-
+- ARC 2: Find all Beers that are scattered around the level.
 Reward: A special rare item
 
- - ARC 3: Feed the cat (Find and buy him food)
-
+- ARC 3: Feed the cat (Find and buy him food)
 Reward: The cat and a special item
 
 # Puzzles
@@ -272,7 +275,6 @@ Besides this kind of puzzles you will also find two unique puzzles, both located
 # Area Maps
 
 ## The Tutorial
-
 ![Tutorial](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Tutorial.png)
 
 Note: The theme of light green doors being unlocked doors will be kept on all areas. And the theme of enemies appearing anywhere on the map will also be kept (Except for the Nexus/Town and some special rooms, like boss rooms).
@@ -286,5 +288,7 @@ Note: Each key only works with their respective coloured door.
 ![Festival](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Festival.png)
 
 The theme of this area is to go through a maze to find four interactables (Marked as red circles) that, once they are all found, will allow access to the room to the miniboss (The red square that is blocking your way will disappear).
+
 All over the maze, there will be special static enemies (Marked as red hexagons) blocking your way that you will have to defeat to keep progressing through it.
+
 Once the midboss is defeated, there will be a change of ambience and music on the maze part of the area, and you will have to backtrack to find the area boss where you started. (This idea was inspired by the Hotline Miami games) .
