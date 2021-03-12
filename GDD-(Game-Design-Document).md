@@ -93,11 +93,11 @@ Intro: When he finished the university, the first thing he started doing was loo
 
 Knot: He finally found a job. As a kitchen porter in a fast food place. The job was bad but not terrible, the worst part was the other employees. Even worse, his boss was an awful person, he asked again and again to work extra unpaid hours, threatening to fire him.
 
-*mini boss:* a bad boss / Karen
+*mini boss:* a Karen (Bad client)
 
 Outcome: He finally quit that job, and found another one. It was just a bit better, but had to work many many hours a week. He almost had no time to sleep and even less to do other things. He was exhausted, desiring to live no more. The enemies you face are stronger and rarer, or maybe it is that you are just too tired, you do not know the answer. At some point he found an abandoned cat, and decided to take him home.
 
-*final boss:* Boring Routine
+*final boss:* A bad Boss
 
 Epilogue: If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
 
