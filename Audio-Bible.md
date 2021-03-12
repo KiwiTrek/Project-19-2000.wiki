@@ -2,7 +2,7 @@
 * [General Style](#general-style)
 * [Recording/Engineering Philosophy](#recordingengineering-philosophy)
 * [Music](#music)
-  * [Title Screen & Options](#title-screen-&-options)
+  * [Title Screen & Options](#title-screen-options)
   * [Tutorial zone](#tutorial-zone)
   * [Hub (Home)](#hub-home)
   * [School](#school)
