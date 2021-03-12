@@ -1,6 +1,6 @@
 # Index
 * [General Style](#general-style)
-* [Recording/Engineering Philosophy](#recording/engineering-philosophy)
+* [Recording/Engineering Philosophy](#recording-engineering-philosophy)
 * [Music](#music)
   * [Title Screen & Options](#title-screen-&-options)
   * [Tutorial zone](#tutorial-zone)
