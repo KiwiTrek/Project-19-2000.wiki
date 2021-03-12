@@ -38,6 +38,7 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
 |Visual Studio		|Coding & Debugging		|
 |FL Studio		|Create audio assets		|
 |Adobe Audition/Audacity|Edit audio assets		|
+|Sony Vegas/VSDC        |Create & edit video assets     |
 |Tiled			|Create 2D tile-based maps	|
 |Aseprite		|Creation of pixel art-based assets|
 
@@ -53,18 +54,41 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
 |PugiXml|XML-File managing|
 
 
-# Code/File Style Guidelines 
+# Technical Guidelines 
 ## Files and Directories Naming Conventions
   - Directories will be named using `TitleCase` : `Assets/Audio/Music`
   - Files will be named using `snake_case`: `main_title.png`
 
 ### Assets format:
-  - Images (Tilesets, spritesheets, logos...): **.png**
-  - Video files (if used): **.mp4**
-  - Audio files
+  - Images (Tilesets, spritesheets, logos...):
+    - **.png**
+    - Pipeline:
+      1. Create a Photoshop file from image
+      2. Edit the image accordingly
+      3. Save the Photoshop file (in case we need to edit the same image in the future)
+      4. Save the resulting image
+  - Video files (if used):
+    - **.mp4**
+    - Pipeline:
+      1. Create a Sony Vegas or VSDC file from video clips
+      2. Edit the video clips accordingly
+      3. Save the Sony Vegas or VSDC file (in case we need to edit the same video clips in the future)
+      4. Render the resulting video
+  - Audio files:
     - Music: **.ogg**
     - SFX: **.wav**
-  - Font files: **.ttf/.png**
+    - Pipeline:
+      1. Create a FL Studio, Adobe Audition or Audacity file from audio clips or create them
+      2. Edit the audio clips accordingly
+      3. Save the FL Studio, Adobe Audition or Audacity file (in case we need to edit the same audio clips in the future)
+      4. Save the resulting audio
+  - Font files:
+    - **.ttf/.png**
+    - Pipeline (in case of .png):
+      1. Create a Illustrator or Photoshop file from image
+      2. Edit the image accordingly
+      3. Save the Illustrator or Photoshop file (in case we need to edit the same image in the future)
+      4. Save the resulting image
   
 ### Directories Organization:
 * Files will be organized by context and usage in the game, all the assets that need to be loaded at the same time together.
@@ -83,7 +107,7 @@ Assets/Common/font_arial.ttf
 Assets/GUI/gui.png
 ```
 
-## Naming Conventions
+## Code Naming Conventions
 Code element | Convention | Example
 --- | :---: | ---
 Defines | ALL_CAPS | `#define PLATFORM_DESKTOP`
@@ -108,17 +132,18 @@ Class Fields | lowerCase | `Vector2 position`
 Class Methods | TitleCase | `GetPosition()`
 Ternary Operator | (condition)? result1 : result2 | `printf("Value is 0: %s", (value == 0)? "yes" : "no");`
 
- - Project uses aligned braces or curly brackets:
+## Code Preferences
+### Aligned braces
+Project uses aligned braces or curly brackets:
 ```c
 void SomeFunction()
 {
    // TODO: Do something here!
 }
 ```
- - Project uses **TABS** instead of 4 spaces.
- - Trailing spaces MUST be avoided!
-
-## Code Preferences
+### Tabs and trailing spaces
+- Project uses **TABS** instead of 4 spaces.
+- Trailing spaces MUST be avoided!
 ### Conditionals: IF-ELSE > SWITCH
 Use switch in these cases:
 - Conditions are singular and numerical
