@@ -1,14 +1,21 @@
 # Index
 * [Introduction](#introduction)
+  * [Game Summary](#game-summary)
 * [Technical Goals](#technical-goals)
 * [Technical Risks and Solutions](#technical-risks-and-solutions)
 * [External Tools to Develop](#external-tools-to-develop)
-* [Code/File Style Guidelines](#codefile-style-guidelines)
+  * [Used Programs](#used-programs)
+  * [External Libraries](#external-libraries)
+* [Technical Guidelines](#technical-guidelines)
+  * [Files and Directories Naming Conventions](#files-and-directories-naming-conventions)
+  * [Code Naming Conventions](#code-naming-conventions)
+  * [Code Preferences](#code-preferences)
 * [Branch Workflow](#branch-workflow)
 * [Code Reviews](#code-reviews)
 * [Performance Budgets](#performance-budgets)
 * [Data Sharing](#data-sharing)
-* [Version list](#version-list)
+* [Version List](#version-list)
+
 
 # Introduction
 ## Game Summary
@@ -59,7 +66,7 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
   - Directories will be named using `TitleCase` : `Assets/Audio/Music`
   - Files will be named using `snake_case`: `main_title.png`
 
-### Assets format:
+### Assets Format
   - Images (Tilesets, spritesheets, logos...):
     - **.png**
     - Pipeline:
@@ -67,14 +74,14 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
       2. Edit the image accordingly
       3. Save the Photoshop file (in case we need to edit the same image in the future)
       4. Save the resulting image
-  - Video files (if used):
+  - Video Files (if used):
     - **.mp4**
     - Pipeline:
       1. Create a Sony Vegas or VSDC file from video clips
       2. Edit the video clips accordingly
       3. Save the Sony Vegas or VSDC file (in case we need to edit the same video clips in the future)
       4. Render the resulting video
-  - Audio files:
+  - Audio Files:
     - Music: **.ogg**
     - SFX: **.wav**
     - Pipeline:
@@ -82,7 +89,7 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
       2. Edit the audio clips accordingly
       3. Save the FL Studio, Adobe Audition or Audacity file (in case we need to edit the same audio clips in the future)
       4. Save the resulting audio
-  - Font files:
+  - Font Files:
     - **.ttf/.png**
     - Pipeline (in case of .png):
       1. Create a Illustrator or Photoshop file from image
@@ -90,7 +97,7 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
       3. Save the Illustrator or Photoshop file (in case we need to edit the same image in the future)
       4. Save the resulting image
   
-### Directories Organization:
+### Directories Organization
 * Files will be organized by context and usage in the game, all the assets that need to be loaded at the same time together.
 * Use descriptive names for the files.
 * Here an example, note that some assets require to be loaded all at once while other assets require to be loaded only at initialization (gui, font).
@@ -133,15 +140,15 @@ Class Methods | TitleCase | `GetPosition()`
 Ternary Operator | (condition)? result1 : result2 | `printf("Value is 0: %s", (value == 0)? "yes" : "no");`
 
 ## Code Preferences
-### Aligned braces
+### Aligned Braces
 Project uses aligned braces or curly brackets:
-```c
+```
 void SomeFunction()
 {
    // TODO: Do something here!
 }
 ```
-### Tabs and trailing spaces
+### Tabs and Trailing Spaces
 - Project uses **TABS** instead of 4 spaces.
 - Trailing spaces MUST be avoided!
 ### Conditionals: IF-ELSE > SWITCH
@@ -190,7 +197,7 @@ All data will be shared in the following platforms:
 - GitHub
 - Discord
 
-# Version list
+# Version List
 |Version		|Requirements/Goal									|
 |-----------------------|---------------------------------------------------------------------------------------|
 |Vertical Slice		|Core gameplay of the project. Test whether the core gameplay mechanics are good enough to create a larger game. |
