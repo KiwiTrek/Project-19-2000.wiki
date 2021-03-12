@@ -46,12 +46,13 @@ Throughout most of the week before each delivery, there's going to be a week ded
 Any bug or issue that testers encounter at any time, should be reported in Github Issues. It's as simple as clicking on _New Issue_, and opening and filling the bug report template.
 ## Bug Report Template
 First of all, the title should be written. Internally, we have determined some types of bugs, such as _Art, Audio, Player, Enemies, UI, Scene, Rendering, Other_. After all, the template must be filled in order to classify and define the bug properly. We have used the following process:
+![Bug Report Template](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Bug%20Report%20Template.JPG?raw=true)
  * **Bug severity:** A intensity meter to define the priority taken by the team to fix defined bugs.
  * **Bug description/reproduction step by step:** An ordered list with the process to reproduce the defined bug.
  * **What might be occurring? Any possible solution?** An open question in which the tester may think about a possible solution or just where will the problem be in.
  * **Any extra useful content?** If the tester had any extra information about the bug, should be defined here.
 ## Bug labels
-For each of the bugs, the QA lead will assign one label to determine the priority for the team to work in. The labels are the following ones:
+For each of the issues, the QA lead will assign one label to determine the priority for the team to work in. The labels are the following ones:
 
 ![QA Bug Report Labels](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/QA%20Bug%20Report%20Labels.JPG?raw=true)
  * **CRUCIAL:** If an issue is marked as **CRUCIAL** by the QA Lead, it takes more importance and priority respect any other work. The issue has to be solved immediately.
