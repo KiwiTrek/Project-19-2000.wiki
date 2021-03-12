@@ -40,12 +40,86 @@ The QA Lead will have to classify and categorize the types of issues, sorting th
 
 
 # Milestones Delivery Protocol
-***
-- **TODO**: Poner las 3 versiones que tenemos que hacer y especificar qué hay que entregar para cada versión
-***
+In this part of the QA Document, we will explain details about the procedure of delivering the milestones. As explained in the Production Plan, following the [General Plan of Work](https://github.com/WillyTrek19/Project-19-2000/wiki/Production-Plan#general-plan-of-work), our plan is to have three weeks each of them one week before the three deadlines to upload the builds.
+* **Vertical Slice, April 18th:** By this day, our plan is to have delivered the 0.5 version of the game. It does include the following features:
+  + General:
+    - Game resolution of 1280x720px at 60 fps, supporting windowed and fullscreen mode
+    - Maximum memory usage of 256MB
+    - GOD Mode implemented by pressing F10 (fly, invulnerable, debug mode)
+    - Turn-based combat system implemented
+    - Town map implemented with three different locations/buildings to visit
+    - 2 playable characters implemented
+    - 3 NPC characters implemented
+    - 4 dialogues with branching with NPC characters
+    - 3 types of enemies with different stats each one
+  + Art: 
+    - Custom team logo with a little animation
+    - Custom title game with a little animation
+  + Audio:
+    - SFX for the logo screen
+    - SFX for the title screen
+    - SFX for the UI buttons feedback
+    - Music track specific for the title, menu and gameplay
+    - Music effects (fade-in, fade-out)
+    - Lower and higher volume on the pause menu
+  + UI/GUI:
+    - Main game menu, with a custom font with the following features: _START - CONTINUE - OPTIONS - EXIT_
+    - Pause menu implemented
+    - Combat menu for the player
+  + Input: 
+    - Keyboard and Gamepad supported
+* **Alpha, May 16th:** By this day, our plan is to have delivered the 0.8 version of the game. It does include the following features:
+  + General:
+    - Screens and battle transitions
+    - Dungeon map with at least three puzzles to be solved
+    - Implement 6 types of items to collect
+    - Implement at least 3 types of quests
+  + Art: 
+    - Animated logo in/out
+    - Title animation with eases
+    - Custom victory and game over screens
+  + Audio:
+    - Sound feedback for buttons and sliders
+    - Music track specific for all screens
+    - At least a minimum of 10 SFX
+    - At least a minimum of 10 player and enemies SFX
+  + UI/GUI:
+    - All controls must support multiple states: _NORMAL, HOVER/SELECTED, PRESSED, DISABLED_
+    - Basic game config options implemented with a custom font
+    - Config options: Graphics: Full-Screen mode selection
+    - Config options: Graphics: VSync enabled
+    - Config options: Audio: Music volume slider
+    - Config options: Audio: Fx sounds volume slider
+    - Implement a minimal inventory system, with _Character Stats and Inventory Items_
+  + Input: 
+  + Build:
+    - Github Actions automated builds
+    - Assets/Resources loaded from one or multiple ZIP files
+* **Gold, June 3rd:** By this day, our plan is to have delivered the 1.0 version of the game. It does include the following features:
+  + General:
+    - Game Webpage: Using Github Pages
+    - Game Trailer: A short trailer (~2 minutes) to sell the game and show key features with gameplay included.
+  + Art: 
+    - Animated menu, responsive with visual feedback
+  + Audio:
+    - Pause menu with an in/out animation with audio feedback
+  + UI/GUI:
+    - All controls and menus must be animated
+    - Animated menu, responsive with visual feedback
+    - Config options: Controls: Gamepad configuration
+    - Pause menu with an in/out animation with audio feedback
+    - Allowing items selection at the inventory menu and items usable (such as potions)
+    - Game over and Winning screen with more options: _CONTINUE, RETURN to TITLE_
+  + Input: 
+  + Build:
+    - Game installer with custom game icon, executable properties (metadata)
 
+All these task lists are organised in weeks in our Github Projects:
 
+![Github Projects General Board](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Github%20Projects%20General%20Board.JPG?raw=true)
 
+We will base our work on that. When a programmer takes a milestone from the ToDo's board to the In progress one, he takes into account that the milestone should be delivered as sooner as possible, if not talk with the rest of the team looking for help. If finished the week and there are some milestone lefts, they are trespassed to the following one. Whereas if all the work is finished before the week ends, we will advance a little bit of work.
+  
 
 
 # Bug & Glitch detection
