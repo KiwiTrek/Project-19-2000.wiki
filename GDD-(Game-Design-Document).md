@@ -181,8 +181,8 @@ Reward: + X gold, + X exp
 Reward: + X gold, + X exp
 
  - Complete ARC 3
-Reward: + X gold, + 
-X exp
+
+Reward: + X gold, + X exp
 
  - Beat the Final Boss
 
