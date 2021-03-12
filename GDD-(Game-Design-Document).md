@@ -252,3 +252,39 @@ Reward: A special rare item
  - ARC 3: Feed the cat (Find and buy him food)
 
 Reward: The cat and a special item
+
+# Puzzles
+
+The game's puzzles will mainly relolve around three types of pushable blocks that will only be movable around a delimited puzzle area, these will be:
+
+- Normal pushable blocks: 1x1 blocks that will move 1 block on the desired direction each push.
+
+- Sliding pushable blocks: 1x1 blocks that will move on the desired direction each push, but will not stop moving until they are stopped by either an obstacle (Like another block) or the limit of the puzzle area.
+
+- Special pushable blocks: These are blocks of various dimensions (1x2, 2x2, 3x1...) that can move 1 block on the desired direction each push.
+
+Besides this kind of puzzles you will also find two unique puzzles, both located at the first area (The school):
+
+- The secret puzzle: While progressing this aforementioned first area, you will end up encountering an room with only 4 pillars, one on each corner, that change colors when interacted with and a drawing of a compass in the floor. To solve it, you will have to find four interactables that will hint towards a specific color on each corner of the map, and put the given colors on their respective pillars to complete the puzzle.
+
+- The room code puzzle: When entering the area, you will be able to see a locked room that asks for a code to open. To obtain this code, you will have to obtain three notes that each give a part of the code, and order it to obtain the correct combination. Each note will give you three symbols, but the code only needs seven, the intention is for the player to notice that the last symbol of the first note will be the first symbol of the second note, and that the first symbol of the third note is the last tymbol of the second note, allowing them to get the correct order of symbols.
+
+# Area Maps
+
+## The Tutorial
+
+![Tutorial](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Tutorial.png)
+
+Note: The theme of light green doors being unlocked doors will be kept on all areas. And the theme of enemies appearing anywhere on the map will also be kept (Except for the Nexus/Town and some special rooms, like boss rooms).
+
+## The School
+![School](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/School.png)
+
+Note: Each key only works with their respective coloured door.
+
+## The Festival
+![Festival](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Festival.png)
+
+The theme of this area is to go through a maze to find four interactables (Marked as red circles) that, once they are all found, will allow access to the room to the miniboss (The red square that is blocking your way will disappear).
+All over the maze, there will be special static enemies (Marked as red hexagons) blocking your way that you will have to defeat to keep progressing through it.
+Once the midboss is defeated, there will be a change of ambience and music on the maze part of the area, and you will have to backtrack to find the area boss where you started. (This idea was inspired by the Hotline Miami games) .
