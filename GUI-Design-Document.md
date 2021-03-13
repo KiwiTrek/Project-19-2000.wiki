@@ -1,4 +1,4 @@
-* [Index](#index)
+# Index
 * [Introduction](#introduction)
 * [Flowchart](#flowchart)
 * [Main Menu](#main-menu)
