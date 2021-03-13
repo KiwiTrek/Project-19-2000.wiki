@@ -106,27 +106,86 @@ Specializations:
 ## Playable Characters
 
 ### Main Character
-- **Jack of all Trades + Buff/Debuff**
+- **MC class(Jack of all Trades + Buff/Debuff)**
 
 He is a 23 years old guy. When he finished his studies he moved out from his parents' house into a small apartment in the city. He doesn’t have many friends and doesn't really like getting out. His daily routine is going to work and then play some games, watch TV or navigate the internet. Due to his problematic life, he has grown as a weak-willed and introverted person. Right now he is facing a strong depression, unsure of how to get out and enjoy life once again.
 
 ### Grandfather
-- **DPS**
+- **Violent(DPS)**
 - Found in the Prologue
 
 He is Mc’s deceased Grandfather. He is a loving person, but he will do everything in order to protect his loved ones, even if that means getting into fights. And is the person whom the Mc had the best time with in his childhood and is most fond of, more than even his parents.
 
 ### Childhood Friend
-- **TANK**
+- **Stubborn(TANK)**
 - Found in the School Arc
 
 They met in the kindergarten, and then they went together to the school. The Mc used to have a very rough time with bullies, but it was thanks to his help that he could improve the situation. He is strong and prideful, he will always stand for the weak. Even though they do not share many interests, they consider themselves best friends.
 
 ### Extroverted Friend
-- **HEALER**
+- **Kind(HEALER)**
 - Found in the Festival Arc
 
 They met in high school. One day he saw the MC sitting alone, and he decided to approach him. The instant they met they fancied each other a lot, and had a lot of fun, he helped him with the studies and everything he could. The extroverted friend used to hang out a lot with others, but the MC always decided to pass. He doesn't like trouble but he is always the center of attention. Everyone likes him because of his kind and easy going personality. The true socializer.
+
+## Classes Stats
+
+Stats:
+
+P.ATK(Physical Attack points): Measures the amount of physical damage this unit can deal
+
+M.ATK(Mental Attack points): Measures the amount of mental damage this unit can deal
+
+HP(Health Points): how much damage can a character receive before they get downed.
+
+P.ARM(Physical Armor Points): Physical armor makes it so you resist a % of incoming P.ATK
+
+SP(Speed): the speed of a character determines when they are going to act in the turn
+
+M.DEF(Mental Defense Points): Mental Resistance makes it so you resist a % of incoming M.ATK
+
+MR(Memory resource): resource that will be used by characters to cast spells or use abilities.
+
+Stress(Only MC): the Main Character will have an Stress bar that will oscillate with the actions taken in battle, if it reaches 100%, It is reseted and the main character is unable to make any action for 3 turn cycles. If this happens 2 times in the same combat, the MC can’t take much more burden, you lose the game and need to start from the last checkpoint.
+
+
+MC class: 
+P.ATK: average
+M.ATK: average 
+HP: Average
+SP: average
+P.ARM: average
+M.DEF: average
+Stress bar
+
+Tank(Stubborn):
+P.ATK: low 
+M.ATK: low
+HP: High
+SP: low
+P.ARM: High
+M.DEF: High
+MR: average
+
+DPS(Violent): 
+P.ATK: High
+M.ATK: High
+HP: low
+SP: High
+P.ARM: low
+M.DEF: low
+MR: average
+
+Healer(Kind):
+P.ATK: none
+M.ATK: low
+HP: average
+SP: Average
+P.ARM: low
+M.DEF: low
+MR: High
+
+
 
 ## NPCs
 ### Video Game Influence
