@@ -1,14 +1,14 @@
 # Index
-* [Introduction](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#introduction)
-* [Workflow](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#workflow)
-* [Milestones Delivery Protocol](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#milestones-delivery-protocol)
-* [Bug & Glitch detection](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#bug--glitch-detection)
-  + [Bug Report Template](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#bug-report-template)
-  + [Bug Labels](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#bug-labels)
-* [Process for Quality Testing](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#process-for-quality-testing)
-  + [Playtesting sessions](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#playtesting-sessions)
-  + [Issue Solving Process](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#issue-solving-process)
-* [Software Used](https://github.com/WillyTrek19/Project-19-2000/wiki/QA-Workflow#software-used)
+* [Introduction](#introduction)
+* [Workflow](#workflow)
+* [Milestones Delivery Protocol](#milestones-delivery-protocol)
+* [Bug & Glitch detection](#bug--glitch-detection)
+  * [Bug Report Template](#bug-report-template)
+  * [Bug Labels](#bug-labels)
+* [Process for Quality Testing](#process-for-quality-testing)
+  * [Playtesting sessions](#playtesting-sessions)
+  * [Issue Solving Process](#issue-solving-process)
+* [Software Used](#software-used)
 
 # Introduction
 Throughout most of the week before each delivery, there's going to be a week dedicated to Quality Assurance. To deliver what we'd believed to be a good product, our workflow will be the following:
@@ -101,16 +101,19 @@ All these task lists are organised in weeks in our Github Projects:
 ![Github Projects General Board](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Github%20Projects%20General%20Board.JPG?raw=true)
 
 We will base our work on that. When a programmer takes a milestone from the ToDo's board to the In progress one, he takes into account that the milestone should be delivered as sooner as possible, if not talk with the rest of the team looking for help. If finished the week and there are some milestone lefts, they are trespassed to the following one. Whereas if all the work is finished before the week ends, we will advance a little bit of work.
-  
+
 # Bug & Glitch detection
 Any bug or issue that testers encounter at any time, should be reported in Github Issues. It's as simple as clicking on _New Issue_, and opening and filling the bug report template.
+
 ## Bug Report Template
 First of all, the title should be written. Internally, we have determined some types of bugs, such as _Art, Audio, Player, Enemies, UI, Scene, Rendering, Other_. After all, the template must be filled in order to classify and define the bug properly. We have used the following process:
+
 ![Bug Report Template](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Bug%20Report%20Template.JPG?raw=true)
  * **Bug severity:** A intensity meter to define the priority taken by the team to fix defined bugs.
  * **Bug description/reproduction step by step:** An ordered list with the process to reproduce the defined bug.
  * **What might be occurring? Any possible solution?** An open question in which the tester may think about a possible solution or just where will the problem be in.
  * **Any extra useful content?** If the tester had any extra information about the bug, should be defined here.
+
 ## Bug labels
 For each of the issues, the QA lead will assign one label to determine the priority for the team to work in. The labels are the following ones:
 
@@ -125,6 +128,7 @@ For each Quality Assistance week assigned, we will review and describe the remai
 
 # Process for Quality Testing
 This part of the QA Document will summarise the process to perform successfully the Testings Sessions. Goes from the explanation of our future Playtesting sessions, and an Issue solving process.
+
 ## Playtesting sessions
 We have established three QA session weeks, all of them a week before the deadlines provided by the university. Our idea is to have finished the build right before the QA week starts, as we will have more time to polish and fix the corresponding bugs encountered by the testers. When coders finally upload the definitive deliverable release, we will start immediately the Playtesting Sessions. We will firstly review the build, by performing personal Playtesting. After that, we will determine how many testers will be needed and estimate how much effort of the coders is demanded. For each bug, the tester will immediately open a GitHub Issue using the Bug Reporter Template and fulfil its description. When finishing each day hours, the QA Lead will classify each issue by its relevance and severity. Finally, he will start the Issues Solving Process.
 
