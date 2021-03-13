@@ -38,7 +38,6 @@
 * [Quests](#quests)
   * [Main Quests](#main-quests)
   * [Secondary Quests](#secondary-quests)
-* [Puzzles](#puzzles)
 * [Area Maps](#area-maps)
   * [Tutorial](#tutorial)
   * [Home (Hub)](#home-hub)
@@ -63,7 +62,19 @@ The sanity system works in two ways. In the combat it will affect the stats and 
 The combat works similar as a classic turn based RPG. We will have several stats (damage, defense, speed...). Different enemies and bosses. Expect a polished and fun to play combat.
 
 ### Puzzles
-Puzzles are present everywhere, in the tutorial and the arcs. Although they are not really hard, you will have to spend some time thinking about them. This game is not only about combat, but also about thinking. You will need to successfully figure them out in order to advance.
+Puzzles are present everywhere, in the tutorial and the arcs. Although they are not really hard, you will have to spend some time thinking about them. This game is not only about combat, but also about thinking. You will need to successfully figure them out in order to advance. The game's puzzles will mainly revolve around three types of pushable blocks that will only be movable around a delimited puzzle area, these will be:
+
+- Normal pushable blocks: 1x1 blocks that will move 1 block on the desired direction each push.
+
+- Sliding pushable blocks: 1x1 blocks that will move on the desired direction each push, but will not stop moving until they are stopped by either an obstacle (Like another block) or the limit of the puzzle area.
+
+- Special pushable blocks: These are blocks of various dimensions (1x2, 2x2, 3x1...) that can move 1 block on the desired direction each push.
+
+Besides this kind of puzzles you will also find two unique puzzles, both located at the first area (The school):
+
+- The secret puzzle: While progressing this aforementioned first area, you will end up encountering an room with only 4 pillars, one on each corner, that change colors when interacted with and a drawing of a compass in the floor. To solve it, you will have to find four interactables that will hint towards a specific color on each corner of the map, and put the given colors on their respective pillars to complete the puzzle.
+
+- The room code puzzle: When entering the area, you will be able to see a locked room that asks for a code to open. To obtain this code, you will have to obtain three notes that each give a part of the code, and order it to obtain the correct combination. Each note will give you three symbols, but the code only needs seven, the intention is for the player to notice that the last symbol of the first note will be the first symbol of the second note, and that the first symbol of the third note is the last symbol of the second note, allowing them to get the correct order of symbols.
 
 ### Items
 Expect classic items of an RPG. We have potions, armours and weapons. All to help the player to become stronger and survive the hardest battles.
@@ -359,22 +370,6 @@ Reward: A special rare item
 - ARC 3: Feed the cat (Find and buy him food)
 
 Reward: The cat and a special item
-
-# Puzzles
-
-The game's puzzles will mainly resolve around three types of pushable blocks that will only be movable around a delimited puzzle area, these will be:
-
-- Normal pushable blocks: 1x1 blocks that will move 1 block on the desired direction each push.
-
-- Sliding pushable blocks: 1x1 blocks that will move on the desired direction each push, but will not stop moving until they are stopped by either an obstacle (Like another block) or the limit of the puzzle area.
-
-- Special pushable blocks: These are blocks of various dimensions (1x2, 2x2, 3x1...) that can move 1 block on the desired direction each push.
-
-Besides this kind of puzzles you will also find two unique puzzles, both located at the first area (The school):
-
-- The secret puzzle: While progressing this aforementioned first area, you will end up encountering an room with only 4 pillars, one on each corner, that change colors when interacted with and a drawing of a compass in the floor. To solve it, you will have to find four interactables that will hint towards a specific color on each corner of the map, and put the given colors on their respective pillars to complete the puzzle.
-
-- The room code puzzle: When entering the area, you will be able to see a locked room that asks for a code to open. To obtain this code, you will have to obtain three notes that each give a part of the code, and order it to obtain the correct combination. Each note will give you three symbols, but the code only needs seven, the intention is for the player to notice that the last symbol of the first note will be the first symbol of the second note, and that the first symbol of the third note is the last symbol of the second note, allowing them to get the correct order of symbols.
 
 # Area Maps
 
