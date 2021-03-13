@@ -1,3 +1,21 @@
+# Index
+# Introduction
+# Flowchart
+# Main Menu
+# Options
+# Controls
+# Overworld UI
+# Overworld Menu
+## Inventory
+## Skills
+## Skill Tree
+## Equipment
+## Stats
+# Combat Menu
+# Shop Menu
+# Game Over Screen
+
+
 # Introduction
 
 The GUI Design Document is intended to be used as a main reference for the structure of our GUI, and as a guide on how to navigate it without issues. Furthermore, references and other details will be shown here.
@@ -62,7 +80,7 @@ NOTE: To clarify, the box that shows the combat menu and character dialog will c
 ![Shop Menu](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20ShopMenu.png)
 During the course of the game, the player will be able to access multiple shops with their own stock and personal info that help give more life to the world. Hovering the info button will allow you to see a small part of the info, selecting it will allow you to see all of it.
 ![Shop Menu Buy&Sell](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20ShopMenu%20Buy%26Sell.png)
-Furthermore, thye player will be able to buy the aforementioned unique products by hitting the buy button, and will be able to sell unwanted stuff with the sell button.
+Furthermore, the player will be able to buy the aforementioned unique products by hitting the buy button, and will be able to sell unwanted stuff with the sell button.
 
 # Game Over Screen
 ![Game Over](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20GameOver.png)
