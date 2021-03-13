@@ -3,11 +3,11 @@
 * [Recording/Engineering Philosophy](#recordingengineering-philosophy)
 * [Music](#music)
   * [Title Screen & Options](#title-screen--options)
-  * [Tutorial zone](#tutorial-zone)
+  * [Tutorial (Prologue)](#tutorial-prologue)
   * [Hub (Home)](#hub-home)
   * [School](#school)
   * [Festival](#festival)
-  * [Jobs](#jobs)
+  * [Work](#work)
   * [Battles](#battles)
 * [SFX](#sfx)
   * [Ambience](#ambience)
@@ -35,7 +35,7 @@ Dark Pad (+ Static in the case of the Title Screen)
 - Five Nights At Freddy's - Title Screen: https://www.youtube.com/watch?v=Q3V1_LNxqxQ
 - Earthbound - Giygas Battle: https://www.youtube.com/watch?v=YYb9kSCkjE8
 
-## Tutorial zone
+## Tutorial (Prologue)
 ### Style
 8 Bit classical dungeon music. A simple loop to convey the idea that this may be your conventional RPG game, to then subvert your expectatives.
 ### Instrumentation
@@ -71,7 +71,7 @@ Basic Punk Rock instruments: Drums, Bass, Guitar & Overall Shouting
 - Pokemon Black & White 2 OST - Gym (Roxie): https://www.youtube.com/watch?v=EJMuU9XGLvg
 - Green Day - American Idiot: https://www.youtube.com/watch?v=Ee_uujKuJMI
 
-## Jobs
+## Work
 ### Style
 Industrial, Dark Techno. Reminiscent of a factory or 90's internet. The last act before the end will feel more distant and mechanical to reflect turmoil and the difficulties of his closest lifestyle at the moment.
 ### Instrumentation
