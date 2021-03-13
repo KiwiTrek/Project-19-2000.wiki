@@ -1,6 +1,6 @@
 # Index
 - [General Plan of Work](#general-plan-of-work)
-- [Meetings & Sprints](#meetings-&-sprints)
+- [Meetings & Sprints](#meetings-sprints)
   - [Week 1: INIT (Setup)](#week-1-init-setup)
   - [Week 2: Art, Audio & UI](#week-2-art-audio-ui)
   - [Week 3: Basic Gameplay](#week-3-basic-gameplay)
