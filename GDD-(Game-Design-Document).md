@@ -7,7 +7,7 @@
     * [Puzzles](#puzzles)
     * [Items](#items)
     * [Skill Tree](#skill-tree)
-    * [4 Member Party System](#4-member-party-system)
+  * [Stats](#stats)
   * [Classes](#classes)
     * [MC Class](#mc-class)
     * [Violent (DPS)](#violent-dps)
@@ -18,9 +18,6 @@
     * [Grandfather](#grandfather)
     * [Childhood Friend](#childhood-friend)
     * [Extroverted Friend](#extroverted-friend)
-  * [Classes Stats](#classes-stats)
-    * [Stats Definitions](#stats-definitions)
-    * [Base stats & Properties](#base-stats--properties)
 * [Narrative Structure](#narrative-structure)
   * [Context](#context)
   * [NPCs](#npcs)
@@ -61,6 +58,8 @@ The sanity system works in two ways. In the combat it will affect the stats and 
 ### Combat
 The combat works similar as a classic turn based RPG. We will have several stats (damage, defense, speed...). Different enemies and bosses. Expect a polished and fun to play combat.
 
+As one of the core features, you will also be able to command a **4 member party**. You will start slowly, the members will join you one at a time. Expect a Damage dealer, a Tank, a Healer and the main character, a well balanced character and the only one with strong buffs and debuffs. 
+
 ### Puzzles
 Puzzles are present everywhere, in the tutorial and the arcs. Although they are not really hard, you will have to spend some time thinking about them. This game is not only about combat, but also about thinking. You will need to successfully figure them out in order to advance. The game's puzzles will mainly revolve around three types of pushable blocks that will only be movable around a delimited puzzle area, these will be:
 
@@ -82,18 +81,37 @@ Expect classic items of an RPG. We have potions, armours and weapons. All to hel
 ### Skill Tree
 To have more diversity in the customization of the party, each member will have a different skill tree. Every time you level up you will gain a skill point, then you will be able to use them to unlock new skills. But be careful, you can not have all of them, every time you make a choice, you will unlock a new path, but locking its counterpart. Choose wisely.
 
-### 4 Member Party System
-As one of the core features, you will be able to command a 4 member party. You will start slowly, the members will join you one at a time. Expect a Damage dealer, a Tank, a Healer and the main character, a well balanced character and the only one with strong buffs and debuffs. 
+![Options Skill Tree](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu%20SkillTree.png)
+
+## Stats
+| Name                           | Definition                                                                 |
+| ------------------------------ | -------------------------------------------------------------------------- |
+| P.ATK (Physical Attack points) | The amount of physical damage this unit can deal                           |
+| M.ATK (Mental Attack points)   | The amount of mental damage this unit can deal                             |
+| HP (Health Points)             | How much damage can a character receive before they get downed             |
+| P.ARM (Physical Armor Points)  | Physical armor makes it so you resist a % of incoming P.ATK                |
+| SP (Speed)                     | Determines when they are going to act in the turn                          |
+| M.DEF (Mental Defense Points)  | Mental Resistance makes it so you resist a % of incoming M.ATK             |
+| MR (Memory resource)           | Resource that will be used by characters to cast spells or use abilities   |
+| Stress (Only for MC)           | The Main Character has a Stress bar that will oscillate with the actions taken in battle. If it reaches 100%, the bar is reset and the Main Character is unable to make any action for 3 turns. If this happens 2 times within the same combat, the burden is too great for anyone to bear... You lose the game and need to start from the last checkpoint |
 
 ## Classes
 
 ### MC Class
-Low combat capabilities in general, usually prefers to help the party. Depending on his sanity, his behaviour with his party will be different
-Can take a beating if there is need, can do some damage to enemies but not much.
+Low combat capabilities in general, usually prefers to help the party. Depending on his sanity and stress, his behaviour with his party will be different. Can take a beating if there is need, can do some damage to enemies but not much.
+
+| Stat  | Number  |
+| ----- | ------- |
+| P.ATK | average |
+| M.ATK | average |
+| HP    | Average |
+| SP    | average |
+| P.ARM | average |
+| M.DEF | average |
 
 Perks: 
-- small heal 
-- buffs his party/debuffs the enemies
+- Small heal 
+- Buffs his party/debuffs the enemies
 - Abilities affected by sanity 
 
 Specializations:  
@@ -105,6 +123,16 @@ When choosing a Specialization for the MC Abilities previously affected by sanit
 A volatile personality that uses violence as the only option when resolving any kind of problem.
 
 In game: a classical RPG Pure damage dealer, they get the big numbers.
+
+| Stat  | Number  |
+| ----- | ------- |
+| P.ATK | High    |
+| M.ATK | High    |
+| HP    | low     |
+| SP    | High    |
+| P.ARM | low     |
+| M.DEF | low     |
+| MR    | average |
 
 Perks: 
 -Sacrifice health for a dmg boost
@@ -118,6 +146,16 @@ A rigid personality having the opportunity to endure everything that opposes the
 
 In game: The tank class, the one meant to receive and endure damage
 
+| Stat  | Number  |
+| ----- | ------- |
+| P.ATK | low     |
+| M.ATK | low     |
+| HP    | High    |
+| SP    | low     |
+| P.ARM | High    |
+| M.DEF | High    |
+| MR    | average |
+
 Perk: 
 -Taunts enemies but deals less dmg and receives less heals 
 
@@ -129,6 +167,16 @@ Specializations:
 A caring personality willing to take care of their loved ones and help them to surpass any harm produced by the everyday life
 
 In game: The healer class, dedicated to have everybody  in the party in top condition and clear their debuffs.
+
+| Stat  | Number  |
+| ----- | ------- |
+| P.ATK | none    |
+| M.ATK | low     |
+| HP    | average |
+| SP    | Average |
+| P.ARM | low     |
+| M.DEF | low     |
+| MR    | High    |
 
 Perks:
 -Can’t heal themselves but healing coming from them are stronger
@@ -161,69 +209,6 @@ They met in the kindergarten, and then they went together to the school. The Mc 
 - Found in the Festival Arc
 
 They met in high school. One day he saw the MC sitting alone, and he decided to approach him. The instant they met they fancied each other a lot, and had a lot of fun, he helped him with the studies and everything he could. The extroverted friend used to hang out a lot with others, but the MC always decided to pass. He doesn't like trouble but he is always the center of attention. Everyone likes him because of his kind and easy going personality. The true socializer.
-
-## Classes Stats
-### Stats Definitions
-| Stat                           | Definition                                                                 |
-| ------------------------------ | -------------------------------------------------------------------------- |
-| P.ATK (Physical Attack points) | The amount of physical damage this unit can deal                           |
-| M.ATK (Mental Attack points)   | The amount of mental damage this unit can deal                             |
-| HP (Health Points)             | How much damage can a character receive before they get downed             |
-| P.ARM (Physical Armor Points)  | Physical armor makes it so you resist a % of incoming P.ATK                |
-| SP (Speed)                     | Determines when they are going to act in the turn                          |
-| M.DEF (Mental Defense Points)  | Mental Resistance makes it so you resist a % of incoming M.ATK             |
-| MR (Memory resource)           | Resource that will be used by characters to cast spells or use abilities   |
-| Stress (Only for MC)           | The Main Character has a Stress bar that will oscillate with the actions taken in battle. If it reaches 100%, the bar is reset and the Main Character is unable to make any action for 3 turns. If this happens 2 times within the same combat, the burden is too great for anyone to bear... You lose the game and need to start from the last checkpoint |
-
-### Base stats & Properties
-* MC class
-
-**Stress bar**
-
-| Stat  | Number  |
-| ----- | ------- |
-| P.ATK | average |
-| M.ATK | average |
-| HP    | Average |
-| SP    | average |
-| P.ARM | average |
-| M.DEF | average |
-
-* Stubborn (TANK)
-
-| Stat  | Number  |
-| ----- | ------- |
-| P.ATK | low     |
-| M.ATK | low     |
-| HP    | High    |
-| SP    | low     |
-| P.ARM | High    |
-| M.DEF | High    |
-| MR    | average |
-
-* Violent (DPS)
-
-| Stat  | Number  |
-| ----- | ------- |
-| P.ATK | High    |
-| M.ATK | High    |
-| HP    | low     |
-| SP    | High    |
-| P.ARM | low     |
-| M.DEF | low     |
-| MR    | average |
-
-* Kind (HEALER)
-
-| Stat  | Number  |
-| ----- | ------- |
-| P.ATK | none    |
-| M.ATK | low     |
-| HP    | average |
-| SP    | Average |
-| P.ARM | low     |
-| M.DEF | low     |
-| MR    | High    |
 
 # Narrative Structure
 ## Context
@@ -290,9 +275,7 @@ He will explore the house a bit. First, in the living room, he will find his gra
 
   - ***Final boss***: The Police
 
-- **Epilogue**: He wakes up in a commissary. The officer just scolds him a bit, asking him to not do that again. They instantly can tell that he is not a bad guy, he just got wasted and hung out with the wrong people, they give him a small talk about how to not let himself get involved with any kind of drugs again. Then he can finally go back home.
-
-If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
+- **Epilogue**: He wakes up in a commissary. The officer just scolds him a bit, asking him to not do that again. They instantly can tell that he is not a bad guy, he just got wasted and hung out with the wrong people, they give him a small talk about how to not let himself get involved with any kind of drugs again. Then he can finally go back home. If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
 
   - **Good Ending**: you remember, After finally getting home, laying in bed trying to get a hold of himself, when you hear the buzzing of your phone, is the friend that asked you to go to the party, he apologizes and tells you he feels guilty of how you ended, he tells you he is never going to hang out with that kind of people. 
 
