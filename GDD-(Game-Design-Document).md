@@ -2,11 +2,19 @@
 * [Game Pillars](#game-pillars)
 * [Narrative Structure](#narrative-structure)
   * [Context](#context)
+  * [Classes](#classes)
+    * [MC Class](#mc-class)
+    * [Violent (DPS)](#violent-dps)
+    * [Stubborn (TANK)](#stubborn-tank)
+    * [Kind (HEALER)](#kind-healer)
   * [Playable Characters](#playable-characters)
     * [Main Character](#main-character)
     * [Grandfather](#grandfather)
     * [Childhood Friend](#childhood-friend)
     * [Extroverted Friend](#extroverted-friend)
+  * [Classes Stats](#classes-stats)
+    * [Stats Definitions](#stats-definitions)
+    * [Base stats & Properties](#base-stats--properties)
   * [NPCs](#npcs)
     * [Video Game Influence](#video-game-influence)
     * [Former Romantic Interest](#former-romantic-interest)
@@ -43,23 +51,21 @@ We are in the 21th century, following the steps of a 23 years old youngster. He 
 
 ## Classes
 
-### MC Class: 
+### MC Class
 Low combat capabilities in general, usually prefers to help the party. Depending on his sanity, his behavior with his party will be different
 Can take a beating if there is need, can do some damage to enemies but not much.
 
 Perks: 
- - small heal 
+- small heal 
 - buffs his party/debuffs the enemies
 - Abilities affected by sanity 
 
 Specializations:  
 When choosing a Specialization for the MC Abilities previously affected by sanity now are HEAVILY affected by it 
-
 - Volatile: Abilities (Damage, Buffs or heals) can do double its effects or miss entirely
-
 - Stable: Abilities (Damage, Buffs or Heals) Apply bonus Buffs/Debuffs
 
-### Violent:
+### Violent (DPS)
 A volatile personality that uses violence as the only option when resolving any kind of problem.
 
 In game: a classical RPG Pure damage dealer, they get the big numbers.
@@ -68,14 +74,11 @@ Perks:
 -Sacrifice health for a dmg boost
 
 Specializations: 
-
 - Single Target Burst
-
 - Area of Effect damage
 
-### Stubborn: 
+### Stubborn (TANK)
 A rigid personality having the opportunity to endure everything that opposes them, simply by their sheer power of will. They prevent their closed ones to be damaged by biting the bullets.
-
 
 In game: The tank class, the one meant to receive and endure damage
 
@@ -83,115 +86,109 @@ Perk:
 -Taunts enemies but deals less dmg and receives less heals 
 
 Specializations: 
-
 - Riposte and Guard
-
 - Taunt upgrade (Lower enemies resistances)
 
-### Kind:
+### Kind (HEALER)
 A caring personality willing to take care of their loved ones and help them to surpass any harm produced by the everyday life
 
 In game: The healer class, dedicated to have everybody  in the party in top condition and clear their debuffs.
 
-Perks: 
+Perks:
 -Can’t heal themselves but healing coming from them are stronger
 
-Specializations: 
-
+Specializations:
 - Better Heals and AOE Heals 
-
 - Magic Damage Focused
-
 
 ## Playable Characters
 
 ### Main Character
-- **MC class(Jack of all Trades + Buff/Debuff)**
+- **MC class**
 
 He is a 23 years old guy. When he finished his studies he moved out from his parents' house into a small apartment in the city. He doesn’t have many friends and doesn't really like getting out. His daily routine is going to work and then play some games, watch TV or navigate the internet. Due to his problematic life, he has grown as a weak-willed and introverted person. Right now he is facing a strong depression, unsure of how to get out and enjoy life once again.
 
 ### Grandfather
-- **Violent(DPS)**
+- **Violent (DPS)**
 - Found in the Prologue
 
 He is Mc’s deceased Grandfather. He is a loving person, but he will do everything in order to protect his loved ones, even if that means getting into fights. And is the person whom the Mc had the best time with in his childhood and is most fond of, more than even his parents.
 
 ### Childhood Friend
-- **Stubborn(TANK)**
+- **Stubborn (TANK)**
 - Found in the School Arc
 
 They met in the kindergarten, and then they went together to the school. The Mc used to have a very rough time with bullies, but it was thanks to his help that he could improve the situation. He is strong and prideful, he will always stand for the weak. Even though they do not share many interests, they consider themselves best friends.
 
 ### Extroverted Friend
-- **Kind(HEALER)**
+- **Kind (HEALER)**
 - Found in the Festival Arc
 
 They met in high school. One day he saw the MC sitting alone, and he decided to approach him. The instant they met they fancied each other a lot, and had a lot of fun, he helped him with the studies and everything he could. The extroverted friend used to hang out a lot with others, but the MC always decided to pass. He doesn't like trouble but he is always the center of attention. Everyone likes him because of his kind and easy going personality. The true socializer.
 
 ## Classes Stats
+### Stats Definitions
+| Stat                           | Definition                                                                 |
+| ------------------------------ | -------------------------------------------------------------------------- |
+| P.ATK (Physical Attack points) | The amount of physical damage this unit can deal                           |
+| M.ATK (Mental Attack points)   | The amount of mental damage this unit can deal                             |
+| HP (Health Points)             | How much damage can a character receive before they get downed             |
+| P.ARM (Physical Armor Points)  | Physical armor makes it so you resist a % of incoming P.ATK                |
+| SP (Speed)                     | Determines when they are going to act in the turn                          |
+| M.DEF (Mental Defense Points)  | Mental Resistance makes it so you resist a % of incoming M.ATK             |
+| MR (Memory resource)           | Resource that will be used by characters to cast spells or use abilities   |
+| Stress (Only for MC)           | The Main Character has a Stress bar that will oscillate with the actions taken in battle. If it reaches 100%, the bar is reset and the Main Character is unable to make any action for 3 turns. If this happens 2 times within the same combat, the burden is too great for anyone to bear... You lose the game and need to start from the last checkpoint |
 
-Stats:
+### Base stats & Properties
+* MC class
+**Stress bar**
+| Stat  | Number  |
+| ----- | ------- |
+| P.ATK | average |
+| M.ATK | average |
+| HP    | Average |
+| SP    | average |
+| P.ARM | average |
+| M.DEF | average |
 
-P.ATK(Physical Attack points): Measures the amount of physical damage this unit can deal
+* Stubborn (TANK)
+| Stat  | Number  |
+| ----- | ------- |
+| P.ATK | low     |
+| M.ATK | low     |
+| HP    | High    |
+| SP    | low     |
+| P.ARM | High    |
+| M.DEF | High    |
+| MR    | average |
 
-M.ATK(Mental Attack points): Measures the amount of mental damage this unit can deal
+* Violent (DPS)
+| Stat  | Number  |
+| ----- | ------- |
+| P.ATK | High    |
+| M.ATK | High    |
+| HP    | low     |
+| SP    | High    |
+| P.ARM | low     |
+| M.DEF | low     |
+| MR    | average |
 
-HP(Health Points): how much damage can a character receive before they get downed.
-
-P.ARM(Physical Armor Points): Physical armor makes it so you resist a % of incoming P.ATK
-
-SP(Speed): the speed of a character determines when they are going to act in the turn
-
-M.DEF(Mental Defense Points): Mental Resistance makes it so you resist a % of incoming M.ATK
-
-MR(Memory resource): resource that will be used by characters to cast spells or use abilities.
-
-Stress(Only MC): the Main Character will have an Stress bar that will oscillate with the actions taken in battle, if it reaches 100%, It is reseted and the main character is unable to make any action for 3 turn cycles. If this happens 2 times in the same combat, the MC can’t take much more burden, you lose the game and need to start from the last checkpoint.
-
-
-MC class: 
-P.ATK: average
-M.ATK: average 
-HP: Average
-SP: average
-P.ARM: average
-M.DEF: average
-Stress bar
-
-Tank(Stubborn):
-P.ATK: low 
-M.ATK: low
-HP: High
-SP: low
-P.ARM: High
-M.DEF: High
-MR: average
-
-DPS(Violent): 
-P.ATK: High
-M.ATK: High
-HP: low
-SP: High
-P.ARM: low
-M.DEF: low
-MR: average
-
-Healer(Kind):
-P.ATK: none
-M.ATK: low
-HP: average
-SP: Average
-P.ARM: low
-M.DEF: low
-MR: High
-
-
+* Kind (HEALER)
+| Stat  | Number  |
+| ----- | ------- |
+| P.ATK | none    |
+| M.ATK | low     |
+| HP    | average |
+| SP    | Average |
+| P.ARM | low     |
+| M.DEF | low     |
+| MR    | High    |
 
 ## NPCs
 ### Video Game Influence
 - Found in the School Arc
 
-*video game character name* was a character from his favourite game series that he always looked up to, that game series taught him many life lessons that neither the school nor his parents would teach him, *character name* is always looking at the bright side and face adversities a cold and calculated way-
+/*video game character name/* was a character from his favourite game series that he always looked up to, that game series taught him many life lessons that neither the school nor his parents would teach him, *character name* is always looking at the bright side and face adversities a cold and calculated way-
 
 ### Former Romantic Interest
 - Found in the Festival Arc
