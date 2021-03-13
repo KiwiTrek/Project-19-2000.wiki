@@ -36,9 +36,11 @@
   * [Secondary Quests](#secondary-quests)
 * [Puzzles](#puzzles)
 * [Area Maps](#area-maps)
-  * [The Tutorial](#the-tutorial)
-  * [The School](#the-school)
-  * [The Festival](#the-festival)
+  * [Tutorial](#tutorial)
+  * [Home (Hub)](#home-hub)
+  * [School (Arc 1)](#school-arc-1)
+  * [Festival (Arc 2)](#festival-arc-2)
+  * [Work (Arc 3)](#work-arc-3)
 
 
 # Game Pillars
@@ -52,7 +54,7 @@ We are in the 21th century, following the steps of a 23 years old youngster. He 
 ## Classes
 
 ### MC Class
-Low combat capabilities in general, usually prefers to help the party. Depending on his sanity, his behavior with his party will be different
+Low combat capabilities in general, usually prefers to help the party. Depending on his sanity, his behaviour with his party will be different
 Can take a beating if there is need, can do some damage to enemies but not much.
 
 Perks: 
@@ -142,6 +144,7 @@ They met in high school. One day he saw the MC sitting alone, and he decided to 
 ### Base stats & Properties
 * MC class
 **Stress bar**
+
 | Stat  | Number  |
 | ----- | ------- |
 | P.ATK | average |
@@ -152,6 +155,7 @@ They met in high school. One day he saw the MC sitting alone, and he decided to 
 | M.DEF | average |
 
 * Stubborn (TANK)
+
 | Stat  | Number  |
 | ----- | ------- |
 | P.ATK | low     |
@@ -163,6 +167,7 @@ They met in high school. One day he saw the MC sitting alone, and he decided to 
 | MR    | average |
 
 * Violent (DPS)
+
 | Stat  | Number  |
 | ----- | ------- |
 | P.ATK | High    |
@@ -174,6 +179,7 @@ They met in high school. One day he saw the MC sitting alone, and he decided to 
 | MR    | average |
 
 * Kind (HEALER)
+
 | Stat  | Number  |
 | ----- | ------- |
 | P.ATK | none    |
@@ -376,7 +382,7 @@ Reward: The cat and a special item
 
 # Puzzles
 
-The game's puzzles will mainly relolve around three types of pushable blocks that will only be movable around a delimited puzzle area, these will be:
+The game's puzzles will mainly resolve around three types of pushable blocks that will only be movable around a delimited puzzle area, these will be:
 
 - Normal pushable blocks: 1x1 blocks that will move 1 block on the desired direction each push.
 
@@ -388,21 +394,24 @@ Besides this kind of puzzles you will also find two unique puzzles, both located
 
 - The secret puzzle: While progressing this aforementioned first area, you will end up encountering an room with only 4 pillars, one on each corner, that change colors when interacted with and a drawing of a compass in the floor. To solve it, you will have to find four interactables that will hint towards a specific color on each corner of the map, and put the given colors on their respective pillars to complete the puzzle.
 
-- The room code puzzle: When entering the area, you will be able to see a locked room that asks for a code to open. To obtain this code, you will have to obtain three notes that each give a part of the code, and order it to obtain the correct combination. Each note will give you three symbols, but the code only needs seven, the intention is for the player to notice that the last symbol of the first note will be the first symbol of the second note, and that the first symbol of the third note is the last tymbol of the second note, allowing them to get the correct order of symbols.
+- The room code puzzle: When entering the area, you will be able to see a locked room that asks for a code to open. To obtain this code, you will have to obtain three notes that each give a part of the code, and order it to obtain the correct combination. Each note will give you three symbols, but the code only needs seven, the intention is for the player to notice that the last symbol of the first note will be the first symbol of the second note, and that the first symbol of the third note is the last symbol of the second note, allowing them to get the correct order of symbols.
 
 # Area Maps
 
-## The Tutorial
+## Tutorial
 ![Tutorial](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Tutorial.png)
 
 Note: The theme of light green doors being unlocked doors will be kept on all areas. And the theme of enemies appearing anywhere on the map will also be kept (Except for the Nexus/Town and some special rooms, like boss rooms).
 
-## The School
+## Home (Hub)
+![Hub](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Nexus.png)
+
+## School (Arc 1)
 ![School](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/School.png)
 
 Note: Each key only works with their respective coloured door.
 
-## The Festival
+## Festival (Arc 2)
 ![Festival](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Festival.png)
 
 The theme of this area is to go through a maze to find four interactables (Marked as red circles) that, once they are all found, will allow access to the room to the miniboss (The red square that is blocking your way will disappear).
@@ -410,3 +419,8 @@ The theme of this area is to go through a maze to find four interactables (Marke
 All over the maze, there will be special static enemies (Marked as red hexagons) blocking your way that you will have to defeat to keep progressing through it.
 
 Once the midboss is defeated, there will be a change of ambience and music on the maze part of the area, and you will have to backtrack to find the area boss where you started. (This idea was inspired by the Hotline Miami games) .
+
+## Work (Arc 3)
+![Work](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Working.png)
+
+Note: Represents the city where the Main Character lives in.
