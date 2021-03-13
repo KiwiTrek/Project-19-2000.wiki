@@ -31,36 +31,36 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
 - An inventory system
 
 # Technical Risks and Solutions
-|Risk								|Solutions			                                           |
-|---------------------------------------------------------------|--------------------------------------------------------------------------|
-|Saving & Loading gets corrupted/slow/too difficult to manage	|Use another library such as the default text managing tools included in VS|
-|Time control & performance can't get regulated			|Use VSync			                                           |
-|RAM exceeds the maximum needed					|Reduce the amount of assets used at the same time                         |
-|Some of our programs don't work properly (such as VS)		|Make use of the virtual machines provided                                 |
+| Risk								 | Solutions			                                              |
+| -------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| Saving & Loading gets corrupted/slow/too difficult to manage	 | Use another library such as the default text managing tools included in VS |
+| Time control & performance can't get regulated	         | Use VSync			                                              |
+| RAM exceeds the maximum needed				 | Reduce the amount of assets used at the same time                          |
+| Some of our programs don't work properly (such as VS)		 | Make use of the virtual machines provided                                  |
 
 # External Tools to Develop
 ## Used Programs
-|Program		|Functionality			   |
-|-----------------------|----------------------------------|
-|Photoshop		|Create & edit 2D assets	   |
-|Illustrator		|Create	& edit text-based assets   |
-|Visual Studio		|Coding & Debugging		   |
-|FL Studio		|Create audio assets		   |
-|Adobe Audition/Audacity|Edit audio assets		   |
-|Sony Vegas/VSDC        |Create & edit video assets        |
-|Tiled			|Create 2D tile-based maps	   |
-|Aseprite		|Creation of pixel art-based assets|
+| Program		  |Functionality		         |
+| ----------------------- |------------------------------------- |
+| Photoshop		  |Create & edit 2D assets	         |
+| Illustrator		  |Create	& edit text-based assets |
+| Visual Studio		  |Coding & Debugging		         |
+| FL Studio		  |Create audio assets		         |
+| Adobe Audition/Audacity |Edit audio assets		         |
+| Sony Vegas/VSDC         |Create & edit video assets            |
+| Tiled			  |Create 2D tile-based maps	         |
+| Aseprite		  |Creation of pixel art-based assets    |
 
 
 ## External Libraries
-|Library		          |Functionality		                                    	              |
-|---------------------------------|-----------------------------------------------------------------------------------|
-|SDL2		                  |Provide low level access to audio, keyboard, mouse, joystick, and graphics hardware|
-|SDL2 Image	                  |Image file loading as SDL surfaces and textures                                    |
-|SDL2 Mixer	                  |Sample multi-channel 16 bit stereo audio mixer                                     |
-|zlib		                  |Data compression				                                      |
-|(Various file-specific libraries)|Data interpretation and loading                                                    |
-|PugiXml                          |XML-File managing                                                                  |
+| Library		            | Functionality		                                    	                  |
+| --------------------------------- | ----------------------------------------------------------------------------------- |
+| SDL2		                    | Provide low level access to audio, keyboard, mouse, joystick, and graphics hardware |
+| SDL2 Image	                    | Image file loading as SDL surfaces and textures                                     |
+| SDL2 Mixer	                    | Sample multi-channel 16 bit stereo audio mixer                                      |
+| zlib		                    | Data compression				                                          |
+| (Various file-specific libraries) | Data interpretation and loading                                                     |
+| PugiXml                           | XML-File managing                                                                   |
 
 
 # Technical Guidelines 
@@ -117,29 +117,29 @@ Assets/GUI/gui.png
 ```
 
 ## Code Naming Conventions
-|Code Element    |Convention                    |Example                                                |
-|----------------|:----------------------------:|-------------------------------------------------------|
-|Defines         |ALL_CAPS                      |`#define PLATFORM_DESKTOP`                             |
-|Macros          |ALL_CAPS                      |`#define MIN(a,b) (((a)<(b))?(a):(b))`                 |
-|Variables       |lowerCase                     |`int screenWidth = 0;`                                 |
-|Local variables |lowerCase                     |`Vector2 playerPosition;`                              |
-|Global variables|lowerCase                     |`bool fullscreen = false;`                             |
-|Constants       |lowerCase                     |`const int maxValue = 8`                               |
-|Pointers        |MyType* pointer               |`Texture2D* array;`                                    |
-|Float values    |always x.xf                   |`float value = 10.0f`                                  |
-|Operators       |value1 * value2               |`int product = value * 6;`                             |
-|Operators       |value1 / value2               |`int division = value / 4;`                            |
-|Operators       |value1 + value2               |`int sum = value + 10;`                                |
-|Operators       |value1 - value2               |`int res = value - 5;`                                 |
-|Enum            |TitleCase                     |`enum TextureFormat`                                   |
-|Enum members    |ALL_CAPS                      |`UNCOMPRESSED_R8G8B8`                                  |
-|Struct          |TitleCase                     |`struct Texture2D`                                     |
-|Struct members  |lowerCase                     |`texture.id`                                           |
-|Functions       |TitleCase                     |`InitWindow()`                                         |
-|Class           |TitleCase                     |`class Player`                                         |
-|Class Fields    |lowerCase                     |`Vector2 position`                                     |
-|Class Methods   |TitleCase                     |`GetPosition()`                                        |
-|Ternary Operator|(condition)? result1 : result2|`printf("Value is 0: %s", (value == 0)? "yes" : "no");`|
+| Code Element     | Convention                     | Example                                                 |
+| ---------------- | :----------------------------: | ------------------------------------------------------- |
+| Defines          | ALL_CAPS                       | `#define PLATFORM_DESKTOP`                              |
+| Macros           | ALL_CAPS                       | `#define MIN(a,b) (((a)<(b))?(a):(b))`                  |
+| Variables        | lowerCase                      | `int screenWidth = 0;`                                  |
+| Local variables  | lowerCase                      | `Vector2 playerPosition;`                               |
+| Global variables | lowerCase                      | `bool fullscreen = false;`                              |
+| Constants        | lowerCase                      | `const int maxValue = 8`                                |
+| Pointers         | MyType* pointer                | `Texture2D* array;`                                     |
+| Float values     | always x.xf                    | `float value = 10.0f`                                   |
+| Operators        | value1 * value2                | `int product = value * 6;`                              |
+| Operators        | value1 / value2                | `int division = value / 4;`                             |
+| Operators        | value1 + value2                | `int sum = value + 10;`                                 |
+| Operators        | value1 - value2                | `int res = value - 5;`                                  |
+| Enum             | TitleCase                      | `enum TextureFormat`                                    |
+| Enum members     | ALL_CAPS                       | `UNCOMPRESSED_R8G8B8`                                   |
+| Struct           | TitleCase                      | `struct Texture2D`                                      |
+| Struct members   | lowerCase                      | `texture.id`                                            |
+| Functions        | TitleCase                      | `InitWindow()`                                          |
+| Class            | TitleCase                      | `class Player`                                          |
+| Class Fields     | lowerCase                      | `Vector2 position`                                      |
+| Class Methods    | TitleCase                      | `GetPosition()`                                         |
+| Ternary Operator | (condition)? result1 : result2 | `printf("Value is 0: %s", (value == 0)? "yes" : "no");` |
 
 ## Code Preferences
 ### Aligned Braces
@@ -200,8 +200,8 @@ All data will be shared in the following platforms:
 - Discord
 
 # Version List
-|Version       |Requirements/Goal								                                            |
-|--------------|----------------------------------------------------------------------------------------------------------------------------|
-|Vertical Slice|Core gameplay of the project. Test whether the core gameplay mechanics are good enough to create a larger game              |
-|Alpha         |Fully playable game with all gameplay bits of the game, for it to be accepted as valid version ready to enter the next phase|
-|Gold	       |Tested, balanced & fun gameplay, with cleaner visuals and                                                                   |
+| Version        | Requirements/Goal								                                                |
+| -------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Vertical Slice | Core gameplay of the project. Test whether the core gameplay mechanics are good enough to create a larger game               |
+| Alpha          | Fully playable game with all gameplay bits of the game, for it to be accepted as valid version ready to enter the next phase |
+| Gold	         | Tested, balanced & fun gameplay, with cleaner visuals and                                                                    |
