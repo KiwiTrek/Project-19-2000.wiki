@@ -269,42 +269,42 @@ He will explore the house a bit. First, in the living room, he will find his gra
 ### Arc 2: The Festival
 **16-18 years old**
 
-- Intro: He now starts remembering his high school days. More specifically one day that he decided to go out on a festival, or more like, he was dragged out by one of his friends. There is a lady in the bar, having a coctel, she is his former love interest, and always been very nice to him. The night started slowly, he was just bored drinking a beer, when one of the people from the group you are in offered him some strange drug and he accepted.
+- **Intro**: He now starts remembering his high school days. More specifically one day that he decided to go out on a festival, or more like, he was dragged out by one of his friends. There is a lady in the bar, having a coctel, she is his former love interest, and always been very nice to him. The night started slowly, he was just bored drinking a beer, when one of the people from the group you are in offered him some strange drug and he accepted.
 
-- Knot: A bad trip. It was definitely a bad combination, drugs and someone who is not used to them. Not only that, he felt like he was in an unknown territory. First he started hallucinating, seeing things where there weren’t. Everyone was mocking and judging him. Someone even offered him more alcohol. The night was getting worse and worse, reaching the worst possible point. 
+- **Knot**: A bad trip. It was definitely a bad combination, drugs and someone who is not used to them. Not only that, he felt like he was in an unknown territory. First he started hallucinating, seeing things where there weren’t. Everyone was mocking and judging him. Someone even offered him more alcohol. The night was getting worse and worse, reaching the worst possible point. 
 
-  - *Miniboss*: Bad trip
+  - ***Miniboss***: Bad trip
 
-- Outcome: The bad trip was over, but now he was feeling ashamed. Everyone was looking at him. He felt awful. Only thinking of going home. On his way, someone stopped him.
+- **Outcome**: The bad trip was over, but now he was feeling ashamed. Everyone was looking at him. He felt awful. Only thinking of going home. On his way, someone stopped him.
 
-  - *Final boss*: The Police
+  - ***Final boss***: The Police
 
-- Epilogue: He wakes up in a commissary. The officer just scolds him a bit, asking him to not do that again. They instantly can tell that he is not a bad guy, he just got wasted and hung out with the wrong people, they give him a small talk about how to not let himself get involved with any kind of drugs again. Then he can finally go back home.
+- **Epilogue**: He wakes up in a commissary. The officer just scolds him a bit, asking him to not do that again. They instantly can tell that he is not a bad guy, he just got wasted and hung out with the wrong people, they give him a small talk about how to not let himself get involved with any kind of drugs again. Then he can finally go back home.
 
 If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
 
-  - Good Ending: you remember, After finally getting home, laying in bed trying to get a hold of himself, when you hear the buzzing of your phone, is the friend that asked you to go to the party, he apologizes and tells you he feels guilty of how you ended, he tells you he is never going to hang out with that kind of people. 
+  - **Good Ending**: you remember, After finally getting home, laying in bed trying to get a hold of himself, when you hear the buzzing of your phone, is the friend that asked you to go to the party, he apologizes and tells you he feels guilty of how you ended, he tells you he is never going to hang out with that kind of people. 
 
-  - Bad Ending: You remember reaching home, laying in bed and just trying to forget everything, the night was horrible, you think you shouldn't have gone out in the 1st place 
+  - **Bad Ending**: You remember reaching home, laying in bed and just trying to forget everything, the night was horrible, you think you shouldn't have gone out in the 1st place 
 
 ### Arc 3: Work
 **23 years old**
 
-- Intro: When he finished the university, the first thing he started doing was looking for a decent job, he wandered the streets, trying different places. One night, while paying games, he met a guy in a late night lobby, they shared many interest and from this point on started playing games together.
+- **Intro**: When he finished the university, the first thing he started doing was looking for a decent job, he wandered the streets, trying different places. One night, while paying games, he met a guy in a late night lobby, they shared many interest and from this point on started playing games together.
 
-- Knot: He finally found a job. As a kitchen porter in a fast food place. The job was bad but not terrible, the worst part was the other employees. Even worse, his boss was an awful person, he asked again and again to work extra unpaid hours, threatening to fire him.
+- **Knot**: He finally found a job. As a kitchen porter in a fast food place. The job was bad but not terrible, the worst part was the other employees. Even worse, his boss was an awful person, he asked again and again to work extra unpaid hours, threatening to fire him.
 
-  - *Miniboss*: A Karen (Bad client)
+  - ***Miniboss***: A Karen (Bad client)
 
-- Outcome: He finally quit that job, and found another one. It was just a bit better, but had to work many many hours a week. He almost had no time to sleep and even less to do other things. He was exhausted, desiring to live no more. The enemies you face are stronger and rarer, or maybe it is that you are just too tired, you do not know the answer. At some point he found an abandoned cat, and decided to take him home.
+- **Outcome**: He finally quit that job, and found another one. It was just a bit better, but had to work many many hours a week. He almost had no time to sleep and even less to do other things. He was exhausted, desiring to live no more. The enemies you face are stronger and rarer, or maybe it is that you are just too tired, you do not know the answer. At some point he found an abandoned cat, and decided to take him home.
 
-  - *Final boss*: A bad Boss
+  - ***Final boss***: A bad Boss
 
-- Epilogue: If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
+- **Epilogue**: If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
 
-  - Good Ending: He remembers one of those Friday nights, when he finished his shift and headed home. And then, with a cold beer at hand, he played all night with one of his best friends.
+  - **Good Ending**: He remembers one of those Friday nights, when he finished his shift and headed home. And then, with a cold beer at hand, he played all night with one of his best friends.
 
-  - Bad Ending: Exhaustion. Waking up a Monday, feeling like you didn’t even sleep. Eye bags, a poorly prepared sandwich. Your wallet is empty. Your boss yelling at you, a pile of dirty dishes. Every day was a nightmare.
+  - **Bad Ending**: Exhaustion. Waking up a Monday, feeling like you didn’t even sleep. Eye bags, a poorly prepared sandwich. Your wallet is empty. Your boss yelling at you, a pile of dirty dishes. Every day was a nightmare.
 
 ### Final Epilogue: Fighting Depression
 **Present day**
