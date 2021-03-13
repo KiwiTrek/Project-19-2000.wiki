@@ -319,11 +319,11 @@ The fight and your decisions will give you a new fate. Will it be better or wors
 
 - If you have majority of good endings in the arcs: PERFECT FINALE
 
-The perfect finale is designed in a way that the Main Character will end sane. He will get over of his depression and start enjoying life again. He will start getting out with his friends, find a better job and even dating. Life is not as sad and miserable as he thought, and thanks to his struggles he will become once again a good citizen.
+The perfect finale is designed in a way that the Main Character will end sane. He will get over of his depression and start enjoying life again. He will start getting out with his friends, find a better job and even dating. Life is not as sad and miserable as he thought, and thanks to his struggles he will begin to be happy again.
 
 - If you have majority of bad endings in the arcs: TERRIBLE FINALE
 
-Ah, depression an anxiety. Although you went through old memories and found forgotten friends. He will not be able to get over his illness, and will stay in his small house. Alone, lost and despaired. He might even take another step, closer to the end...
+Ah, depression and anxiety. Although you went through old memories and found forgotten friends. He will not be able to get over his illness, and will stay in his small house. Alone, lost and despaired. He might even take another step, closer to the end...
 
 # Quests
 ## Main Quests
