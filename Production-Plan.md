@@ -5,7 +5,7 @@
   - [Week 2: Art, Audio & UI](#week-2-art-audio-ui)
   - [Week 3: Basic Gameplay](#week-3-basic-gameplay)
   - [Week 4: The Town](#week-4-the-town)
-  - [Week 5: QA + Extra](#week-5-qa-extra)
+  - [Week 5: QA + Extra](#week-5-qa-+-extra)
   - [Week 6: UI, Audio & GitHub Actions](#week-6-ui-audio-github-actions)
   - [Week 7: Animations & Gameplay](#week-7-animations-gameplay)
   - [Week 8: Dungeons & Quests](#week-8-dungeons-quests)
