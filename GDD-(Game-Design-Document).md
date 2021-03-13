@@ -250,20 +250,20 @@ He will explore the house a bit. First, in the living room, he will find his gra
 ### Arc 1: School
 **10-12 years old**
 
-- Intro: You remember the first few days of school, and when you met your childhood friend.
+- **Intro**: You remember the first few days of school, and when you met your childhood friend.
 
-- Knot: You remember the worst memories, when the other students bullied you, The mini-boss is the head of the bullies. You can also find one of the friendly NPCs, the Video game Influence.
+- **Knot**: You remember the worst memories, when the other students bullied you, The mini-boss is the head of the bullies. You can also find one of the friendly NPCs, the Video game Influence.
 
-  - *Miniboss*: The head of the bullies
+  - ***Miniboss***: The head of the bullies
 
-- Outcome: You also remember how one of the teachers bullied you. The enemies also get rarer and weirder, you feel hurt and bad.
+- **Outcome**: You also remember how one of the teachers bullied you. The enemies also get rarer and weirder, you feel hurt and bad.
 
-  - *Final boss*: For some reason, one of the teachers hated you a lot and enjoyed making you fail exams. 
+  - ***Final boss***: For some reason, one of the teachers hated you a lot and enjoyed making you fail exams. 
 
-- Epilogue: If you treat both the miniboss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
+- **Epilogue**: If you treat both the miniboss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
 
-  - Good ending: You remember that it wasn’t that bad. Even remember when the bullied came and apologized to you. Yes, it wasn’t that bad.
-  - Bad ending: Just like you remember, it was completely garbage and horrible. The only good thing was your childhood friend.
+  - **Good ending**: You remember that it wasn’t that bad. Even remember when the bullied came and apologized to you. Yes, it wasn’t that bad.
+  - **Bad ending**: Just like you remember, it was completely garbage and horrible. The only good thing was your childhood friend.
 
 
 ### Arc 2: The Festival
