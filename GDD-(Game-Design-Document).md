@@ -41,6 +41,68 @@
 ## Context
 We are in the 21th century, following the steps of a 23 years old youngster. He has had a pitiful life. Got bullied in school, never learnt ow to hang out and is now trapped in a vicious routine. He is now under a strong depression, isolated from the world. This game is about him going over his memories, remembering all what happened to him and fighting his inner demons. He will be joined by some of the good influences he had in life, his grandfather, his friends... Maybe he will accomplish his victory, and will regain the reins of his life. Or he might fail. It all depends on you.
 
+## Classes
+
+### MC Class: 
+Low combat capabilities in general, usually prefers to help the party. Depending on his sanity, his behavior with his party will be different
+Can take a beating if there is need, can do some damage to enemies but not much.
+
+Perks: 
+ - small heal 
+- buffs his party/debuffs the enemies
+- Abilities affected by sanity 
+
+Specializations:  
+When choosing a Specialization for the MC Abilities previously affected by sanity now are HEAVILY affected by it 
+
+- Volatile: Abilities (Damage, Buffs or heals) can do double its effects or miss entirely
+
+- Stable: Abilities (Damage, Buffs or Heals) Apply bonus Buffs/Debuffs
+
+### Violent:
+A volatile personality that uses violence as the only option when resolving any kind of problem.
+
+In game: a classical RPG Pure damage dealer, they get the big numbers.
+
+Perks: 
+-Sacrifice health for a dmg boost
+
+Specializations: 
+
+- Single Target Burst
+
+- Area of Effect damage
+
+### Stubborn: 
+A rigid personality having the opportunity to endure everything that opposes them, simply by their sheer power of will. They prevent their closed ones to be damaged by biting the bullets.
+
+
+In game: The tank class, the one meant to receive and endure damage
+
+Perk: 
+-Taunts enemies but deals less dmg and receives less heals 
+
+Specializations: 
+
+- Riposte and Guard
+
+- Taunt upgrade (Lower enemies resistances)
+
+### Kind:
+A caring personality willing to take care of their loved ones and help them to surpass any harm produced by the everyday life
+
+In game: The healer class, dedicated to have everybody  in the party in top condition and clear their debuffs.
+
+Perks: 
+-Can’t heal themselves but healing coming from them are stronger
+
+Specializations: 
+
+- Better Heals and AOE Heals 
+
+- Magic Damage Focused
+
+
 ## Playable Characters
 
 ### Main Character
