@@ -14,6 +14,6 @@ RPG game created for the "Project II" subject in the Bachelor's degree in Video 
 
 ## License
 
-This project is licensed under an unmodified MIT license, which is an OSI-certified license that allows static linking with closed source software. Check [LICENSE](LICENSE) for further details.
+This project is licensed under an unmodified MIT license, which is an OSI-certified license that allows static linking with closed source software. Check [LICENSE](https://github.com/WillyTrek19/Project-19-2000/blob/master/LICENSE) for further details.
 
 Additional licenses will be included next to their respective assets inside the game documents.
