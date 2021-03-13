@@ -143,6 +143,7 @@ They met in high school. One day he saw the MC sitting alone, and he decided to 
 
 ### Base stats & Properties
 * MC class
+
 **Stress bar**
 
 | Stat  | Number  |
