@@ -1,19 +1,19 @@
-# Index
-# Introduction
-# Flowchart
-# Main Menu
-# Options
-# Controls
-# Overworld UI
-# Overworld Menu
-## Inventory
-## Skills
-## Skill Tree
-## Equipment
-## Stats
-# Combat Menu
-# Shop Menu
-# Game Over Screen
+* [Index](#index)
+* [Introduction](#introduction)
+* [Flowchart](#flowchart)
+* [Main Menu](#main-menu)
+* [Options](#options)
+  * [Controls](#controls)
+* [Overworld UI](#overworld-ui)
+  * [Overworld Menu](#overworld-menu)
+    * [Inventory](#inventory)
+    * [Skills](#skills)
+    * [Skill Tree](#skill-tree)
+    * [Equipment](#equipment)
+    * [Stats](#stats)
+* [Combat Menu](#combat-menu)
+* [Shop Menu](#shop-menu)
+* [Game Over Screen](#game-over-screen)
 
 
 # Introduction
@@ -32,25 +32,25 @@ This main menu covers the basic options required in our project, and is inspired
 ![Options](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20Options.png)
 This will be the basic layout of the options menu, it's simplicity is derived from the limitations of our project, as we are asked to have a specific resolution and specific options, which are all included here.
 
-# Controls
+## Controls
 ![Options](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20Controls.png)
 Hitting the controls button in the options menu will show you this menu, which will allow you to customize both keyboard and controller inputs.
 
 # Overworld UI
 ![Options](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldUI.png)
 
-# Overworld Menu
+## Overworld Menu
 ![Options](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu.png)
 Hitting the assigned menu key or button will show the options menu, with the following options:
-## Inventory
+### Inventory
 ![Options Inventory](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu%20Inventory.png)
-## Skills
+### Skills
 ![Options Skills](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu%20Skills.png)
-## Skill Tree
+### Skill Tree
 ![Options Skill Tree](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu%20SkillTree.png)
-## Equipment
+### Equipment
 ![Options Equipment](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu%20Equipment.png)
-## Stats
+### Stats
 ![Options Stats](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu%20Stats.png)
 
 Hitting Options will send you to the previously shown options menu. Hitting Quit Game will send you to the title screen.
