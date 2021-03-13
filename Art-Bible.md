@@ -1,4 +1,4 @@
-# Table of contents
+# Index
 - [Art Style](#art-style)
   - [References & Moodboard](#references--moodboard)
 - [Characters](#characters)
