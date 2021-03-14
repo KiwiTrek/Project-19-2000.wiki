@@ -53,7 +53,7 @@
 # Gameplay features
 ## Core mechanics
 ### Sanity system
-The sanity system works in two ways. In the combat it will affect the stats and attacks of the Main Character, similar to a unique mechanic for him. Outside of the combat it has another use. Every arc the MC will interact with mini bosses and bosses, and will be able to forgive them or not. If he goes the "good" path, he will s323242 a Good ending (will end sane) if he doesn't do that, he will have a bad ending (insane).
+The sanity system works in two ways. In the combat it will affect the stats and attacks of the Main Character, similar to a unique mechanic for him. Outside of the combat it has another use. Every arc the MC will interact with mini bosses and bosses, and will be able to forgive them or not. If he goes the "good" path, he will have a Good ending (will end sane) if he doesn't do that, he will have a bad ending (insane).
 
 ### Combat
 The combat works similar as a classic turn based RPG. We will have several stats (damage, defense, speed...). Different enemies and bosses. Expect a polished and fun to play combat.
