@@ -10,6 +10,7 @@ RPG game created for the "Project II" subject in the Bachelor's degree in Video 
  - Aram Galarza Roca ([@WittIsHere](https://github.com/WittIsHere)) - Designer/Programmer
  - David Montufo Montero ([@Montuuh](https://github.com/Montuuh)) - QA/Programmer
  - Arnau Lucena Cobo ([@TitoLuce](https://github.com/TitoLuce)) - Programmer/Designer
+
 ![Logo](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/LogoSmall.png)
 ## License
 
