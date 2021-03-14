@@ -3,6 +3,9 @@
 ## Description
 Turn-Based RPG game created for the "Project II" subject in the Bachelor's degree in Video Game Design and Development at the CITM-UPC center, Barcelona, under the supervision of Ramon Santamaría ([@raysan5](https://github.com/raysan5))
 
+### Warning
+**Content Warning: This game is not suitable for children or those who are easily disturbed.**
+
 ### Sinopsis
 Set in the 21th century. Shattered Dreams is about a 23 years old guy. He lost control of his life, and now he is mired in depression. One night, in a dream, he met his late grandfather. He then told him that he would have to visit three of his most traumatic experiences: His time at school, a party in his adolescence and his nightmarish days of terrible jobs. All of this in order to either regain his happiness or... just let go of everything.
 
