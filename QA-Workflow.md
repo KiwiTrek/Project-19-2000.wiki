@@ -108,8 +108,8 @@ Any bug or issue that testers encounter at any time, should be reported in Githu
 
 ## Bug Report Template
 First of all, the title should be written. Internally, we have determined some types of bugs, such as _Art, Audio, Player, Enemies, UI, Scene, Rendering, Other_. After all, the template must be filled in order to classify and define the bug properly. We have used the following process:
-
 ![Bug Report Template](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Bug%20Report%20Template.JPG?raw=true)
+
  * **Bug severity:** A intensity meter to define the priority taken by the team to fix defined bugs.
  * **Bug description/reproduction step by step:** An ordered list with the process to reproduce the defined bug.
  * **What might be occurring? Any possible solution?** An open question in which the tester may think about a possible solution or just where will the problem be in.
@@ -117,8 +117,8 @@ First of all, the title should be written. Internally, we have determined some t
 
 ## Bug labels
 For each of the issues, the QA lead will assign one label to determine the priority for the team to work in. The labels are the following ones:
-
 ![QA Bug Report Labels](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/QA%20Bug%20Report%20Labels.png?raw=true)
+
  * **CRUCIAL:** If an issue is marked as **CRUCIAL**, it takes more importance and priority to respect any other work. The issue has to be solved immediately.
  * **HIGH PRIORITY:** An issue marked as **HIGH PRIORITY** refers to a bug, with higher importance than the rest of them. It should be treated firstly on the QA weeks.
  * **BUG:** If a tester finds non-several issues, they will mark them with the **BUG** label. That means that it will be treated, with its level of importance, in the QA weeks.
