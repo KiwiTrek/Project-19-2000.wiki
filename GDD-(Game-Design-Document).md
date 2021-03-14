@@ -79,7 +79,7 @@ Besides this kind of puzzles you will also find two unique puzzles, both located
 Expect classic items of an RPG. We have potions, armor and weapons. All to help the player to become stronger and survive the hardest battles.
 
 ### Skill Tree
-To have more diversity in the customization of the party, each member will have a different skill tree. Every time you level up you will gain a skill point, then you will be able to use them to unlock new skills. But be careful, you can not have all of them, every time you make a choice, you will unlock a new path, but locking its counterpart. Choose wisely.
+To have more diversity in the customization of the party, each member will have a different skill tree. Every time you level up you will gain a skill point. You will be able to use them to unlock new skills. But be careful, you can not have all of them, every time you make a choice, you will unlock a new path, but locking its counterpart. Choose wisely.
 
 ![Options Skill Tree](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu%20SkillTree.png)
 
