@@ -16,6 +16,7 @@ Throughout most of the week before each delivery, there's going to be a week ded
 # Workflow
 For our project workflow to work properly, we have defined three weeks for QA sessions. In them, the lead runs all the responsibilities of the development, being the one who decides whether to keep advancing on new code or staying cautious and fixing correctly the remaining issues. We use GitHub projects for organising and sorting out any incoming issue, divided into four different blocks:
 ![Workflow Github Projects](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Workflow%20Github%20Projects.JPG?raw=true)
+
 * **Issue List:** For each incoming issue, we will be responsible for classifying it and sorting them out on this block.
 * **Fixing:** An issue is moved here if some developer is working on it at the time.
 * **Testing:** When the coders finished their attempt on fixing an issue, QA checkers will test it at the maximum level and decide whether or not is finally fixed.
