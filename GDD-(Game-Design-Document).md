@@ -150,7 +150,7 @@ In game: a classical RPG Pure damage dealer, they get the big numbers.
 | MR    | average |
 
 Perks: 
--Sacrifice health for a dmg boost
+- Sacrifice health for a dmg boost
 
 Specializations: 
 - Single Target Burst
@@ -171,8 +171,8 @@ In game: The tank class, the one meant to receive and endure damage
 | M.DEF | High    |
 | MR    | average |
 
-Perk: 
--Taunts enemies but deals less dmg and receives less heals 
+Perks: 
+- Taunts enemies but deals less dmg and receives less heals 
 
 Specializations: 
 - Riposte and Guard
@@ -194,7 +194,7 @@ In game: The healer class, dedicated to have everybody  in the party in top cond
 | MR    | High    |
 
 Perks:
--Can’t heal themselves but healing coming from them are stronger
+- Can’t heal themselves but healing coming from them are stronger
 
 Specializations:
 - Better Heals and AOE Heals 
