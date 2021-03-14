@@ -206,19 +206,19 @@ He is a 23 years old guy. When he finished his studies he moved out from his par
 - **Violent (DPS)**
 - Found in the Prologue
 
-He is Mc’s deceased Grandfather. He is a loving person, but he will do everything in order to protect his loved ones, even if that means getting into fights. And is the person whom the Mc had the best time with in his childhood and is most fond of, more than even his parents.
+He is Main Character’s deceased Grandfather. He is a loving person, but he will do everything in order to protect his loved ones, even if that means getting into fights. And is the person whom the Main Character had the best time with in his childhood and is most fond of, more than even his parents.
 
 ### Childhood Friend
 - **Stubborn (TANK)**
 - Found in the School Arc
 
-They met in the kindergarten, and then they went together to the school. The Mc used to have a very rough time with bullies, but it was thanks to his help that he could improve the situation. He is strong and prideful, he will always stand for the weak. Even though they do not share many interests, they consider themselves best friends.
+They met in the kindergarten, and then they went together to the school. The Main Character used to have a very rough time with bullies, but it was thanks to his help that he could improve the situation. He is strong and prideful, he will always stand for the weak. Even though they do not share many interests, they consider themselves best friends.
 
 ### Extroverted Friend
 - **Kind (HEALER)**
 - Found in the Festival Arc
 
-They met in high school. One day he saw the MC sitting alone, and he decided to approach him. The instant they met they fancied each other a lot, and had a lot of fun, he helped him with the studies and everything he could. The extroverted friend used to hang out a lot with others, but the MC always decided to pass. He doesn't like trouble but he is always the center of attention. Everyone likes him because of his kind and easy going personality. The true socializer.
+They met in high school. One day he saw the Main Character sitting alone, and he decided to approach him. The instant they met they fancied each other a lot, and had a lot of fun, he helped him with the studies and everything he could. The extroverted friend used to hang out a lot with others, but the Main Character always decided to pass. He doesn't like trouble but he is always the center of attention. Everyone likes him because of his kind and easy going personality. The true socializer.
 
 # Narrative Structure
 ## Context
