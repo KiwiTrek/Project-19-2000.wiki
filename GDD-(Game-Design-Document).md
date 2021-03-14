@@ -94,15 +94,15 @@ To have more diversity in the customization of the party, each member will have 
 ![Options Skill Tree](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/GUIDC/GUI%20OverworldMenu%20SkillTree.png)
 
 ## Stats
-| Name                            | Definition                                                                 |
-| ------------------------------- | -------------------------------------------------------------------------- |
-| P. ATK (Physical Attack points) | The amount of physical damage this unit can deal                           |
-| M. ATK (Mental Attack points)   | The amount of mental damage this unit can deal                             |
-| HP (Health Points)              | How much damage can a character receive before they get downed             |
-| P. ARM (Physical Armor Points)  | Physical armor makes it so you resist a % of incoming P.ATK                |
-| SP (Speed)                      | Determines when they are going to act in the turn                          |
-| M. DEF (Mental Defense Points)  | Mental Resistance makes it so you resist a % of incoming M.ATK             |
-| MR (Memory resource)            | Resource that will be used by characters to cast spells or use abilities   |
+| Name                            | Definition                                                                  |
+| ------------------------------- | --------------------------------------------------------------------------- |
+| P. ATK (Physical Attack points) | The amount of physical damage this unit can deal                            |
+| M. ATK (Mental Attack points)   | The amount of mental damage this unit can deal                              |
+| HP (Health Points)              | How much damage can a character receive before they get downed              |
+| P. ARM (Physical Armor Points)  | Physical armor makes it so you resist a % of incoming P. ATK                |
+| SP (Speed)                      | Determines when they are going to act in the turn                           |
+| M. DEF (Mental Defense Points)  | Mental Resistance makes it so you resist a % of incoming M. ATK             |
+| MR (Memory resource)            | Resource that will be used by characters to cast spells or use abilities    |
 | Stress (Only for MC)            | The Main Character has a Stress bar that will oscillate with the actions taken in battle. If it reaches 100%, the bar is reset and the Main Character is unable to make any action for 3 turns. If this happens 2 times within the same combat, the burden is too great for anyone to bear... You lose the game and need to start from the last checkpoint |
 
 ## Classes
