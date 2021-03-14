@@ -16,9 +16,9 @@
 
 # General Style
 Since we want to communicate an important message with our game, music will be vital to get it correctly. For our game, the key pillars we want to convey with the music are the following:
-- **Variation**: Since we want to visit different locations throughout the game, we want to answer the following question: What would those places sound like? What background music would those places have?
-- **Evocative**: Music should be related with the feelings the main protagonist is feeling at the moment. If the overall sensation is happiness, music should be euphoric, the representation of happy.
-- **Instrumentally thematic**: Every moment should have a main instrument or timber associated to it (other than voice). One part could sound with a soloist piano, another could be childish items, or maybe use office/industrial sounds, rather than producing leitmotif-based music.
+- **Variation:** Since we want to visit different locations throughout the game, we want to answer the following question: What would those places sound like? What background music would those places have?
+- **Evocative:** Music should be related with the feelings the main protagonist is feeling at the moment. If the overall sensation is happiness, music should be euphoric, the representation of happy.
+- **Instrumentally thematic:** Every moment should have a main instrument or timber associated to it (other than voice). One part could sound with a soloist piano, another could be childish items, or maybe use office/industrial sounds, rather than producing leitmotif-based music.
 
 # Recording/Engineering Philosophy
 Music & SFX should follow one of these 2 philosophies:
