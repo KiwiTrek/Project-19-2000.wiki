@@ -76,22 +76,14 @@ Besides this kind of puzzles you will also find two unique puzzles, both located
 - The room code puzzle: When entering the area, you will be able to see a locked room that asks for a code to open. To obtain this code, you will have to obtain three notes that each give a part of the code, and order it to obtain the correct combination. Each note will give you three symbols, but the code only needs seven, the intention is for the player to notice that the last symbol of the first note will be the first symbol of the second note, and that the first symbol of the third note is the last symbol of the second note, allowing them to get the correct order of symbols.
 
 ### Items
-Expect classic items of an RPG. We have potions, armor and weapons. All to help the player to become stronger and survive the hardest battles.
+Expect classic items of an RPG. We have potions, armor, weapons and much more. All to help the player to become stronger and survive the hardest battles.
 
-
-Consumables: 
-
-Potions: Healing Potion and Mana Potion, Stress Pot, Heal AND mana potion
-
-Buffing item: gives a character a temporary stat multiplier
-
-Anti poison Item: Clears Poison
-
-Grenade: Direct Damage Item
-
-Happills: Reduce the stress of the MC 
-
-
+Consumables:
+- Potions: Healing Potion and Mana Potion, Stress Pot, Heal AND mana potion
+- Buffing item (depending on the stat): gives a character a temporary stat multiplier
+- Grandma's hot stew: Clears Poison
+- Smite-in-a-bottle: Direct Damage Item
+- Happills: Reduce the stress of the MC 
 
 ### Skill Tree
 To have more diversity in the customization of the party, each member will have a different skill tree. Every time you level up you will gain a skill point. You will be able to use them to unlock new skills. But be careful, you can not have all of them, every time you make a choice, you will unlock a new path, but locking its counterpart. Choose wisely.
