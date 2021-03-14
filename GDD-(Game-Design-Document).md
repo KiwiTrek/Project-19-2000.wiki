@@ -307,30 +307,30 @@ If he treats both the miniboss and the boss well (trough dialogues) you get the 
 
   - ***Final boss***: A bad Boss.
 
-- **Epilogue**: If you treat both the mini boss and the boss (trough dialogues) well you get the good ending of this arc, if not, the bad one.
+- **Epilogue**: If he treats both the miniboss and the boss well (trough dialogues) you get the good ending of this arc, if not, the bad one.
 
-  - **Good Ending**: He remembers one of those Friday nights, when he finished his shift and headed home. And then, with a cold beer at hand, he played all night with one of his best friends.
+  - **Good Ending**: He remembers one of those Friday nights when he finished his shift and headed home. And then, with a cold beer at hand, he played all night with one of his best friends.
 
-  - **Bad Ending**: Exhaustion. Waking up a Monday, feeling like you didn’t even sleep. Eye bags, a poorly prepared sandwich. Your wallet is empty. Your boss yelling at you, a pile of dirty dishes. Every day was a nightmare.
+  - **Bad Ending**: Exhaustion. Waking up a Monday feeling like he didn’t even sleep. Eye bags, a poorly prepared sandwich, his wallet empty, his boss yelling at him, a pile of dirty dishes. Every day was a living nightmare.
 
 ### Final Epilogue: Fighting Depression
 **Present day**
 
-You finally cleared the three areas. You go back to your room. you have your friends reunited with you. You go back to sleep again. The loop ends like it began.
+He finally cleared the three areas. He goes back to his room. He has his friends reunited with him. He goes back to sleep again. The loop ends like it began.
 
 The final boss awakens.
 
-The fight and your decisions will give you a new fate. Will it be better or worse? It all depends on you.
+The fight and his decisions will give him a new fate. Will it be better or worse? It all depends on you.
 
 ### 2 Different endings
 
-- If you have majority of good endings in the arcs: PERFECT FINALE
+- If he has the majority of good endings in the arcs: THE PERFECT FINALE
 
 The perfect finale is designed in a way that the Main Character will end sane. He will get over of his depression and start enjoying life again. He will start getting out with his friends, find a better job and even dating. Life is not as sad and miserable as he thought, and thanks to his struggles he will begin to be happy again.
 
-- If you have majority of bad endings in the arcs: TERRIBLE FINALE
+- If he has the majority of bad endings in the arcs: THE TERRIBLE FINALE
 
-Ah, depression and anxiety. Although you went through old memories and found forgotten friends. He will not be able to get over his illness, and will stay in his small house. Alone, lost and despaired. He might even take another step, closer to the end...
+Ah, depression and anxiety. Although he went through old memories and found forgotten friends. He will not be able to get over his illness, and will stay in his small house. Alone, lost and despaired. He might even make another step, bringing him closer to the end...
 
 # Quests
 ## Main Quests
@@ -372,7 +372,7 @@ Reward: The cat and a special item
 ## Tutorial
 ![Tutorial](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Tutorial.png)
 
-Note: The theme of light green doors being unlocked doors will be kept on all areas. And the theme of enemies appearing anywhere on the map will also be kept (Except for the Nexus/Town and some special rooms, like boss rooms).
+Note: The theme of light green doors being unlocked doors will be kept on all areas. The theme of enemies appearing anywhere on the map will also be kept (Except for the Home(Hub) and some special rooms, like boss rooms).
 
 ## Home (Hub)
 ![Hub](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Nexus.png)
