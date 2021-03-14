@@ -40,16 +40,16 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
 
 # External Tools to Develop
 ## Used Programs
-| Program		  |Functionality		         |
-| ----------------------- |------------------------------------- |
-| Photoshop		  |Create & edit 2D assets	         |
-| Illustrator		  |Create	& edit text-based assets |
-| Visual Studio		  |Coding & Debugging		         |
-| FL Studio		  |Create audio assets		         |
-| Adobe Audition/Audacity |Edit audio assets		         |
-| Sony Vegas/VSDC         |Create & edit video assets            |
-| Tiled			  |Create 2D tile-based maps	         |
-| Aseprite		  |Creation of pixel art-based assets    |
+| Program		  | Functionality		         |
+| ----------------------- | ------------------------------------ |
+| Photoshop		  | Create & edit 2D assets	         |
+| Illustrator		  | Create & edit text-based assets      |
+| Visual Studio		  | Coding & Debugging		         |
+| FL Studio		  | Create audio assets		         |
+| Adobe Audition/Audacity | Edit audio assets		         |
+| Sony Vegas/VSDC         | Create & edit video assets           |
+| Tiled			  | Create 2D tile-based maps	         |
+| Aseprite		  | Creation of pixel art-based assets   |
 
 
 ## External Libraries
