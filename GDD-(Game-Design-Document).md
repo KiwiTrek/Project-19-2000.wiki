@@ -79,11 +79,14 @@ Besides this kind of puzzles you will also find two unique puzzles, both located
 Expect classic items of an RPG. We have potions, armor, weapons and much more. All to help the player to become stronger and survive the hardest battles.
 
 Consumables:
-- Potions: Healing Potion and Mana Potion, Stress Pot, Heal AND mana potion
-- Buffing item (depending on the stat): gives a character a temporary stat multiplier
-- Grandma's hot stew: Clears Poison
-- Smite-in-a-bottle: Direct Damage Item
-- Happills: Reduce the stress of the MC 
+- Potions
+  - HP Potion: Heals a big portion of a character's HP
+  - MR Potion: Restores a big portion of a character's MR
+  - Elixir: Heals a portion of a character's HP and restores a portion of the same character MR
+- Buffing item (depending on the stat): Gives a temporary stat multiplier to a character
+- Grandma's hot stew: Clears the poison status of a character
+- Smite-in-a-bottle: Does direct damage to a chosen target
+- Happills: Reduces the stress of the Main Character
 
 ### Skill Tree
 To have more diversity in the customization of the party, each member will have a different skill tree. Every time you level up you will gain a skill point. You will be able to use them to unlock new skills. But be careful, you can not have all of them, every time you make a choice, you will unlock a new path, but locking its counterpart. Choose wisely.
