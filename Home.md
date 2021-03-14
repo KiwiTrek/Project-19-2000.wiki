@@ -1,9 +1,9 @@
 ![Title](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Title.png)
 ## Description
 
-RPG game created for the "Project II" subject in the Bachelor's degree in Video Game Design and Development at the CITM-UPC center, Barcelona, under the supervision of Ramon Santamaría ([@raysan5](https://github.com/raysan5))
+Turn-Based RPG game created for the "Project II" subject in the Bachelor's degree in Video Game Design and Development at the CITM-UPC center, Barcelona, under the supervision of Ramon Santamaría ([@raysan5](https://github.com/raysan5))
 
-Sinopsis: Set in the 21th century. Shattered Dreams is about a 23 years old guy. At some point he lost control of his life, and now he is mired in depression. One night, in a dream, he met his late granfather, he then is told that he will have to visit three of his most traumatic experiences (At school, A party in his adolescense and his days of terrible work) in order to regain his hapiness. Or maybe not and he might lose everything.
+**Sinopsis:** Set in the 21th century. Shattered Dreams is about a 23 years old guy. At some point he lost control of his life, and now he is mired in depression. One night, in a dream, he met his late granfather, he then is told that he will have to visit three of his most traumatic experiences (At school, A party in his adolescense and his days of terrible work) in order to regain his hapiness. Or maybe not and he might lose everything.
 
 ## Developers
  - Guillem Álava Burgueño ([@WillyTrek19](https://github.com/WillyTrek19/)) - Lead/Artist
