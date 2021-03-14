@@ -24,24 +24,28 @@ We've divided the project into different weeks. At the end of each, a meeting wi
 
 ## Week 1: INIT (Setup)
 **15/03/2021 - 21/03/2021**
+
 As it is the first week, our idea is to have correctly and well-defined the basis to keep going on the process of developing the game, including basic and crucial modules for our programmers to develop the game. Some other features to be developed are implementing the team logo and the game title, keyboard and gamepad inclusion, basic God-Mode, adding some sound effects and music.
 
 **Project specific:**
 
 ## Week 2: Art, Audio & UI
 **22/03/2021 - 28/03/2021**
+
 During the second week, our plan is to keep developing the game further and further with the addition of several artistic and coding features. We would like to have at this time at least the main menu and a simple pause menu. Some other coding features include some basic enemies implementation. We would like to work further on the art & audio of the game. New concept discoveries for map making, several assets needed by the programmers, and more and more sound effects and music for each scene (Main Menu, Gameplay, etc.)
 
 **Project specific:**
 
 ## Week 3: Basic Gameplay
 **29/03/2021 - 04/04/2021**
+
 By this week we would like to have implemented some basic combat gameplay concepts. Some of them are bigger than others but as a resume are the following ones: Battle & Combat system, and a concept of the battle interface.
 
 **Project specific:**
 
 ## Week 4: The Town
 **05/04/2021 - 11/04/2021**
+
 During the fourth week, our idea is to start implementing the main town, with its respective NPCs and dialogs. A concept map for the game is recommended also to fasten future workloads. As this weeks works mainly in design and art, programmers will have some more time to catch-up with beforehand ToDos.
 
 **Project specific:**
