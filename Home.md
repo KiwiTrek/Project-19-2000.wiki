@@ -1,10 +1,10 @@
-# Shattered Dreams
+![Title](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Title.png)
 ## Description
 
 RPG game created for the "Project II" subject in the Bachelor's degree in Video Game Design and Development at the CITM-UPC center, Barcelona, under the supervision of Ramon Santamaría ([@raysan5](https://github.com/raysan5))
 
 ## Developers
-
+![Logo](https://github.com/WillyTrek19/Project-19-2000/blob/master/docs/Wiki%20Resources/Logo.png)
  - Guillem Álava Burgueño ([@WillyTrek19](https://github.com/WillyTrek19/)) - Lead/Artist
  - Sergi Colomer Ferrer ([@Lladruc37](https://github.com/Lladruc37)) - Programmer/Support
  - Abraham David Díaz García ([@Theran1](https://github.com/Theran1))  - Designer/Support
