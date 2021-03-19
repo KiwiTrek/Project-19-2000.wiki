@@ -71,6 +71,9 @@ From a technical standpoint, our game doesn't aim to be really innovative. Rathe
 ### Assets Format
   - Images (Tilesets, spritesheets, logos...):
     - **.png**
+    - Sizes:
+      - 1 tile = 64x64 px
+      - Characters < Tile
     - Pipeline:
       1. Create a Photoshop file from image
       2. Edit the image accordingly
