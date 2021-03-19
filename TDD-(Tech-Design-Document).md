@@ -167,7 +167,8 @@ Use structs in these cases:
 - Object doesn't have functions attached
 - Object will be used inside another object (preferably a class)
 ### Enum Class
-- When assigning a value to enum-type variable, it must be specified from which enum class originates (f.e. currentScene = Scene::TITLE_SCREEN).
+- When assigning a value to enum-type variable, it must be specified from which enum class originates
+(f.e. currentScene = Scene::TITLE_SCREEN).
 ### XML Files
 If not preset by external programs (such as Tiled), XML Files should have the following guidelines:
 - If it refers to a new item/entity, set it as an element.
