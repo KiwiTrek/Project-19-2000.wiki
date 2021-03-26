@@ -10,8 +10,8 @@ Set in the 21th century. Shattered Dreams is about a 23 years old guy. He lost c
 
 ## Developers
  - Guillem Álava Burgueño ([@WillyTrek19](https://github.com/WillyTrek19/)) - Lead/Artist
- - Sergi Colomer Ferrer ([@Lladruc37](https://github.com/Lladruc37)) - Programmer/Support
- - Abraham David Díaz García ([@Theran1](https://github.com/Theran1))  - Designer/Support
+ - Sergi Colomer Ferrer ([@Lladruc37](https://github.com/Lladruc37)) - Programmer Lead/Support
+ - Abraham David Díaz García ([@Theran1](https://github.com/Theran1))  - Designer Lead/Support
  - Aram Galarza Roca ([@WittIsHere](https://github.com/WittIsHere)) - Designer/Programmer
  - David Montufo Montero ([@Montuuh](https://github.com/Montuuh)) - QA/Programmer
  - Arnau Lucena Cobo ([@TitoLuce](https://github.com/TitoLuce)) - Programmer/Designer
