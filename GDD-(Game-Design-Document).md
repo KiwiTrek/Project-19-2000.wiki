@@ -96,13 +96,13 @@ To have more diversity in the customization of the party, each member will have 
 ## Stats
 | Name                            | Definition                                                                  |
 | ------------------------------- | --------------------------------------------------------------------------- |
-| P. ATK (Physical Attack points) | The amount of physical damage this unit can deal                            |
-| M. ATK (Mental Attack points)   | The amount of mental damage this unit can deal                              |
-| HP (Health Points)              | How much damage can a character receive before they get downed              |
-| P. ARM (Physical Armor Points)  | Physical armor makes it so you resist a % of incoming P. ATK                |
-| SP (Speed)                      | Determines when they are going to act in the turn                           |
-| M. DEF (Mental Defense Points)  | Mental Resistance makes it so you resist a % of incoming M. ATK             |
-| MR (Memory resource)            | Resource that will be used by characters to cast spells or use abilities    |
+| P. ATK (Physical Attack points) | The amount of physical damage this unit can deal.                           |
+| M. ATK (Magical Attack points)  | The amount of magical damage this unit can deal.                            |
+| HP (Health Points)              | How much damage can a character receive before they get downed.             |
+| MP (Memory Points)              | Resource that will be used by characters to cast spells or use abilities    |
+| P. DEF (Physical Defense Points)| Physical armor makes it so you resist a % of incoming P. ATK.               |
+| M. DEF (Magical Defense Points) | Magical Resistance makes it so you resist a % of incoming M. ATK.           |
+| SP (Speed)                      | Determines when they are going to act in the turn.                          |
 | Stress (Only for MC)            | The Main Character has a Stress bar that will oscillate with the actions taken in battle. If it reaches 100%, the bar is reset and the Main Character is unable to make any action for 3 turns. If this happens 2 times within the same combat, the burden is too great for anyone to bear... You lose the game and need to start from the last checkpoint |
 
 ## Classes
@@ -116,7 +116,7 @@ Low combat capabilities in general, usually prefers to help the party. Depending
 | M.ATK | average |
 | HP    | Average |
 | SP    | average |
-| P.ARM | average |
+| P.DEF | average |
 | M.DEF | average |
 
 Perks: 
@@ -140,9 +140,9 @@ In game: a classical RPG Pure damage dealer, they get the big numbers.
 | M.ATK | High    |
 | HP    | low     |
 | SP    | High    |
-| P.ARM | low     |
+| P.DEF | low     |
 | M.DEF | low     |
-| MR    | average |
+| MP    | average |
 
 Perks: 
 - Sacrifice health for a dmg boost
@@ -162,9 +162,9 @@ In game: The tank class, the one meant to receive and endure damage
 | M.ATK | low     |
 | HP    | High    |
 | SP    | low     |
-| P.ARM | High    |
+| P.DEF | High    |
 | M.DEF | High    |
-| MR    | average |
+| MP    | average |
 
 Perks: 
 - Taunts enemies but deals less dmg and receives less heals 
@@ -184,9 +184,9 @@ In game: The healer class, dedicated to have everybody  in the party in top cond
 | M.ATK | low     |
 | HP    | average |
 | SP    | Average |
-| P.ARM | low     |
+| P.DEF | low     |
 | M.DEF | low     |
-| MR    | High    |
+| MP    | High    |
 
 Perks:
 - Can’t heal themselves but healing coming from them are stronger
